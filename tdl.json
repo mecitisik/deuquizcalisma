@@ -1,0 +1,1466 @@
+{
+  "id": "tdl1001-turk-dili-1",
+  "contentVersion": 2,
+  "title": "TDL 1001 — Türk Dili I (Full Test + Detaylı Anlatım)",
+  "description": "1. Yarıyıl Türk Dili I müfredatının tamamını (Dil-Kültür, Dil Aileleri, Tarihsel Gelişim, Ses/Şekil Bilgisi, TDK Yazım & Noktalama, Cümle Ögeleri/Türleri, Anlatım Bozuklukları) kapsayan 50 soruluk tam test havuzu, özenli Çok Özet / Az Özet konu anlatımı ve ünite bazlı kural kartları.",
+  "referenceSheet": [
+    {
+      "title": "Türkçenin Temel Kimliği & Ses Kuralları",
+      "items": [
+        "**Yapı:** Sondan eklemeli (agglutinative) | **Köken:** Ural-Altay dil ailesinin Altay kolu",
+        "**Sert Ünsüzler:** `Fıstıkçı Şahap` (`f, s, t, k, ç, ş, h, p`) → `c, d, g` ekleri `ç, t, k`'ye dönüşür (benzeşme)",
+        "**Ünsüz Yumuşaması:** `p, ç, t, k` + ünlü → `b, c, d, g/ğ` (özel adlarda yazıda yumuşama olmaz: *Zonguldak'a*)",
+        "**Kaynaştırma Harfleri:** `y, ş, s, n` (**YaŞaSıN**)"
+      ]
+    },
+    {
+      "title": "Yazım & Noktalama Altın Kuralları (TDK)",
+      "items": [
+        "**`de/da` Testi:** Cümleden çıkar, anlam bozulmuyorsa **bağlaç (ayrı)**; bozuluyorsa **hal eki (bitişik)** ve `-te/-ta` olabilir (bağlaç asla `te/ta` olmaz!).",
+        "**`ki` Testi:** Sonuna `-ler` getir, anlamlıysa **ek (bitişik)** (`evdekiler`); anlamsızsa **bağlaç (ayrı)**. İstisna bitişik bağlaçlar: **SOMBaHÇeM** (*sanki, oysaki, mademki, belki, halbuki, çünkü, meğerki*).",
+        "**Kesme İşareti (`'`) Yasağı:** Kurum/kuruluş adlarına (`TBMM'ye` değil, `TDK'ye` / `Dokuz Eylül Üniversitesine` — TDK kuralı: kurum adlarına gelmez!), yapım ekinden sonra (`Türkçenin`, `İzmirliler`) ve `-lar/-ler` ekinden sonra **KONULMAZ**!"
+      ]
+    }
+  ],
+  "studyNotes": [
+    {
+      "topic": "Ünite 1: Dilin Tanımı, Özellikleri & Dil-Kültür İlişkisi",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Dilin Temel Nitelikleri:** İnsanlar arası anlaşmayı sağlayan **doğal**, kendi kuralları içinde yaşayan **canlı**, gizli antlaşmalara dayanan **toplumsal** bir dizgedir (Muharrem Ergin tanımı).\n• **Dil – Kültür İlişkisi:** Dil, kültürün hem taşıyıcısı hem koruyucusudur; bir ulusun dünya görüşü ve belleği dilde yaşar.\n• **Lehçe vs Şive vs Ağız:** **Lehçe** = karanlık/bilinmeyen dönemde ayrılan, ses-şekil-kelime farkı çok büyük kol (Yakutça, Çuvaşça); **Şive** = bilinen tarihi dönemde ayrılan kol (Azerice, Kazakça); **Ağız** = aynı ülke içi bölgesel söyleyiş farkı (Ege ağzı, Karadeniz ağzı).\n• **Argo vs Jargon:** **Argo** toplumun belli kesimlerinin kaba/gizli ortak dili; **Jargon** aynı meslek/uğraş grubunun teknik dili (tıp jargonu, hukuk jargonu).",
+      "detailedSummary": "**1. Dilin Özellikleri ve İşlevleri**\nDil durağan değil, zamanla gelişen ve değişen **canlı bir organizma** gibidir. Bireyin keyfine göre değiştirilemez; toplumsal uzlaşıya dayanır. Dil düşüncenin kalıbıdır: insan kavramlar (sözcükler) aracılığıyla düşünür.\n\n**2. Lehçe – Şive – Ağız Ayrımı (Sınavların #1 Sorusu!)**\n- **Lehçe:** Yazılı metinlerle takip edilemeyen çok eski dönemlerde ayrılmıştır → anlaşma zordur (Türkçenin 2 lehçesi: **Çuvaşça** ve **Yakutça**).\n- **Şive:** Tarihi dönemde ayrılmıştır; ses ve şekil farkları sınırlıdır (Azerbaycan, Türkmen, Özbek, Kazak, Kırgız Türkçeleri).\n- **Ağız:** Yazı dili aynıdır, yalnızca konuşmada yöresel telaffuz değişir (İzmir ağzı, Erzurum ağzı, Trakya ağzı).\n- **Yazı Dili (Standart Dil):** Türkiye Türkçesinde **İstanbul ağzı** esas alınır.",
+      "formulas": [
+        {
+          "name": "Lehçe – Şive – Ağız Ölçeği",
+          "formula": "`Lehçe` (karanlık dönem: Çuvaşça/Yakutça) > `Şive` (tarihi dönem: Azerice/Kazakça) > `Ağız` (yöresel: Ege/Karadeniz)"
+        },
+        {
+          "name": "Standart Türkiye Türkçesi Temeli",
+          "formula": "Yazı dili = **İstanbul Ağzı**"
+        }
+      ]
+    },
+    {
+      "topic": "Ünite 2: Dünya Dilleri & Türkçenin Diller Arasındaki Yeri",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Yapı Bakımından 3 Dil Tipi:** (1) **Tek Heceli (Yalınlayan):** Ek yok, sözcük sırası ve tonlama önemli (Çince, Tibetçe). (2) **Eklemeli (Bitişken):** Kök değişmez, ekler eklenir (Türkçe, Macarca, Fince, Japonca, Korece). (3) **Bükümlü (Çekimli):** Çekim sırasında kök değişir (Arapça *k-t-b → kitap/katip/mektep*, İngilizce *go/went*, Almanca).\n• **Köken Bakımından Dil Aileleri:** Hint-Avrupa (İngilizce, Almanca, Fransızca, Farsça, Rusça), Hami-Sami (Arapça, İbranice), Çin-Tibet, Bantu, **Ural-Altay**.\n• **Türkçenin Yeri:** Yapı bakımından **sondan eklemeli**; köken bakımından **Ural-Altay** dil ailesinin **Altay** kolundadır (Moğolca, Mançu-Tunguzca, Korece, Japonca ile).\n• **Altay Dillerinin Ortak Özellikleri:** Ünlü uyumu, sondan eklemeli yapı, **gramatik cinsiyet (eril/dişil) YOK**, sıfat isimden önce gelir, yüklem sonda yer alır.",
+      "detailedSummary": "**1. Yapı vs Köken Sınıflandırması Tuzağı**\nSınavda en sık karıştırılan nokta: **Farsça** ve **Arapça** aynı dil ailesinde DEĞİLDİR! Farsça **Hint-Avrupa**, Arapça **Hami-Sami** ailesindedir (ikisi de bükümlüdür). **Macarca ve Fince** Ural-Altay'ın **Ural** kolunda; **Türkçe ve Moğolca** **Altay** kolundadır.\n\n**2. Türkçenin Yapısal Gücü**\nTürkçede kök değişmez (`göz → gözlük → gözlükçü → gözlükçülük`); yalnızca `ben/sen → bana/sana` zamirlerinde kök ünlüsü kalınlaşır (tek istisna!). Ayrıca Türkçede İngilizce *he/she* veya Fransızca *le/la* gibi **gramatik cinsiyet yoktur**.",
+      "formulas": [
+        {
+          "name": "Türkçenin Kimlik Kartı",
+          "formula": "Yapı: **Sondan Eklemeli** | Köken: **Ural-Altay (Altay Kolu)**"
+        },
+        {
+          "name": "3 Yapısal Dil Tipi Örnekleri",
+          "formula": "`Tek Heceli`: Çince | `Eklemeli`: Türkçe, Macarca | `Bükümlü`: Arapça, İngilizce, Farsça"
+        }
+      ]
+    },
+    {
+      "topic": "Ünite 3: Türk Dilinin Tarihsel Gelişimi & Alfabeler",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **İlk Yazılı Belgeler:** **Orhun (Göktürk) Yazıtları** (8. yy — Tonyukuk 720–725, Kültigin 732, Bilge Kağan 735); Danimarkalı **Vilhelm Thomsen** (1893) çözdü.\n• **Eski Türkçe (6.–13. yy):** Göktürkçe, Uygurca, **Karahanlıca** (İslami dönem ilk eserleri: **Kutadgu Bilig** — Yusuf Has Hacip, **Divanü Lügati't-Türk** — Kaşgarlı Mahmut, **Atabetü'l-Hakayık**, **Divan-ı Hikmet**).\n• **Batı (Oğuz) Türkçesi Aşamaları:** Eski Anadolu Türkçesi (13.–15. yy: Yunus Emre, Dede Korkut) → Osmanlı Türkçesi (15.–20. yy) → **Türkiye Türkçesi** (1911 Genç Kalemler *Yeni Lisan* / 1928 Harf İnkılabı → günümüz).\n• **Kullanılan Alfabeler:** **Göktürk** (38 harf, milli, sağdan sola), **Uygur** (14–18 harf, milli), **Arap** (İslamiyetle ~1000 yıl), **Kiril** (Sovyet dönemi Türk cumhuriyetleri), **Latin** (1 Kasım 1928, 29 harf).",
+      "detailedSummary": "**1. Türkçenin Dönüm Noktaları**\n- **Divanü Lügati't-Türk (1072–1074, Kaşgarlı Mahmut):** Türkçenin **ilk sözlüğü ve dil bilgisi kitabı**; Araplara Türkçeyi öğretmek ve Türkçenin Arapça kadar zengin olduğunu kanıtlamak için yazıldı.\n- **Karamanoğlu Mehmet Bey Fermanı (13 Mayıs 1277):** *'Bugünden sonra divanda, dergahta, bargahta, mecliste ve meydanda Türkçeden başka dil kullanılmayacaktır.'*\n- **Ali Şir Nevai (*Muhakemetü'l-Lügateyn*, 15. yy):** Çağatay Türkçesiyle Türkçenin Farsçadan üstün olduğunu savundu.\n- **1911 *Genç Kalemler* (Ömer Seyfettin, Ali Canip, Ziya Gökalp):** *Yeni Lisan* makalesiyle sade Türkçe (İstanbul ağzı) hareketini başlattı; 1932'de **Türk Dil Kurumu (TDK)** kuruldu.",
+      "formulas": [
+        {
+          "name": "Orhun Yazıtları (8. yy)",
+          "formula": "`Tonyukuk` + `Kültigin` (732) + `Bilge Kağan` (735) → Çözen: **Vilhelm Thomsen** (1893)"
+        },
+        {
+          "name": "Batı Türkçesi Sırası",
+          "formula": "`Eski Anadolu Türkçesi` → `Osmanlı Türkçesi` → `Türkiye Türkçesi`"
+        }
+      ]
+    },
+    {
+      "topic": "Ünite 4: Ses Bilgisi (Ünlüler, Ünsüzler & Ses Olayları)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Büyük Ünlü Uyumu:** Kalın (`a, ı, o, u`) → kalın; ince (`e, i, ö, ü`) → ince. **Bozan 7 Ek:** `-yor, -ken, -ki, -leyin, -mtırak, -gil, -daş`.\n• **Küçük Ünlü Uyumu:** Düz (`a,e,ı,i`) → düz (`a,e,ı,i`); yuvarlak (`o,ö,u,ü`) → düz-geniş (`a,e`) veya dar-yuvarlak (`u,ü`). Türkçe sözcükte ilk heceden sonra `o, ö` bulunmaz (`-yor` hariç!).\n• **Ünsüz Benzeşmesi (Sertleşme):** `f, s, t, k, ç, ş, h, p` + `c, d, g` → `ç, t, k` (`kitap-da → kitapta`, `1923'de` YANLIŞ, **`1923'te`** DOĞRU!).\n• **Ünsüz Yumuşaması (Değişimi):** `p, ç, t, k` + ünlü → `b, c, d, g/ğ` (`kitap+ı → kitabı`). **İstisna:** Tek heceliler (`saç-ı, top-u`), yabancı kökenliler (`hukuk-u`, `millet-i`), özel adlar (yazıda!).\n• **Ünlü Düşmesi & Daralması:** `burun+u → burnu`, `kayıp+et → kaybet`; daralma `-yor` öncesi `a/e → ı/i/u/ü` (`bekle-yor → bekliyor`, `de-ye → diye`, `ye-yen → yiyen`).",
+      "detailedSummary": "**1. Sınavda En Sık Çıkan Ses Olayı Tuzakları**\n- **Ünlü Daralması Tuzağı:** `geliyor` veya `okuyor` sözcüklerinde daralma **YOKTUR** (kök zaten ünsüzle veya dar ünlüyle bitiyor: `gel-(i)yor`, `oku-yor`)! Daralma yalnızca kökü/gövdesi `a/e` ile bitenlerde olur: `başla-yor → başlıyor`, `izle-yor → izliyor`, `anla-ma-yor → anlamıyor`.\n- **Ünsüz Türemesi (İkizleşmesi):** `af+et → affet`, `his+et → hisset`, `hak+ım → hakkım` (ama `sessiz` türeme değil, `ses+siz` birleşmesidir!).\n- **Ulama:** Ünsüzle biten sözcükten sonra ünlüyle başlayan sözcük gelmesi (`akşam oldu`); arada **noktalama işareti varsa ulama YOKTUR**!",
+      "formulas": [
+        {
+          "name": "Büyük Ünlü Uyumunu Bozan 7 Ek",
+          "formula": "`-yor, -ken, -ki, -leyin, -mtırak, -gil, -daş`"
+        },
+        {
+          "name": "Ünsüz Benzeşmesi (Fıstıkçı Şahap)",
+          "formula": "`f,s,t,k,ç,ş,h,p` + `c,d,g` $\\longrightarrow$ `ç,t,k` (ör. `1923'te`, `seçkin`)"
+        },
+        {
+          "name": "Ünsüz Yumuşaması",
+          "formula": "`p, ç, t, k` + ünlü $\\longrightarrow$ `b, c, d, g/ğ` (özel adlarda yazıda olmaz: `Sinop'a`)"
+        }
+      ]
+    },
+    {
+      "topic": "Ünite 5: Şekil Bilgisi (Kök, Ekler & Sözcük Yapısı)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Kök Türleri:** İsim kökü (`ev`), fiil kökü (`gel-`), **sesteş kök** (anlam ilgisi YOK: `gül` çiçek / `gül-` fiil), **ortak/kökteş kök** (anlam ilgisi VAR: `boya` / `boya-`, `barış` / `barış-`).\n• **Yapım Eki vs Çekim Eki:** **Yapım eki** yeni anlam/tür üretir (`göz → gözlük`, `yaz- → yazar`); **Çekim eki** yalnızca cümle içi görev/zaman/kişi/hal bildirir (`ev-ler-im-de`).\n• **Türkçede Ek Sırası:** Kural olarak **Kök + Yapım Eki + Çekim Eki** (istisna: `annem-gil`, `ev-de-ki`, `baba-m-sız`).\n• **Yapısına Göre 3 Sözcük:** **Basit** (yapım eki yok: `kitaplarımız`), **Türemiş** (en az 1 yapım eki: `kitapçı`, tüm fiilimsiler türemiş sayılır!), **Birleşik** (en az 2 sözcük: `bilgisayar`, `yapabilir`).",
+      "detailedSummary": "**1. İsim Çekim Ekleri vs Fiil Çekim Ekleri**\n- **İsim Çekim Ekleri:** Çoğul (`-lar/-ler`), Hal/Durum (`-i` belirtme, `-e` yönelme, `-de` bulunma, `-den` ayrılma), İyelik (`-m, -n, -ı/sı, -mız, -nız, -ları`), İlgi/Tamlayan (`-ın/-nın`).\n- **Fiil Çekim Ekleri:** Kip ekleri (haber kipleri + dilek kipleri) ve Kişi (şahıs) ekleri.\n\n**2. Belirtme Hal Eki (`-ı`) vs 3. Tekil İyelik Eki (`-ı`) Tuzağı**\nBaşına **`onun`** getirebiliyorsan **iyelik** (`(onun) evi güzel`), getiremiyorsan **belirtme hal eki**dir (`Evi temizledim` — neyi? evi!).",
+      "formulas": [
+        {
+          "name": "Türkçe Ek Dizilimi",
+          "formula": "`Kök` + `Yapım Eki (yeni anlam)` + `Çekim Eki (görev/zaman/hal)`"
+        },
+        {
+          "name": "İyelik `-ı` vs Belirtme `-ı` Testi",
+          "formula": "Başına `onun` gelirse → **İyelik** | Gelmezse (`neyi?`) → **Belirtme Hal Eki**"
+        }
+      ]
+    },
+    {
+      "topic": "Ünite 6: Yazım Kuralları I (Büyük Harfler, de/da, ki, mi & Sayılar)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Büyük Harfler:** Belirli bir tarih varsa ay/gün adı büyük (`29 Ekim 1923 Pazartesi`), yoksa küçük (`ekim ayında`); yön adları özel addan **önce** büyük (`Doğu Anadolu`), **sonra** küçük (`Anadolu'nun doğusu`); `dünya, güneş, ay` yalnızca **astronomi terimiyse** büyük!\n• **`de/da` Kuralı:** Cümleden çıkarılınca anlam bozulmuyorsa bağlaç (**ayrı** ve asla `te/ta` olmaz!); bozuluyorsa hal eki (**bitişik**).\n• **`ki` Kuralı:** Sıfat/ilgi zamiri `-ki` bitişik (`evdeki`, `seninki`), bağlaç `ki` ayrı (`duydum ki`). İstisna bitişik bağlaçlar: **SOMBaHÇeM** (*sanki, oysaki, mademki, belki, halbuki, çünkü, meğerki*).\n• **`mı/mi/mu/mü`:** Soru, pekiştirme veya zaman anlamı ne olursa olsun **HER ZAMAN AYRI** yazılır (`güzel mi güzel`, `geldi mi gider`); kendisine gelen ekler bitişir (`geliyor musun?`).\n• **Sayılar:** Metin içinde ayrı (`on beş`); çek/senet bitişik; **üleştirme sayıları rakamla YAZILMAZ** (`2'şer` YANLIŞ, **`ikişer`** DOĞRU!).",
+      "detailedSummary": "**1. En Çok Puan Kaybettiren Büyük Harf Tuzakları**\n- Özel ada dahil olmayan **il, ilçe, köy, belde** küçük yazılır (`İzmir ili`, `Buca ilçesi`).\n- **Gazete, dergi, tablo** sözcükleri özel adın parçası değilse küçük yazılır (`Milliyet gazetesi`, `Varlık dergisi` — istisna: `Resmî Gazete`).\n- **Akrabalık adları** unvan/lakap değilse küçük (`Ayşe teyze`, ama `Nene Hatun`, `Baba Gündüz` büyük).\n- **Yer-millet adıyla kurulan tür adları** küçük (`Antep fıstığı`, `İngiliz anahtarı`, `Türk kahvesi`, `Van kedisi`!).",
+      "formulas": [
+        {
+          "name": "Bitişik Yazılan Bağlaç `ki` (SOMBaHÇeM)",
+          "formula": "`sanki, oysaki, mademki, belki, halbuki, çünkü, meğerki`"
+        },
+        {
+          "name": "Üleştirme Sayıları Kuralı",
+          "formula": "Asla rakamla yazılmaz: `2'şer` ✗ → **`ikişer`** ✓"
+        },
+        {
+          "name": "Yön Adları Kuralı",
+          "formula": "Özel addan önce BÜYÜK (`Batı Karadeniz`), sonra küçük (`Karadeniz'in batısı`)"
+        }
+      ]
+    },
+    {
+      "topic": "Ünite 7: Yazım Kuralları II (Birleşik Sözcükler, Kısaltmalar & Sık Hatalar)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Birleşik Fiiller (`et-, ol-`):** Ses düşmesi veya türemesi varsa **bitişik** (`kaybetmek, hissetmek, emretmek`), yoksa **ayrı** (`fark etmek, terk etmek, sağ olmak, arz etmek`).\n• **Birleşik İsimler:** İkinci veya her iki sözcük anlamını kaybettiyse **bitişik** (`aslan ağzı` → `aslanağzı` çiçek, `hanımeli`); ikinci sözcük gerçek anlamındaysa **ayrı** (`köpek balığı`, `çalı kuşu`, `deniz yılanı`, `alt geçit`, `ön söz`, `iş birliği`).\n• **Kısaltmalara Gelen Ekler:** Büyük harfli kısaltmalarda **son harfin okunuşu** (`TDK'nin` — 'ka' değil 'ke'!, `THY'de`, `TÜBİTAK'ın` kelime gibi okunanlar hariç); küçük harfli/ölçü kısaltmalarında **açılıma göre** (`kg'dan`, `cm'yi`, noktalı `vb.leri` kesmesiz!).\n• **Sık Hatalar (Doğruları):** `yalnız, yanlış, herkes, şarj, orijinal, sürpriz, eşofman, birkaç, hiçbir, herhangi bir, pek çok, her şey, bir şey` (TÜM `şey`ler **AYRI**!).",
+      "detailedSummary": "**1. TDK'nin En Çok Sorduğu Ayrı/Bitişik Listesi**\n- **AYRI yazılanlar:** `her şey, bir şey, pek çok, herhangi bir, art arda, peş peşe, ön söz, ön yargı, iş birliği, hafta sonu, yurt içi, yurt dışı, olağan dışı, yanı sıra, gök taşı, su altı, ana dili, kara yolu, hava yolu`.\n- **BİTİŞİK yazılanlar:** `birkaç, birçok, biraz, hiçbir, herhangi, birtakım (bazı anlamında), başbakan, başhekim, ev sahibi` (AYRI!) vs `evlatlık`, `gözaltı` (tutuklama), `bilinçaltı` (somut yer bildirmediği için bitişik!).\n\n**2. `TDK'nın` Neden Yanlıştır?**\nTürkçede `k` harfinin adı **`ka` değil `ke`**'dir! Bu yüzden `TDK'nın` / `TBMM'nin` değil: **`TDK'nin`**, **`SGK'nin`**, **`TSK'nin`**!",
+      "formulas": [
+        {
+          "name": "Yardımcı Fiil (`et-/ol-`) Kuralı",
+          "formula": "Ses olayı varsa **bitişik** (`hisset-, kaybet-`) | Yoksa **ayrı** (`fark et-, terk et-`)"
+        },
+        {
+          "name": "Kısaltma Eki Kuralı",
+          "formula": "Büyük harf → son harf (`TDK'nin`, `ke`!) | Ölçü/küçük → açılım (`kg'dan`, `kr.un`)"
+        },
+        {
+          "name": "`şey` Kuralı",
+          "formula": "`şey` sözcüğü **HER ZAMAN AYRI**: `her şey, bir şey, hiçbir şey`"
+        }
+      ]
+    },
+    {
+      "topic": "Ünite 8: Noktalama İşaretleri",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Virgülün KONULMADIĞI 5 Yer (Sınav Klasiği!):** (1) `ve, veya, yahut, ya...ya, hem...hem` bağlaçlarından önce/sonra, (2) Tek bir zarf-fiilden (`-ıp, -arak, -ınca`) sonra, (3) Şart eki `-sa/-se`'den sonra, (4) Tamlamalarda tamlayanla tamlanan arasına, (5) İkilemelerin arasına.\n• **Noktalı Virgül (`;`):** Cümle içinde zaten **virgül** varsa tür/takım ayırmak veya virgüllü sıralı cümleleri ayırmak için kullanılır (virgül yoksa `;` gerekmez!).\n• **İki Nokta (`:`):** Açıklama/örnek/konuşma öncesi. Kendisinden sonra **tam cümle** gelirse büyük, yalnızca **örnekler** sıralanırsa küçük harfle başlar!\n• **Kesme İşareti (`'`) Yasağı:** **Kurum/kuruluş/kurul** adlarına (`Dokuz Eylül Üniversitesine`, `Türk Dil Kurumuna` — istisna: `Avrupa Birliği'ne`), yapım ekinden sonra (`Türkçenin`, `İzmirliler`) ve çoğul ekinden sonra (`Ahmetler`) **KONULMAZ**!",
+      "detailedSummary": "**1. Noktalı Virgül (`;`) vs İki Nokta (`:`)**\n- `Pazardan elma, armut; manavdan domates, biber aldım.` → virgüllü iki takımı ayırır (`;`).\n- `Başarının iki şartı vardır: disiplin ve süreklilik.` → açıklama/örnek verir (`:`, örnek olduğu için `d` küçük!).\n- `Atatürk şöyle der: \"Hayatta en hakiki mürşit ilimdir.\"` → alıntı cümle (`:`, büyük harf).\n\n**2. Üç Nokta (`...`) Tuzağı**\nSoru/ünlem işaretinden sonra üç nokta konacaksa **2 nokta** daha eklenir (`!..`, `?..`). Eksiltili (yüklemsiz) cümle sonuna `...` konur; ama `üç temel renk vardır: kırmızı, sarı, mavi.` gibi sayısı belirtilmiş tam örnek listesinin sonuna **nokta (`.`)** konur!",
+      "formulas": [
+        {
+          "name": "Virgül Yasağı (5 Kural)",
+          "formula": "`ve/hem...hem`, tek `zarf-fiil (-ıp)`, `şart (-sa)`, `tamlama arası`, `ikileme arası` → **virgül YOK**"
+        },
+        {
+          "name": "Kesme İşareti (`'`) Yasağı",
+          "formula": "`Kurum/kuruluş adları` + `yapım eki sonrası (Türkçenin)` + `çoğul sonrası (Türkler)` → **kesme YOK**"
+        },
+        {
+          "name": "İki Nokta (`:`) Sonrası Harf",
+          "formula": "Tam cümle → **Büyük harf** | Sadece örnek listesi → **küçük harf**"
+        }
+      ]
+    },
+    {
+      "topic": "Ünite 9: Cümlenin Ögeleri & Cümle Türleri",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Öge Bulma Sırası (Altın Kural):** Önce **Yüklem**, sonra **Özne** (`kim / ne?`), sonra **Nesne** (`neyi/kimi` belirtili; `ne` belirtisiz), sonra **Dolaylı Tümleç** (`-e/-de/-den` soruları) ve **Zarf Tümleci** (`nasıl, ne zaman, niçin, ne kadar`).\n• **Tamlama & Deyim Bölünmez:** İsim/sıfat tamlamaları, birleşik fiiller ve deyimler tek öge olarak alınır!\n• **Sözde Özne:** Edilgen (`-l/-n`) çatılı cümlede işten etkilenen ögedir (`Cam kırıldı` → `Cam` sözde özne).\n• **Yapısına Göre 4 Cümle:** **Basit** (tek yüklem, fiilimsi yok), **Birleşik** (girişik birleşik = fiilimsi var!), **Sıralı** (birden çok yüklem virgül/`;` ile ayrılır), **Bağlı** (birden çok yüklem bağlaçla bağlanır).",
+      "detailedSummary": "**1. Özne vs Belirtisiz Nesne Tuzağı**\nİkisi de `ne?` sorusuna cevap verir! Bu yüzden **ÖNCE ÖZNEYİ** bul, sonra belirtisiz nesneyi sor:\n`Ali kitap okudu.` → Okuyan kim? `Ali` (Özne). Ali ne okudu? `kitap` (Belirtisiz Nesne).\n\n**2. Cümle Türleri 4 Eksende İncelenir**\n1) **Yüklemin Türüne Göre:** İsim cümlesi / Fiil cümlesi (yüklem fiilimsi ise **isim cümlesi** sayılır!).\n2) **Yüklemin Yerine Göre:** Kurallı (sonda) / Devrik (başta-ortada) / Eksiltili (yüklem yok).\n3) **Anlamına Göre:** Olumlu / Olumsuz (biçimce olumsuz anlamca olumlu: *Seni sevmez miyim?*).\n4) **Yapısına Göre:** Basit / Birleşik (girişik, şartlı, ki'li, iç içe) / Sıralı / Bağlı.",
+      "formulas": [
+        {
+          "name": "Öge Bulma Sırası",
+          "formula": "`1. Yüklem` → `2. Özne` → `3. Nesne` → `4. Dolaylı Tümleç / Zarf Tümleci`"
+        },
+        {
+          "name": "Girişik Birleşik Cümle",
+          "formula": "Tek yüklem + en az 1 **fiilimsi** (`-mak, -an, -ıp...`)"
+        }
+      ]
+    },
+    {
+      "topic": "Ünite 10: Anlatım Bozuklukları & Paragraf Bilgisi",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Anlama Dayalı Bozukluklar:** Gereksiz sözcük (*gizli sır, geri iade, karşılıklı mektuplaşmak*), çelişen sözcükler (*kesinlikle... olabilir*), sözcüğün yanlış anlamda kullanımı (*çekimser/çekingen, ücret/fiyat, öğretim/öğrenim, neden oldu/sağladı*), mantık/sıralama hatası (*bırakın yemek yapmayı, yumurta bile kıramaz* → ters!).\n• **Yapıya Dayalı Bozukluklar:** **Özne-yüklem uyumsuzluğu** (*Herkes geldi ama (kimse) konuşmadı*), **öge eksikliği** (*Sana güveniyor ve (seni) seviyorum*), **tamlama yanlışlığı** (*askeri ve devlet okulları* → *askeri okullar ve devlet okulları*), **çatı uyuşmazlığı** (*sorular çözülüp teslim ettim* ✗).\n• **4 Anlatım Biçimi:** **Açıklama** (bilgi verir), **Tartışma** (kanı değiştirir), **Betimleme** (sözcükle resim çizer), **Öyküleme** (olay/hareket akışı).",
+      "detailedSummary": "**1. Sınavda En Sık Sorulan 4 Anlatım Bozukluğu**\n1. **Olumlu-Olumsuz Özne Eksikliği:** `Hiçbiri derse gelmedi, (hepsi) kantine gitti.` (İkinci cümlede olumlu özne eksik!).\n2. **Ortak Nesne/Tümleç Eksikliği:** `Kitabı okudu ve (kitaptan) çok etkilendi.` (İlk fiil `-i`, ikinci fiil `-den` ister!).\n3. **Etken-Edilgen Çatı Uyuşmazlığı:** `Tüm evraklar incelenip dosyaya koyduk.` ✗ → `incelenip konuldu` veya `inceleyip koyduk` ✓.\n4. **Sözcük Karıştırma:** Olumsuz sonuç = `neden olmak/yol açmak`; olumlu sonuç = `sağlamak`. `Fiyat` = malın bedeli; `Ücret` = emeğin/hizmetin bedeli.\n\n**2. Düşünceyi Geliştirme Yolları**\nTanımlama (`... nedir?`), Karşılaştırma, Örnekleme, Tanık Gösterme (alıntı + isim), Sayısal Verilerden Yararlanma, Benzetme.",
+      "formulas": [
+        {
+          "name": "Anlama Dayalı vs Yapıya Dayalı",
+          "formula": "Anlam: gereksiz/çelişen/yanlış sözcük, mantık | Yapı: özne-yüklem, öge/ek/tamlama/çatı eksikliği"
+        },
+        {
+          "name": "4 Anlatım Biçimi",
+          "formula": "`Açıklama` (bilgi) | `Tartışma` (tez-antitez) | `Betimleme` (durgun resim) | `Öyküleme` (olay/hareket)"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "tdl01",
+      "type": "mcq",
+      "topic": "Ünite 1: Dilin Tanımı, Özellikleri & Dil-Kültür İlişkisi",
+      "tags": [
+        "Lehçe/Şive/Ağız"
+      ],
+      "difficulty": "temel",
+      "prompt": "Bir dilin yazılı metinlerle takip edilemeyen çok eski (karanlık) dönemlerinde ayrılmış, ses ve söz varlığı farkı çok büyük olan kollarına (ör. Çuvaşça ve Yakutça) ne ad verilir?",
+      "options": [
+        "Ağız",
+        "Şive",
+        "Lehçe",
+        "Argo"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Ağız aynı ülke içi yöresel söyleyiş farkıdır (Ege ağzı).",
+        "Şive bilinen tarihi dönemde ayrılan koldur (Azerice, Kazakça).",
+        "Doğru: Karanlık dönemde ayrılan kol = Lehçe (Türkçenin 2 lehçesi: Çuvaşça ve Yakutça).",
+        "Argo belli sosyal kesimlerin özel konuşma biçimidir."
+      ],
+      "solution": "Lehçe karanlık dönemde ayrıldığı için anlaşma güçtür; Türkçenin Çuvaşça ve Yakutça olmak üzere iki lehçesi vardır.",
+      "trap": "Azerice veya Kazakça lehçe değil **şive**dir!"
+    },
+    {
+      "id": "tdl02",
+      "type": "mcq",
+      "topic": "Ünite 1: Dilin Tanımı, Özellikleri & Dil-Kültür İlişkisi",
+      "tags": [
+        "Jargon/Argo"
+      ],
+      "difficulty": "temel",
+      "prompt": "Aynı meslek veya uğraş alanındaki kişilerin kendi aralarında kullandıkları özel teknik dile (ör. tıp veya hukuk terimleri) ne ad verilir?",
+      "options": [
+        "Jargon",
+        "Ağız",
+        "Lehçe",
+        "Standart dil"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Doğru: Meslek/uğraş grubunun teknik dili = Jargon.",
+        "Yöresel söyleyiş farkıdır.",
+        "Karanlık dönemde ayrılan dil koludur.",
+        "Ortak yazı dilidir."
+      ],
+      "solution": "Jargon belirli bir meslek/uzmanlık grubuna özgü dildir; argo ise daha çok sokak/belli sosyal kesimlere özgüdür.",
+      "trap": "Meslek dili = **Jargon**; kaba/gizli grup dili = **Argo**."
+    },
+    {
+      "id": "tdl03",
+      "type": "mcq",
+      "topic": "Ünite 1: Dilin Tanımı, Özellikleri & Dil-Kültür İlişkisi",
+      "tags": [
+        "Dilin Özellikleri"
+      ],
+      "difficulty": "temel",
+      "prompt": "Dilin temel nitelikleriyle ilgili aşağıdaki yargılardan hangisi **YANLIŞTIR**?",
+      "options": [
+        "Dil kendi kuralları içinde yaşayan canlı bir varlıktır.",
+        "Dil, bireylerin tek başına ve keyfi olarak değiştirebileceği bir anlaşma aracıdır.",
+        "Dil, kültürün kuşaktan kuşağa aktarılmasını sağlayan en temel taşıyıcıdır.",
+        "Türkiye Türkçesi yazı dili İstanbul ağzına dayanır."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Doğrudur.",
+        "YANLIŞ! Dil toplumsal bir kurumdur; tek bir bireyin keyfi isteğiyle değiştirilemez.",
+        "Doğrudur.",
+        "Doğrudur."
+      ],
+      "solution": "Dil toplumsal uzlaşıya dayalıdır; kuralları bireysel keyfiliğe bağlı değildir.",
+      "trap": "Dilin 'canlı' olması keyfi değiştirilebileceği anlamına gelmez."
+    },
+    {
+      "id": "tdl04",
+      "type": "mcq",
+      "topic": "Ünite 1: Dilin Tanımı, Özellikleri & Dil-Kültür İlişkisi",
+      "tags": [
+        "Ağız"
+      ],
+      "difficulty": "temel",
+      "prompt": "Aynı ülke sınırları içinde standart yazı dili aynı kalmak koşuluyla yalnızca konuşmada görülen yöresel telaffuz farklılıklarına (ör. Karadeniz, Ege, Erzurum) ne ad verilir?",
+      "options": [
+        "Lehçe",
+        "Şive",
+        "Ağız",
+        "Jargon"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Çok eski ayrılmadır.",
+        "Tarihi dönemde ayrılan koldur.",
+        "Doğru: Bölgesel konuşma farkı = Ağız.",
+        "Meslek dilidir."
+      ],
+      "solution": "Ağız yalnızca konuşma dilindeki yöresel söyleyiş farkıdır.",
+      "trap": "Bölge/il adı görüyorsan (Ege, Erzurum, Trakya) → **Ağız**."
+    },
+    {
+      "id": "tdl05",
+      "type": "mcq",
+      "topic": "Ünite 1: Dilin Tanımı, Özellikleri & Dil-Kültür İlişkisi",
+      "tags": [
+        "Dil-Kültür"
+      ],
+      "difficulty": "temel",
+      "prompt": "Aşağıdaki eşleştirmelerden hangisi sırasıyla **Lehçe – Şive – Ağız** örneklerini doğru vermektedir?",
+      "options": [
+        "Azerice – Yakutça – Ege",
+        "Yakutça – Azerice – Karadeniz",
+        "Karadeniz – Çuvaşça – Kazakça",
+        "İngilizce – Arapça – Türkçe"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Lehçe ile şive yer değiştirmiş.",
+        "Doğru: Yakutça (lehçe) – Azerice (şive) – Karadeniz (ağız).",
+        "Sıralama yanlış.",
+        "Farklı dil aileleridir."
+      ],
+      "solution": "Çuvaşça/Yakutça = Lehçe; Azerice/Kazakça/Özbekçe = Şive; Ege/Karadeniz/Erzurum = Ağız.",
+      "trap": "Lehçe denince aklına hemen **Çuvaşça ve Yakutça** gelsin!"
+    },
+    {
+      "id": "tdl06",
+      "type": "mcq",
+      "topic": "Ünite 2: Dünya Dilleri & Türkçenin Diller Arasındaki Yeri",
+      "tags": [
+        "Dil Aileleri"
+      ],
+      "difficulty": "temel",
+      "prompt": "Türkçe **yapı** ve **köken** bakımından dünya dilleri arasında nerede yer alır?",
+      "options": [
+        "Bükümlü – Hint-Avrupa",
+        "Sondan eklemeli – Ural-Altay (Altay kolu)",
+        "Tek heceli – Hami-Sami",
+        "Önden eklemeli – Ural-Altay (Ural kolu)"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "İngilizce/Farsça bu gruptadır.",
+        "Doğru: Türkçe yapıca sondan eklemeli, kökence Ural-Altay dil ailesinin Altay kolundadır.",
+        "Çince tek heceli, Arapça Hami-Sami'dir.",
+        "Türkçe önden değil sondan eklemelidir ve Ural değil Altay kolundadır."
+      ],
+      "solution": "Türkçe sondan eklemeli bir Altay dilidir.",
+      "trap": "Ural kolunda **Macarca ve Fince**; Altay kolunda **Türkçe ve Moğolca** bulunur!"
+    },
+    {
+      "id": "tdl07",
+      "type": "mcq",
+      "topic": "Ünite 2: Dünya Dilleri & Türkçenin Diller Arasındaki Yeri",
+      "tags": [
+        "Yapısal Sınıflandırma"
+      ],
+      "difficulty": "orta",
+      "prompt": "Sözcük çekimlenirken veya türetilirken kökün ses yapısının değiştiği (ör. Arapça *k-t-b → kitap, katip, mektep* veya İngilizce *go → went*) dil tipi hangisidir?",
+      "options": [
+        "Tek heceli diller",
+        "Sondan eklemeli diller",
+        "Bükümlü (Çekimli) diller",
+        "Bağlantısız diller"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Çince gibi eksiz dillerdir.",
+        "Türkçede kök değişmez.",
+        "Doğru: Kök içi ses değişimi = Bükümlü (çekimli) diller.",
+        "İlgisiz."
+      ],
+      "solution": "Hint-Avrupa ve Hami-Sami dilleri yapı bakımından bükümlü (çekimli) dillerdir.",
+      "trap": "Türkçede kök değişmez (tek istisna `ben/sen → bana/sana`)."
+    },
+    {
+      "id": "tdl08",
+      "type": "mcq",
+      "topic": "Ünite 2: Dünya Dilleri & Türkçenin Diller Arasındaki Yeri",
+      "tags": [
+        "Dil Aileleri"
+      ],
+      "difficulty": "orta",
+      "prompt": "Arapça ve Farsçanın köken bakımından bağlı oldukları dil aileleri aşağıdakilerden hangisinde doğru verilmiştir?",
+      "options": [
+        "Her ikisi de Hami-Sami ailesindedir.",
+        "Arapça Hami-Sami, Farsça Hint-Avrupa ailesindedir.",
+        "Arapça Ural-Altay, Farsça Hami-Sami ailesindedir.",
+        "Her ikisi de Hint-Avrupa ailesindedir."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Farsça Hami-Sami değildir!",
+        "Doğru: Arapça Hami-Sami, Farsça Hint-Avrupa (Hint-İran kolu) ailesindedir.",
+        "Yanlış.",
+        "Arapça Hint-Avrupa değildir."
+      ],
+      "solution": "Aynı alfabeyi kullanmalarına rağmen Arapça Hami-Sami, Farsça Hint-Avrupa dil ailesindendir.",
+      "trap": "Alfabe ortaklığı dil ailesi ortaklığı demek DEĞİLDİR!"
+    },
+    {
+      "id": "tdl09",
+      "type": "mcq",
+      "topic": "Ünite 2: Dünya Dilleri & Türkçenin Diller Arasındaki Yeri",
+      "tags": [
+        "Altay Özellikleri"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdakilerden hangisi Türkçenin de dahil olduğu Altay dillerinin ortak özelliklerinden biri **DEĞİLDİR**?",
+      "options": [
+        "Sondan eklemeli olması",
+        "Ünlü uyumunun bulunması",
+        "Sözcüklerde eril-dişil (gramatik cinsiyet) ayrımının bulunması",
+        "Sıfatların isimlerden önce gelmesi"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Ortak özelliktir.",
+        "Ortak özelliktir.",
+        "YANLIŞ! Türkçede ve Altay dillerinde gramatik cinsiyet (eril/dişil) YOKTUR!",
+        "Ortak özelliktir (`güzel ev`)."
+      ],
+      "solution": "Gramatik cinsiyet Hint-Avrupa (Almanca, Fransızca) ve Hami-Sami (Arapça) dillerinde görülür; Türkçede yoktur.",
+      "trap": "Türkçede 'o' zamiri kadın, erkek ve cansızlar için ortaktır."
+    },
+    {
+      "id": "tdl10",
+      "type": "mcq",
+      "topic": "Ünite 2: Dünya Dilleri & Türkçenin Diller Arasındaki Yeri",
+      "tags": [
+        "Yapısal Sınıflandırma"
+      ],
+      "difficulty": "temel",
+      "prompt": "Eklerin bulunmadığı, sözcüklerin cümle içindeki sırasının ve vurgu/tonlamanın anlamı belirlediği **tek heceli (yalınlayan)** dil tipinin en tipik örneği hangisidir?",
+      "options": [
+        "Çince",
+        "Macarca",
+        "Almanca",
+        "Türkçe"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Doğru: Çince ve Tibetçe tek heceli (yalınlayan) dillerdir.",
+        "Eklemelidir.",
+        "Bükümlüdür.",
+        "Eklemelidir."
+      ],
+      "solution": "Çince, Tibetçe ve Vietnamca tek heceli diller grubundadır.",
+      "trap": "Tek heceli = Çince."
+    },
+    {
+      "id": "tdl11",
+      "type": "mcq",
+      "topic": "Ünite 3: Türk Dilinin Tarihsel Gelişimi & Alfabeler",
+      "tags": [
+        "Orhun Yazıtları"
+      ],
+      "difficulty": "temel",
+      "prompt": "Türkçenin bilinen ilk yazılı belgeleri olan 8. yüzyıl **Orhun (Göktürk) Yazıtları** hangi bilim insanı tarafından 1893 yılında çözülmüştür?",
+      "options": [
+        "Kaşgarlı Mahmut",
+        "Vilhelm Thomsen",
+        "Wilhelm Radloff",
+        "Jean-François Champollion"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Divanü Lügati't-Türk yazarıdır.",
+        "Doğru: Danimarkalı dil bilimci Vilhelm Thomsen 1893'te ilk olarak 'Tengri' ve 'Türk' sözcüklerini okuyarak alfabeyi çözdü.",
+        "Radloff ilk çevirileri yaptı ama çözen Thomsen'dir.",
+        "Mısır hiyerogliflerini çözdü."
+      ],
+      "solution": "Vilhelm Thomsen 1893'te Orhun alfabesini çözdü.",
+      "trap": "Hiyeroglif = Champollion; Orhun Yazıtları = **Vilhelm Thomsen**."
+    },
+    {
+      "id": "tdl12",
+      "type": "mcq",
+      "topic": "Ünite 3: Türk Dilinin Tarihsel Gelişimi & Alfabeler",
+      "tags": [
+        "İlk Eserler"
+      ],
+      "difficulty": "temel",
+      "prompt": "Türkçenin **ilk sözlüğü ve dil bilgisi kitabı** olan *Divanü Lügati't-Türk* kimin eseridir?",
+      "options": [
+        "Yusuf Has Hacip",
+        "Kaşgarlı Mahmut",
+        "Ali Şir Nevai",
+        "Ahmet Yesevi"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Kutadgu Bilig yazarıdır.",
+        "Doğru: Kaşgarlı Mahmut (1072–1074, Karahanlı dönemi).",
+        "Muhakemetü'l-Lügateyn yazarıdır.",
+        "Divan-ı Hikmet yazarıdır."
+      ],
+      "solution": "Kaşgarlı Mahmut, Araplara Türkçeyi öğretmek ve Türkçenin zenginliğini göstermek amacıyla Divanü Lügati't-Türk'ü yazmıştır.",
+      "trap": "Sözlük/dil bilgisi = Kaşgarlı Mahmut; Siyasetname/mesnevi = Yusuf Has Hacip (*Kutadgu Bilig*)."
+    },
+    {
+      "id": "tdl13",
+      "type": "mcq",
+      "topic": "Ünite 3: Türk Dilinin Tarihsel Gelişimi & Alfabeler",
+      "tags": [
+        "Tarihsel Gelişim"
+      ],
+      "difficulty": "orta",
+      "prompt": "15. yüzyılda Çağatay Türkçesiyle kaleme aldığı *Muhakemetü'l-Lügateyn* (İki Dilin Karşılaştırılması) adlı eserinde Türkçenin Farsçadan üstün olduğunu kanıtlayan sanatçı kimdir?",
+      "options": [
+        "Yunus Emre",
+        "Ali Şir Nevai",
+        "Karamanoğlu Mehmet Bey",
+        "Ömer Seyfettin"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Eski Anadolu Türkçesi şairidir.",
+        "Doğru: Ali Şir Nevai Çağatay edebiyatının en büyük ismidir.",
+        "1277 Türkçe fermanını yayınladı.",
+        "1911 Yeni Lisan hareketinin öncüsüdür."
+      ],
+      "solution": "Ali Şir Nevai, Türkçenin Farsçadan daha zengin ve işlek bir dil olduğunu *Muhakemetü'l-Lügateyn* ile ortaya koydu.",
+      "trap": "Arapçaya karşı savunma = Kaşgarlı Mahmut; Farsçaya karşı savunma = **Ali Şir Nevai**!"
+    },
+    {
+      "id": "tdl14",
+      "type": "mcq",
+      "topic": "Ünite 3: Türk Dilinin Tarihsel Gelişimi & Alfabeler",
+      "tags": [
+        "Alfabeler"
+      ],
+      "difficulty": "temel",
+      "prompt": "Türklerin tarih boyunca kullandığı alfabelerden hangileri doğrudan **Türklerin kendi geliştirdiği milli alfabeler** arasında sayılır?",
+      "options": [
+        "Arap ve Latin alfabeleri",
+        "Göktürk ve Uygur alfabeleri",
+        "Kiril ve Latin alfabeleri",
+        "Arap ve Kiril alfabeleri"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sonradan benimsenmiştir.",
+        "Doğru: Göktürk (38 harf) ve Uygur alfabeleri Türklerin ilk milli alfabeleridir.",
+        "Sonradan benimsenmiştir.",
+        "Sonradan benimsenmiştir."
+      ],
+      "solution": "Türkler tarih boyunca sırasıyla Göktürk, Uygur, Arap, Kiril ve Latin alfabelerini kullanmıştır.",
+      "trap": "Latin temelli yeni Türk alfabesi **1 Kasım 1928**'de (29 harf) kabul edildi."
+    },
+    {
+      "id": "tdl15",
+      "type": "mcq",
+      "topic": "Ünite 3: Türk Dilinin Tarihsel Gelişimi & Alfabeler",
+      "tags": [
+        "Yeni Lisan"
+      ],
+      "difficulty": "orta",
+      "prompt": "1911 yılında Selanik'te çıkarılan *Genç Kalemler* dergisinde **Yeni Lisan** makalesini yayınlayarak Milli Edebiyat ve sade Türkçe akımını başlatan yazar kimdir?",
+      "options": [
+        "Namık Kemal",
+        "Ömer Seyfettin",
+        "Tevfik Fikret",
+        "Ahmet Mithat Efendi"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Tanzimat dönemi yazarıdır.",
+        "Doğru: Ömer Seyfettin (Ali Canip Yöntem ve Ziya Gökalp ile) Yeni Lisan hareketini başlattı.",
+        "Servet-i Fünun şairidir.",
+        "Tanzimat dönemi yazarıdır."
+      ],
+      "solution": "Yeni Lisan hareketi Arapça-Farsça tamlamaları atıp İstanbul Türkçesini yazı dili yapmayı savundu.",
+      "trap": "Genç Kalemler (1911) = **Yeni Lisan** (Ömer Seyfettin)."
+    },
+    {
+      "id": "tdl16",
+      "type": "mcq",
+      "topic": "Ünite 4: Ses Bilgisi (Ünlüler, Ünsüzler & Ses Olayları)",
+      "tags": [
+        "Ünlü Daralması"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki sözcüklerin hangisinde **ünlü daralması** vardır?",
+      "options": [
+        "geliyor",
+        "okuyor",
+        "anlıyor",
+        "koşuyor"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "`gel-(i)yor` — kök ünsüzle bitiyor, daralma YOK (yardımcı ünlüdür).",
+        "`oku-yor` — kök zaten dar ünlü (`u`) ile bitiyor, daralma YOK.",
+        "Doğru: `anla-yor → anlıyor` (`a` geniş ünlüsü `ı` dar ünlüsüne dönüştü!).",
+        "`koş-(u)yor` — kök ünsüzle bitiyor, daralma YOK."
+      ],
+      "solution": "Ünlü daralması yalnızca `a` veya `e` ile biten fiil kök/gövdelerinde olur (`anla- → anlıyor`, `bekle- → bekliyor`).",
+      "trap": "Her `-yor` eki alan fiilde daralma YOKTUR! Kökün son harfi `a` veya `e` mi diye kontrol et!"
+    },
+    {
+      "id": "tdl17",
+      "type": "mcq",
+      "topic": "Ünite 4: Ses Bilgisi (Ünlüler, Ünsüzler & Ses Olayları)",
+      "tags": [
+        "Ünsüz Benzeşmesi"
+      ],
+      "difficulty": "temel",
+      "prompt": "Aşağıdaki kullanımların hangisinde **ünsüz benzeşmesi (sertleşmesi)** kuralına uyulmadığı için yazım yanlışı vardır?",
+      "options": [
+        "1923'te",
+        "saat 15.00'te",
+        "2025'de",
+        "sınıfta"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "`üç` → `ç` sert → `'te` doğru.",
+        "`on beş` → `ş` sert → `'te` doğru.",
+        "YANLIŞ! `beş` sert ünsüz (`ş`) ile biter → doğrusu **`2025'te`** olmalıdır!",
+        "`sınıf` → `f` sert → `-ta` doğru."
+      ],
+      "solution": "`f, s, t, k, ç, ş, h, p` ile biten sayı/sözcüklerden sonra `-de/-da` mutlaka `-te/-ta` olur (`2025'te`).",
+      "trap": "Sayılarda son rakamın **okunuşuna** bak: `3 (üç), 4 (dört), 5 (beş), 40 (kırk), 60 (altmış), 70 (yetmiş)` hep sert biter!"
+    },
+    {
+      "id": "tdl18",
+      "type": "mcq",
+      "topic": "Ünite 4: Ses Bilgisi (Ünlüler, Ünsüzler & Ses Olayları)",
+      "tags": [
+        "Büyük Ünlü Uyumu"
+      ],
+      "difficulty": "temel",
+      "prompt": "Aşağıdaki eklerden hangisi eklendiği sözcükte **büyük ünlü uyumunu bozabilir**?",
+      "options": [
+        "-lar / -ler",
+        "-ken",
+        "-de / -da",
+        "-lık / -lik"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "İki biçimli olduğu için uyumu bozmaz.",
+        "Doğru: `-ken` tek biçimli ince ek olduğu için kalın ünlülü sözcüklerde uyumu bozar (`çalışırken`).",
+        "Uyumu bozmaz.",
+        "Uyumu bozmaz."
+      ],
+      "solution": "Büyük ünlü uyumunu bozan 7 ek: `-yor, -ken, -ki, -leyin, -mtırak, -gil, -daş`.",
+      "trap": "Tek biçimli ekler uyumu bozar."
+    },
+    {
+      "id": "tdl19",
+      "type": "mcq",
+      "topic": "Ünite 4: Ses Bilgisi (Ünlüler, Ünsüzler & Ses Olayları)",
+      "tags": [
+        "Ünsüz Yumuşaması"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki sözcüklerin hangisi ünlüyle başlayan bir ek aldığında **yazıda ünsüz yumuşamasına uğramaz**?",
+      "options": [
+        "kitap",
+        "ağaç",
+        "hukuk",
+        "renk"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "`kitabı` — yumuşar.",
+        "`ağacı` — yumuşar.",
+        "Doğru: Arapça kökenli `hukuk` yumuşamaz → `hukuku` (`hukuğu` YANLIŞ!).",
+        "`rengi` — yumuşar."
+      ],
+      "solution": "Yabancı kökenli `hukuk, millet, devlet, sanat, ahlak, cumhuriyet` gibi sözcükler ünsüz yumuşamasına aykırıdır.",
+      "trap": "`hukuğu` değil **`hukuku`**, `evrağı` değil **`evrakı`**!"
+    },
+    {
+      "id": "tdl20",
+      "type": "mcq",
+      "topic": "Ünite 4: Ses Bilgisi (Ünlüler, Ünsüzler & Ses Olayları)",
+      "tags": [
+        "Ünlü Düşmesi"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki sözcüklerin hangisinde **türeme (yapım eki alma) sırasında** ünlü düşmesi olmuştur?",
+      "options": [
+        "burnu",
+        "şehri",
+        "kavşak",
+        "aklı"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "`burun+u` → çekim eki alırken düştü.",
+        "`şehir+i` → çekim eki alırken düştü.",
+        "Doğru: `kavuş-ak → kavşak` (yapım eki alırken `u` düştü! Benzeri: `ayır-ı → ayrı`, `oyun-a → oyna`, `sarı-ar → sarar`).",
+        "`akıl+ı` → çekim eki alırken düştü."
+      ],
+      "solution": "`kavuş-` fiilinden `-ak` yapım ekiyle türetilirken `u` ünlüsü düşerek `kavşak` olmuştur.",
+      "trap": "Sorunun 'türeme sırasında' diye belirtmesine dikkat et!"
+    },
+    {
+      "id": "tdl21",
+      "type": "mcq",
+      "topic": "Ünite 5: Şekil Bilgisi (Kök, Ekler & Sözcük Yapısı)",
+      "tags": [
+        "Yapı"
+      ],
+      "difficulty": "temel",
+      "prompt": "Aşağıdaki sözcüklerden hangisi yapı bakımından **basittir** (hiç yapım eki almamıştır)?",
+      "options": [
+        "gözlükçü",
+        "kitaplarımızdan",
+        "yazıcı",
+        "bilgisayar"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "`göz-lük-çü` — 2 yapım eki (türemiş).",
+        "Doğru: `kitap-lar-ımız-dan` — yalnızca çoğul, iyelik ve ayrılma **çekim ekleri** almış (basit!).",
+        "`yaz-ıcı` — yapım eki var (türemiş).",
+        "`bilgi+sayar` — birleşik."
+      ],
+      "solution": "Bir sözcük ne kadar uzun olursa olsun yalnızca çekim eki aldıysa yapıca **basittir**.",
+      "trap": "Uzun sözcük = türemiş demek DEĞİLDİR! Yapım eki var mı diye bak."
+    },
+    {
+      "id": "tdl22",
+      "type": "mcq",
+      "topic": "Ünite 5: Şekil Bilgisi (Kök, Ekler & Sözcük Yapısı)",
+      "tags": [
+        "İyelik vs Belirtme"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki cümlelerin hangisinde altı çizili (`*...*`) sözcükteki `-i/-ı` eki **belirtme hal eki** değil, **3. tekil iyelik ekidir**?",
+      "options": [
+        "*Evi* dün baştan aşağı boyadık.",
+        "*Kalemi* masanın üzerinden aldı.",
+        "*Sesi* çok uzaklardan duyuluyordu.",
+        "*Kitabı* bir gecede bitirdi."
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Neyi boyadık? Evi → belirtme hal eki.",
+        "Neyi aldı? Kalemi → belirtme hal eki.",
+        "Doğru: **(Onun) sesi** duyuluyordu → 3. tekil iyelik eki (özne görevinde!).",
+        "Neyi bitirdi? Kitabı → belirtme hal eki."
+      ],
+      "solution": "Başına `onun` getirilebiliyorsa iyelik ekidir: `(Onun) sesi`.",
+      "trap": "İyelik eki almış sözcük cümlede özne olabilir; belirtme hal eki alan sözcük mutlaka **belirtili nesnedir**!"
+    },
+    {
+      "id": "tdl23",
+      "type": "mcq",
+      "topic": "Ünite 5: Şekil Bilgisi (Kök, Ekler & Sözcük Yapısı)",
+      "tags": [
+        "Kök Türleri"
+      ],
+      "difficulty": "orta",
+      "prompt": "Hem isim hem fiil olarak kullanılabilen ve aralarında **anlam ilgisi bulunan** köklere (ör. `boya / boya-`, `barış / barış-`) ne ad verilir?",
+      "options": [
+        "Sesteş kök",
+        "Ortak (Kökteş) kök",
+        "Yansıma kök",
+        "Ek fiil"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sesteş kökte anlam ilgisi YOKTUR (`gül` çiçek / `gül-` fiil).",
+        "Doğru: Aralarında anlam bağı varsa **ortak (kökteş) kök**tür.",
+        "Doğa seslerinden oluşur (`şırıl, pat`).",
+        "Ek fiil ek türüdür."
+      ],
+      "solution": "Anlam bağı varsa ortak/kökteş (`boya, barış, eski, güven`); anlam bağı yoksa sesteş (`yaz, gül, yüz`).",
+      "trap": "Sesteş ≠ Ortak kök!"
+    },
+    {
+      "id": "tdl24",
+      "type": "mcq",
+      "topic": "Ünite 5: Şekil Bilgisi (Kök, Ekler & Sözcük Yapısı)",
+      "tags": [
+        "Ekler"
+      ],
+      "difficulty": "orta",
+      "prompt": "Türkçede genel kural 'önce yapım eki, sonra çekim eki'dir. Aşağıdaki sözcüklerin hangisinde **çekim eki yapım ekinden önce** gelerek bu kurala istisna oluşturmuştur?",
+      "options": [
+        "gözlükler",
+        "evdeki",
+        "yazıcılar",
+        "sınıfta"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "`göz-lük` (yapım) + `-ler` (çekim) — kurallı.",
+        "Doğru: `ev-de` (bulunma çekim eki) + `-ki` (sıfat yapan yapım eki)!",
+        "`yaz-ıcı` (yapım) + `-lar` (çekim) — kurallı.",
+        "Sadece çekim eki var."
+      ],
+      "solution": "`ev-de-ki`, `anne-m-siz`, `dayı-m-gil` gibi örneklerde çekim eki yapım ekinden önce gelir.",
+      "trap": "Sıfat yapan `-ki` bir yapım ekidir."
+    },
+    {
+      "id": "tdl25",
+      "type": "mcq",
+      "topic": "Ünite 5: Şekil Bilgisi (Kök, Ekler & Sözcük Yapısı)",
+      "tags": [
+        "Fiilimsiler"
+      ],
+      "difficulty": "temel",
+      "prompt": "Fiilimsilerin (isim-fiil, sıfat-fiil, zarf-fiil) aldığı ekler hangi ek grubuna girer ve fiilimsiler yapıca nasıl sözcüklerdir?",
+      "options": [
+        "Çekim eki – Basit sözcük",
+        "Yapım eki – Türemiş sözcük",
+        "İyelik eki – Birleşik sözcük",
+        "Hal eki – Basit sözcük"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Yanlış.",
+        "Doğru: Tüm fiilimsi ekleri fiilden isim/sıfat/zarf türeten **yapım ekleridir**, bu yüzden her fiilimsi **türemiş** sözcüktür!",
+        "Yanlış.",
+        "Yanlış."
+      ],
+      "solution": "Fiilimsi ekleri sözcüğün türünü değiştirdiği için yapım ekidir (`okumak`, `gelen`, `koşarak` → türemiş).",
+      "trap": "Sınavda 'hangisi türemiştir?' sorusunda fiilimsileri sakın atlama!"
+    },
+    {
+      "id": "tdl26",
+      "type": "mcq",
+      "topic": "Ünite 6: Yazım Kuralları I (Büyük Harfler, de/da, ki, mi & Sayılar)",
+      "tags": [
+        "Büyük Harfler"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki cümlelerin hangisinde büyük harflerin yazımıyla ilgili bir **yanlışlık** vardır?",
+      "options": [
+        "Sınav 25 Aralık 2026 Cuma günü yapılacak.",
+        "Doğu Anadolu'da kışlar çok sert geçer.",
+        "İzmir İli, Ege Bölgesi'nin en büyük kentidir.",
+        "Ay, Dünya'nın etrafında döner."
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Belirli tarih olduğu için `Aralık` ve `Cuma` büyük — doğru.",
+        "Yön özel addan önce — `Doğu` büyük, doğru.",
+        "YANLIŞ! Özel ada dahil olmayan `il, ilçe, köy, belde` küçük yazılır: **`İzmir ili`**!",
+        "Astronomi terimi olduğu için `Ay` ve `Dünya` büyük — doğru."
+      ],
+      "solution": "`İzmir ili`, `Buca ilçesi`, `Çiçekli köyü` — `il, ilçe, köy` sözcükleri küçük harfle başlar.",
+      "trap": "`Ege Bölgesi` (B büyük), ama `İzmir ili` (i küçük)!"
+    },
+    {
+      "id": "tdl27",
+      "type": "mcq",
+      "topic": "Ünite 6: Yazım Kuralları I (Büyük Harfler, de/da, ki, mi & Sayılar)",
+      "tags": [
+        "de/da",
+        "ki"
+      ],
+      "difficulty": "temel",
+      "prompt": "Aşağıdaki cümlelerin hangisinde `de/da` veya `ki`'nin yazımı **YANLIŞTIR**?",
+      "options": [
+        "Sen de bizimle kütüphaneye gelmelisin.",
+        "Evdeki hesap çarşıya uymaz.",
+        "O kadar çalıştıki sınavdan tam puan aldı.",
+        "Mademki geldin, biraz daha otur."
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "`de` bağlaç, ayrı — doğru.",
+        "`evdekiler` anlamlı → ek, bitişik — doğru.",
+        "YANLIŞ! `çalıştı ki` bağlaçtır, **ayrı** yazılmalıdır!",
+        "`mademki` SOMBaHÇeM istisnasıdır, bitişik — doğru."
+      ],
+      "solution": "Fiilden sonra gelen `ki` her zaman bağlaçtır ve ayrı yazılır (`çalıştı ki`).",
+      "trap": "Fiil + `ki` = daima ayrı!"
+    },
+    {
+      "id": "tdl28",
+      "type": "mcq",
+      "topic": "Ünite 6: Yazım Kuralları I (Büyük Harfler, de/da, ki, mi & Sayılar)",
+      "tags": [
+        "Sayılar"
+      ],
+      "difficulty": "temel",
+      "prompt": "Aşağıdaki cümlelerin hangisinde sayıların yazımıyla ilgili bir **yanlışlık** vardır?",
+      "options": [
+        "Öğrenciler sınıfa ikişer ikişer girdi.",
+        "Her öğrenciye 3'er soru dağıtıldı.",
+        "Toplantı saat 14.30'da başlayacak.",
+        "Bu kitap tam on beş bölümden oluşuyor."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Üleştirme yazıyla — doğru.",
+        "YANLIŞ! Üleştirme sayıları rakamla değil yazıyla yazılır: **`üçer`**!",
+        "Saatlerde tek nokta (`.`) kullanılır (`14:30` değil `14.30`) — doğru.",
+        "Metin içi sayılar ayrı — doğru."
+      ],
+      "solution": "TDK'ye göre üleştirme sayıları rakamla (`3'er`) değil, mutlaka yazıyla (`üçer`) yazılır.",
+      "trap": "Saatlerde de iki nokta (`14:30`) değil tek nokta (**`14.30`**) doğrudur!"
+    },
+    {
+      "id": "tdl29",
+      "type": "mcq",
+      "topic": "Ünite 6: Yazım Kuralları I (Büyük Harfler, de/da, ki, mi & Sayılar)",
+      "tags": [
+        "mi"
+      ],
+      "difficulty": "temel",
+      "prompt": "Aşağıdakilerden hangisinde soru/pekiştirme edatı `mı/mi`'nin yazımı **YANLIŞTIR**?",
+      "options": [
+        "Güzel mi güzel bir gün geçirdik.",
+        "Sen de bu sınava girecek misin?",
+        "Akşam oldu mu herkes eve döner.",
+        "Bunu gerçekten senmi söyledin?"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Pekiştirme `mi` ayrı — doğru.",
+        "Kişi eki `mi`'ye bitişir, önceki sözcükten ayrı — doğru.",
+        "Zaman anlamlı `mu` ayrı — doğru.",
+        "YANLIŞ! **`sen mi`** şeklinde ayrı yazılmalıdır."
+      ],
+      "solution": "`mı/mi/mu/mü` hangi anlamda kullanılırsa kullanılsın kendinden önceki sözcükten daima ayrı yazılır.",
+      "trap": "`geliyor musun?` → `musun` kendi içinde bitişik, `geliyor`dan ayrı!"
+    },
+    {
+      "id": "tdl30",
+      "type": "mcq",
+      "topic": "Ünite 6: Yazım Kuralları I (Büyük Harfler, de/da, ki, mi & Sayılar)",
+      "tags": [
+        "Büyük Harfler"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki tamlamalardan hangisinin yazımı TDK kurallarına göre **DOĞRUDUR**?",
+      "options": [
+        "Antep Fıstığı",
+        "Türk kahvesi",
+        "Milliyet Gazetesi",
+        "Van Kedisi"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Yanlış: `Antep fıstığı` (`f` küçük).",
+        "Doğru: Yer/millet adıyla kurulan tür adlarında ikinci sözcük küçük yazılır (`Türk kahvesi`, `Antep fıstığı`, `Van kedisi`).",
+        "Yanlış: `Milliyet gazetesi` (`g` küçük; istisna `Resmî Gazete`).",
+        "Yanlış: `Van kedisi` (`k` küçük)."
+      ],
+      "solution": "Özel adla kurulan tür adlarında ikinci sözcük küçük harfle başlar.",
+      "trap": "`Türk kahvesi`, `İngiliz anahtarı`, `Maraş dondurması` — hepsi ikinci sözcük küçük!"
+    },
+    {
+      "id": "tdl31",
+      "type": "mcq",
+      "topic": "Ünite 7: Yazım Kuralları II (Birleşik Sözcükler, Kısaltmalar & Sık Hatalar)",
+      "tags": [
+        "Kısaltmalar"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki kısaltmalara getirilen eklerden hangisinin yazımı **DOĞRUDUR**?",
+      "options": [
+        "TDK'nın",
+        "TDK'nin",
+        "kg'den",
+        "THY'na"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "YANLIŞ! Türkçede `k` harfi `ka` değil **`ke`** diye okunur!",
+        "Doğru: `Te-De-Ke'nin` → **`TDK'nin`**!",
+        "Yanlış: Ölçü kısaltmaları açılıma göre okunur → `kilogramdan` → **`kg'dan`**.",
+        "Yanlış: `Te-He-Ye'ye` → **`THY'ye`**."
+      ],
+      "solution": "Büyük harfli kısaltmalarda son harfin Türkçe okunuşu (`k = ke` → `TDK'nin`); ölçülerde açılım (`kg'dan`) esas alınır.",
+      "trap": "`TDK'nın` ve `SGK'nın` en çok düşülen TDK tuzağıdır — doğrusu **`-nin`**!"
+    },
+    {
+      "id": "tdl32",
+      "type": "mcq",
+      "topic": "Ünite 7: Yazım Kuralları II (Birleşik Sözcükler, Kısaltmalar & Sık Hatalar)",
+      "tags": [
+        "Birleşik Fiiller"
+      ],
+      "difficulty": "temel",
+      "prompt": "Aşağıdaki birleşik fiillerden hangisinin yazımı **YANLIŞTIR**?",
+      "options": [
+        "hissetmek",
+        "kaybetmek",
+        "farketmek",
+        "emretmek"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "`his+etmek` — ünsüz türemesi var, bitişik doğru.",
+        "`kayıp+etmek` — ünlü düşmesi var, bitişik doğru.",
+        "YANLIŞ! `fark etmek` sözcüğünde hiçbir ses olayı yok, **ayrı** yazılır!",
+        "`emir+etmek` — ünlü düşmesi var, bitişik doğru."
+      ],
+      "solution": "`etmek/olmak` yardımcı fiillerinde ses düşmesi veya türemesi yoksa daima ayrı yazılır (`fark etmek, terk etmek, arz etmek`).",
+      "trap": "`terketmek` ✗ → **`terk etmek`** ✓; `farketmek` ✗ → **`fark etmek`** ✓."
+    },
+    {
+      "id": "tdl33",
+      "type": "mcq",
+      "topic": "Ünite 7: Yazım Kuralları II (Birleşik Sözcükler, Kısaltmalar & Sık Hatalar)",
+      "tags": [
+        "Sık Hatalar"
+      ],
+      "difficulty": "temel",
+      "prompt": "Aşağıdaki sözcük gruplarının hangisinde **tüm sözcükler doğru** yazılmıştır?",
+      "options": [
+        "yalnız – yanlış – herkes – şarj",
+        "yanlız – yalnış – herkez – şarz",
+        "orjinal – sürpriz – herşey – birkaç",
+        "pekçok – hiçbir – eşofman – yalnız"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Doğru: dördü de TDK'ye tam uygundur!",
+        "Dördü de yanlış.",
+        "`orijinal` ve `her şey` (ayrı) olmalıydı.",
+        "`pek çok` ayrı yazılır."
+      ],
+      "solution": "Doğru yazımlar: `yalnız` (yalın+ız), `yanlış` (yanıl+ış), `herkes`, `şarj`, `orijinal`, `her şey`, `pek çok`.",
+      "trap": "`yalın → yalnız`, `yanıl- → yanlış` kökeninden aklında tut!"
+    },
+    {
+      "id": "tdl34",
+      "type": "mcq",
+      "topic": "Ünite 7: Yazım Kuralları II (Birleşik Sözcükler, Kısaltmalar & Sık Hatalar)",
+      "tags": [
+        "Birleşik İsimler"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki birleşik sözcüklerden hangisi **ayrı** yazılmalıdır?",
+      "options": [
+        "aslanağzı (çiçek)",
+        "hanımeli",
+        "köpek balığı",
+        "kuşburnu (bitki)"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "İkinci sözcük gerçek anlamını kaybetti (çiçek) → bitişik.",
+        "Anlam değişti (çiçek) → bitişik.",
+        "Doğru: `köpek balığı` gerçekten bir balıktır (ikinci sözcük anlamını koruyor) → **ayrı**!",
+        "Anlam değişti (bitki) → bitişik."
+      ],
+      "solution": "İkinci sözcük gerçek anlamını koruyorsa ayrı (`köpek balığı, çalı kuşu, deve kuşu`), kaybettiyse bitişik (`aslanağzı, keçiboynuzu`) yazılır.",
+      "trap": "Hayvan adlarında ikinci sözcük gerçek türü veriyorsa (`balık, kuş, yılan`) ayrı yazılır!"
+    },
+    {
+      "id": "tdl35",
+      "type": "mcq",
+      "topic": "Ünite 7: Yazım Kuralları II (Birleşik Sözcükler, Kısaltmalar & Sık Hatalar)",
+      "tags": [
+        "Ayrı/Bitişik"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdakilerden hangisinin yazımı TDK'ye göre **YANLIŞTIR**?",
+      "options": [
+        "ön söz",
+        "iş birliği",
+        "hafta sonu",
+        "herşey"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "`ön söz` ayrı — doğru.",
+        "`iş birliği` ayrı — doğru.",
+        "`hafta sonu` ayrı — doğru.",
+        "YANLIŞ! `şey` sözcüğü istisnasız **her zaman ayrı** yazılır: **`her şey`**!"
+      ],
+      "solution": "`ön söz, iş birliği, hafta sonu, her şey, bir şey, pek çok` hepsi ayrı yazılır.",
+      "trap": "`herşey` yazımı sınavların en hızlı yakalanan hatasıdır."
+    },
+    {
+      "id": "tdl36",
+      "type": "mcq",
+      "topic": "Ünite 8: Noktalama İşaretleri",
+      "tags": [
+        "Kesme İşareti"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki kullanımların hangisinde **kesme işareti (`'`) doğru** kullanılmıştır?",
+      "options": [
+        "Dokuz Eylül Üniversitesi'ne kayıt yaptırdı.",
+        "Türkçe'nin kurallarını iyi öğrenmeliyiz.",
+        "İzmir'e yarın sabah ulaşacağız.",
+        "Ahmet'ler bu akşam bize gelecek."
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "YANLIŞ! Kurum/kuruluş adlarına kesme işareti KONULMAZ (`Dokuz Eylül Üniversitesine`).",
+        "YANLIŞ! Yapım eki (`-çe`) almış özel addan sonra kesme KONULMAZ (`Türkçenin`).",
+        "Doğru: Özel yer adına doğrudan gelen çekim eki kesmeyle ayrılır (`İzmir'e`).",
+        "YANLIŞ! `-ler/-lar` çoğul ekinden önce kesme KONULMAZ (`Ahmetler`)."
+      ],
+      "solution": "Kurum adları, yapım eki almış özel adlar ve `-lar/-ler` eklerinde kesme işareti kullanılmaz.",
+      "trap": "Kurum/kuruluş adlarında kesme işareti yasağı (tek istisna: `Avrupa Birliği'ne`) çok sorulur!"
+    },
+    {
+      "id": "tdl37",
+      "type": "mcq",
+      "topic": "Ünite 8: Noktalama İşaretleri",
+      "tags": [
+        "Virgül"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki cümlelerin hangisinde **virgül (`,`) yanlış** kullanılmıştır?",
+      "options": [
+        "Pazardan elma, armut, kiraz aldım.",
+        "Çalışırsan, bu sınavı mutlaka kazanırsın.",
+        "Genç, doktorun odasına sessizce girdi.",
+        "Evet, yarın sabah buluşalım."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Eş görevli sözcükleri ayırır — doğru.",
+        "YANLIŞ! Şart eki `-sa/-se` alan sözcükten sonra virgül KONULMAZ!",
+        "Anlam karışıklığını önler — doğru.",
+        "Ret/kabul sözcüğünden sonra virgül — doğru."
+      ],
+      "solution": "Tek bir şart eki (`-sa/-se`) veya tek bir zarf-fiilden (`-ıp`) sonra virgül kullanılmaz.",
+      "trap": "Virgül yasağı: `ve`, `hem...hem`, tek `zarf-fiil`, `-sa/-se` şart eki!"
+    },
+    {
+      "id": "tdl38",
+      "type": "mcq",
+      "topic": "Ünite 8: Noktalama İşaretleri",
+      "tags": [
+        "Noktalı Virgül"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki cümlelerin hangisinde **noktalı virgül (`;`)** kullanılması gereklidir?",
+      "options": [
+        "Erkek çocuklara Doğan, Tuğrul, Aslan ( ) kız çocuklara İnci, Çiçek, Gönül adları verilir.",
+        "Sana bir sırrımı söyleyeceğim ( ) yarın taşınıyorum.",
+        "Bugün hava çok güzel ( ) dışarı çıkalım mı?",
+        "Hey ( ) beni de bekle!"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Doğru: Cümle içinde virgüllerle ayrılmış iki ayrı takımı (erkek/kız adları) ayırmak için `;` kullanılır!",
+        "Açıklama cümlesi öncesi `:` gerekir.",
+        "Virgül yeterlidir (içeride başka virgül yok).",
+        "Ünlem `!` veya virgül `,` gerekir."
+      ],
+      "solution": "Noktalı virgül, içinde zaten virgül bulunan türleri, takımları veya sıralı cümleleri ayırmak için kullanılır.",
+      "trap": "Virgül olmayan cümleye durduk yere `;` koyma!"
+    },
+    {
+      "id": "tdl39",
+      "type": "mcq",
+      "topic": "Ünite 8: Noktalama İşaretleri",
+      "tags": [
+        "İki Nokta"
+      ],
+      "difficulty": "orta",
+      "prompt": "İki noktadan (`:`) sonra gelen bölümle ilgili aşağıdakilerden hangisi **DOĞRUDUR**?",
+      "options": [
+        "Her zaman büyük harfle başlanır.",
+        "Her zaman küçük harfle başlanır.",
+        "Tam bir cümle geliyorsa büyük harfle, yalnızca örnekler sıralanıyorsa küçük harfle başlanır.",
+        "Sadece soru cümlelerinden önce kullanılır."
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Örnek sıralamasında küçük başlar.",
+        "Tam cümlede büyük başlar.",
+        "Doğru: TDK kesin kuralıdır.",
+        "Yanlış."
+      ],
+      "solution": "Örnek: `Üç renk seçtik: mavi, yeşil, sarı.` (küçük) vs `Kural basittir: Herkes vaktinde gelecek.` (büyük).",
+      "trap": "Özel ad değilse örnek listesi küçük harfle başlar!"
+    },
+    {
+      "id": "tdl40",
+      "type": "mcq",
+      "topic": "Ünite 8: Noktalama İşaretleri",
+      "tags": [
+        "Üç Nokta"
+      ],
+      "difficulty": "temel",
+      "prompt": "Aşağıdaki cümlelerin hangisinin sonuna **üç nokta (`...`) yerine nokta (`.`)** konulmalıdır?",
+      "options": [
+        "Karşımızda yemyeşil ormanlar, masmavi bir deniz...",
+        "Kütüphanede pek çok türde kitap var: roman, öykü, şiir...",
+        "İki temel sınavımız kaldı: Fizik ve Calculus...",
+        "Gökyüzünde bembeyaz bulutlar, sessiz bir rüzgâr..."
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Yüklemsiz (eksiltili) cümle → `...` doğru.",
+        "Örnekler devam edebilir (`pek çok`) → `...` doğru.",
+        "Doğru: 'İki temel sınav' diyerek sayı tam verildiği ve ikisi de sayıldığı için sonuna **nokta (`.`)** konur!",
+        "Eksiltili cümle → `...` doğru."
+      ],
+      "solution": "Sayı belirtilip tüm örnekler eksiksiz sayılmışsa cümle tamamlanmıştır, sonuna nokta konur.",
+      "trap": "'İki / üç şey' deyip tamamını saydıysa `...` DEĞİL, `.`!"
+    },
+    {
+      "id": "tdl41",
+      "type": "mcq",
+      "topic": "Ünite 9: Cümlenin Ögeleri & Cümle Türleri",
+      "tags": [
+        "Ögeler"
+      ],
+      "difficulty": "orta",
+      "prompt": "'Dün akşam kütüphanede eski bir arkadaşımı gördüm.' cümlesinin öge dizilişi aşağıdakilerden hangisidir?",
+      "options": [
+        "Zarf Tümleci – Dolaylı Tümleç – Belirtili Nesne – Yüklem",
+        "Özne – Dolaylı Tümleç – Belirtisiz Nesne – Yüklem",
+        "Zarf Tümleci – Zarf Tümleci – Özne – Yüklem",
+        "Dolaylı Tümleç – Belirtili Nesne – Zarf Tümleci – Yüklem"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Doğru: Ne zaman? `Dün akşam` (ZT) | Nerede? `kütüphanede` (DT) | Kimi? `eski bir arkadaşımı` (BN) | `gördüm` (Y, gizli özne: ben).",
+        "Özne gizlidir (`ben`).",
+        "`eski bir arkadaşımı` özne değil belirtili nesnedir.",
+        "Sıra yanlış."
+      ],
+      "solution": "`Dün akşam` (ZT) / `kütüphanede` (DT) / `eski bir arkadaşımı` (BN — tamlama bölünmez!) / `gördüm` (Y).",
+      "trap": "Sıfat tamlaması (`eski bir arkadaşımı`) asla bölünmez!"
+    },
+    {
+      "id": "tdl42",
+      "type": "mcq",
+      "topic": "Ünite 9: Cümlenin Ögeleri & Cümle Türleri",
+      "tags": [
+        "Cümle Türleri"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki cümlelerden hangisi yapısına göre **girişik birleşik** cümledir?",
+      "options": [
+        "Sabah erkenden kalktım, kahvaltımı yaptım.",
+        "Ders çalışmak için kütüphaneye gitti.",
+        "Hava çok soğuktu ama dışarı çıktık.",
+        "Dün akşam evde kitap okudum."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "İki yüklem virgülle ayrılmış → sıralı cümle.",
+        "Doğru: Tek yüklem (`gitti`) + içinde fiilimsi (`çalışmak` — isim-fiil) var → girişik birleşik cümle!",
+        "İki yüklem `ama` bağlacıyla bağlanmış → bağlı cümle.",
+        "Tek yüklem, fiilimsi yok → basit cümle."
+      ],
+      "solution": "İçinde en az bir fiilimsi bulunan tek yüklemli cümleler girişik birleşik cümledir.",
+      "trap": "Fiilimsi = **Girişik birleşik cümle**!"
+    },
+    {
+      "id": "tdl43",
+      "type": "mcq",
+      "topic": "Ünite 9: Cümlenin Ögeleri & Cümle Türleri",
+      "tags": [
+        "Özne"
+      ],
+      "difficulty": "temel",
+      "prompt": "'Sınav sonuçları bu sabah okulun sitesinde açıklandı.' cümlesindeki **'Sınav sonuçları'** ögesi aşağıdakilerden hangisidir?",
+      "options": [
+        "Gerçek özne",
+        "Sözde özne",
+        "Belirtisiz nesne",
+        "Dolaylı tümleç"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Açıklama işini yapan belli değil (edilgen çatı: `açıkla-n-dı`).",
+        "Doğru: Edilgen çatılı cümlede işten etkilenen öge **sözde özne**dir!",
+        "Edilgen cümlede nesne değil sözde özne bulunur.",
+        "Yer bildirmiyor."
+      ],
+      "solution": "`açıklandı` edilgen fiildir; 'Açıklanan ne?' → `Sınav sonuçları` (Sözde Özne).",
+      "trap": "Edilgen (`-l/-n`) fiilde 'ne?' sorusu nesneyi değil **sözde özneyi** verir!"
+    },
+    {
+      "id": "tdl44",
+      "type": "mcq",
+      "topic": "Ünite 9: Cümlenin Ögeleri & Cümle Türleri",
+      "tags": [
+        "Cümle Türleri"
+      ],
+      "difficulty": "orta",
+      "prompt": "'En büyük hayali iyi bir mühendis olmaktı.' cümlesi **yükleminin türüne** göre nasıl bir cümledir?",
+      "options": [
+        "Fiil cümlesi",
+        "İsim cümlesi",
+        "Eksiltili cümle",
+        "Devrik cümle"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "TUZAK! `olmak` fiil köklü ama `-mak` isim-fiil ekiyle **fiilimsi** olmuş!",
+        "Doğru: Yüklemi fiilimsi (`olmaktı`) olan cümleler **isim cümlesi** sayılır!",
+        "Yüklem var.",
+        "Yüklem sonda, kurallıdır."
+      ],
+      "solution": "Fiilimsiler ek fiil alarak yüklem olduğunda cümle **isim cümlesi** kabul edilir.",
+      "trap": "Yüklem fiilimsi ise (ör. `olmaktı, gelendir`) → **İSİM cümlesi**!"
+    },
+    {
+      "id": "tdl45",
+      "type": "mcq",
+      "topic": "Ünite 9: Cümlenin Ögeleri & Cümle Türleri",
+      "tags": [
+        "Cümle Türleri"
+      ],
+      "difficulty": "temel",
+      "prompt": "Aşağıdaki cümlelerden hangisi **biçimce olumsuz, anlamca olumludur**?",
+      "options": [
+        "Bugün derse gitmeyeceğim.",
+        "Bu güzel havada insan hiç dışarı çıkmaz mı?",
+        "Ne aradı ne de sordu.",
+        "Sınavı başarıyla geçti."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Hem biçimce hem anlamca olumsuz.",
+        "Doğru: `-maz` olumsuzluk eki var (biçimce olumsuz), ama anlamı 'elbette dışarı çıkar' (anlamca olumlu)!",
+        "Biçimce olumlu, anlamca olumsuz ('aramadı, sormadı').",
+        "Hem biçimce hem anlamca olumlu."
+      ],
+      "solution": "Sözde soru yoluyla olumsuzluk eki olumlu anlam üretir.",
+      "trap": "`Ne... ne...` cümleleri **biçimce olumlu, anlamca olumsuz**dur!"
+    },
+    {
+      "id": "tdl46",
+      "type": "mcq",
+      "topic": "Ünite 10: Anlatım Bozuklukları & Paragraf Bilgisi",
+      "tags": [
+        "Anlatım Bozukluğu"
+      ],
+      "difficulty": "orta",
+      "prompt": "'Bu yüksek gürültü, öğrencilerin derse odaklanmasını sağladı.' cümlesindeki anlatım bozukluğunun sebebi nedir?",
+      "options": [
+        "Gereksiz sözcük kullanımı",
+        "Sözcüğün yanlış anlamda kullanımı",
+        "Özne-yüklem uyumsuzluğu",
+        "Tamlama yanlışlığı"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Gereksiz sözcük yok.",
+        "Doğru: Olumsuz bir durum (yüksek gürültü) için `sağladı` değil, odaklanmasını `engelledi` / dikkat dağılmasına `neden oldu` kullanılmalıdır!",
+        "Uyumsuzluk yok.",
+        "Tamlama hatası yok."
+      ],
+      "solution": "`Sağlamak` olumlu, `neden olmak / yol açmak` olumsuz sonuçlar için kullanılır.",
+      "trap": "`neden olmak` (-) vs `sağlamak` (+) ayrımı çok sorulur!"
+    },
+    {
+      "id": "tdl47",
+      "type": "mcq",
+      "topic": "Ünite 10: Anlatım Bozuklukları & Paragraf Bilgisi",
+      "tags": [
+        "Anlatım Bozukluğu"
+      ],
+      "difficulty": "orta",
+      "prompt": "'Sana her zaman güvendim ve destekledim.' cümlesindeki anlatım bozukluğu nasıl giderilir?",
+      "options": [
+        "`her zaman` sözü çıkarılarak",
+        "`ve` bağlacından sonra **`seni`** (nesne) getirilerek",
+        "`güvendim` yerine `güveniyorum` yazılarak",
+        "Cümlede anlatım bozukluğu yoktur."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sorunu çözmez.",
+        "Doğru: `güvendim` dolaylı tümleç (`sana`), `destekledim` ise belirtili nesne (`seni`) ister → **nesne eksikliği**!",
+        "Zaman uyumu sorunu değil.",
+        "Açık bir öge eksikliği vardır."
+      ],
+      "solution": "İki fiil farklı hal eki istiyorsa ortak öge kullanılamaz: `Sana güvendim ve seni destekledim.`",
+      "trap": "Sıralı/bağlı cümlelerde her fiilin istediği tümleci tek tek kontrol et!"
+    },
+    {
+      "id": "tdl48",
+      "type": "mcq",
+      "topic": "Ünite 10: Anlatım Bozuklukları & Paragraf Bilgisi",
+      "tags": [
+        "Anlatım Bozukluğu"
+      ],
+      "difficulty": "orta",
+      "prompt": "'Tüm başvuru belgeleri eksiksiz toplanıp görevliye teslim ettik.' cümlesindeki anlatım bozukluğunun türü nedir?",
+      "options": [
+        "Çatı uyuşmazlığı",
+        "Mantık hatası",
+        "Gereksiz sözcük",
+        "Deyim yanlışlığı"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Doğru: `toplanıp` edilgen, `teslim ettik` etken! İkisi de etken (`toplayıp teslim ettik`) veya ikisi de edilgen (`toplanıp teslim edildi`) olmalıdır.",
+        "Mantık hatası değil.",
+        "Gereksiz sözcük yok.",
+        "Deyim yok."
+      ],
+      "solution": "Aynı cümlede fiilimsi edilgen, yüklem etken (veya tersi) olursa **çatı uyuşmazlığı** doğar.",
+      "trap": "Fiilimsi + yüklem çatısı aynı olmalı: Etken–Etken veya Edilgen–Edilgen!"
+    },
+    {
+      "id": "tdl49",
+      "type": "mcq",
+      "topic": "Ünite 10: Anlatım Bozuklukları & Paragraf Bilgisi",
+      "tags": [
+        "Anlatım Bozukluğu"
+      ],
+      "difficulty": "temel",
+      "prompt": "Aşağıdaki cümlelerin hangisinde **anlamca çelişen sözcüklerin** bir arada kullanılmasından kaynaklanan anlatım bozukluğu vardır?",
+      "options": [
+        "Eminim ki bu akşam kesinlikle yağmur yağabilir.",
+        "İki arkadaş uzun süre karşılıklı mektuplaştı.",
+        "Bırakın bisiklet sürmeyi, araba bile kullanamaz.",
+        "Hiçbiri derse girmedi, bahçede oturdu."
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Doğru: `Eminim / kesinlikle` (kesinlik) ile `-abilir` (olasılık) birbiriyle çelişir!",
+        "Gereksiz sözcük (`karşılıklı` zaten `-leş` içinde var).",
+        "Mantık/sıralama hatası (ters olmalı: bırakın araba kullanmayı, bisiklet bile süremez).",
+        "Özne eksikliği (`hepsi` bahçede oturdu)."
+      ],
+      "solution": "Kesinlik bildiren sözcüklerle (`kesinlikle, elbette, şüphesiz`) olasılık bildiren ifadeler (`galiba, -abilir, belki`) aynı cümlede kullanılamaz.",
+      "trap": "Dört şık 4 ayrı bozukluk türünü özetliyor — hepsini aklında tut!"
+    },
+    {
+      "id": "tdl50",
+      "type": "mcq",
+      "topic": "Ünite 10: Anlatım Bozuklukları & Paragraf Bilgisi",
+      "tags": [
+        "Anlatım Biçimleri"
+      ],
+      "difficulty": "temel",
+      "prompt": "Bir yazarın yerleşik bir kanıyı çürütmek, kendi görüşünü savunmak ve okuyucunun düşüncesini değiştirmek amacıyla kullandığı anlatım biçimi hangisidir?",
+      "options": [
+        "Betimleme",
+        "Öyküleme",
+        "Tartışma",
+        "Açıklama"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Varlıkları göz önünde canlandırır.",
+        "Olay ve hareket akışı anlatır.",
+        "Doğru: Kanı değiştirme / tez-antitez = Tartışma.",
+        "Nesnel bilgi verir, kanı değiştirme amacı gütmez."
+      ],
+      "solution": "Tartışmacı anlatımda yazar karşıt görüşü çürütüp kendi tezini kabul ettirmeye çalışır.",
+      "trap": "Bilgi vermek = **Açıklama**; ikna etmek / kanı değiştirmek = **Tartışma**!"
+    }
+  ]
+}

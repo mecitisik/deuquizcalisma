@@ -1,0 +1,1465 @@
+{
+  "id": "ata1001-inkilap-1",
+  "contentVersion": 2,
+  "title": "ATA 1001 — Atatürk İlkeleri ve İnkılap Tarihi I (Full Test + Detaylı Anlatım)",
+  "description": "1. Yarıyıl müfredatının tamamını (İnkılap Kavramı & Osmanlı'nın Çöküşü → Lozan & Cumhuriyet'in İlanı) kapsayan 50 soruluk tam test havuzu, özenli Çok Özet / Az Özet ders anlatımı ve ünite bazlı kronoloji/kodlama kartları.",
+  "referenceSheet": [
+    {
+      "title": "Kritik Kronoloji (1918–1923)",
+      "items": [
+        "**30 Ekim 1918:** Mondros Ateşkes Antlaşması | **15 Mayıs 1919:** İzmir'in İşgali",
+        "**19 Mayıs 1919:** Samsun'a Çıkış → **28 Mayıs:** Havza → **22 Haziran:** Amasya Genelgesi",
+        "**23 Temmuz–7 Ağustos 1919:** Erzurum Kongresi → **4–11 Eylül 1919:** Sivas Kongresi",
+        "**28 Ocak 1920:** Misak-ı Milli → **16 Mart 1920:** İstanbul'un Resmen İşgali → **23 Nisan 1920:** TBMM'nin Açılışı",
+        "**10 Ağustos 1920:** Sevr (ölü doğdu) → **3 Aralık 1920:** Gümrü (TBMM'nin ilk siyasi başarısı)",
+        "**23 Ağustos–13 Eylül 1921:** Sakarya → **26 Ağustos–9 Eylül 1922:** Büyük Taarruz → **11 Ekim 1922:** Mudanya",
+        "**1 Kasım 1922:** Saltanatın Kaldırılması → **24 Temmuz 1923:** Lozan → **29 Ekim 1923:** Cumhuriyet'in İlanı"
+      ]
+    },
+    {
+      "title": "Sınavda En Çok Karıştırılan Kavramlar",
+      "items": [
+        "**Erzurum Kongresi:** Toplanış bakımından **bölgesel**, aldığı kararlar bakımından **ulusal**; ilk kez milli sınırlar ve manda/himaye reddi.",
+        "**Sivas Kongresi:** Hem toplanış hem karar bakımından **ulusal**; tüm cemiyetler **A-RMC** altında birleşti; manda/himaye **kesin olarak** reddedildi.",
+        "**I. İnönü Sonuçları (MİLAT):** **M**oskova Ant., **İ**stiklal Marşı, **L**ondra Konf., **A**fgan Dostluk Ant., **T**eşkilat-ı Esasiye (1921).",
+        "**Lozan'da Çözülemeyen Tek Konu:** **Musul (Irak Sınırı)** — 1926 Ankara Antlaşması'na bırakıldı."
+      ]
+    }
+  ],
+  "studyNotes": [
+    {
+      "topic": "Ünite 1: İnkılap Kavramı & Osmanlı'nın Çöküş Nedenleri",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **İnkılap (Devrim):** Eskimiş kurumları kökten yıkıp yerine çağdaş/ileri kurumlar kurmaktır (zorunlu olarak **halk desteği** ve **ideoloji** içerir).\n• **Kavram Farkları:** **Islahat (Reform)** mevcut düzeni yıkmadan iyileştirir; **İhtilal** şiddetli/ani siyasal yıkımdır (inkılabın yıkıcı ön aşaması); **Darbe** halk desteğinden yoksun askeri/siyasi müdahaledir.\n• **İç Nedenler:** Merkezi otoritenin bozulması, tımar sisteminin çöküşü, eğitimde medreselerin pozitif bilimden kopması, mali kriz.\n• **Dış Nedenler:** Coğrafi Keşifler (ticaret yollarının değişmesi), Sanayi İnkılabı (Osmanlı'nın açık pazar olması), **Kapitülasyonlar** (1740'ta sürekli hale geldi), **Fransız İhtilali (1789)** ile yayılan milliyetçilik.\n• **Düyun-ı Umumiye (1881):** Muharrem Kararnamesi ile kuruldu; Osmanlı maliyesini dış denetime sokarak ekonomik bağımsızlığı bitirdi.",
+      "detailedSummary": "**1. İnkılap ve Yakın Kavramlar**\nTürk İnkılabı hem **milli bağımsızlık** (anti-emperyalist) hem **çağdaşlaşma** (egemenliğin millete geçişi) boyutlarını birlikte taşır. **Islahat** yalnızca kısmi onarım yapar (Tanzimat gibi); **İhtilal** mevcut düzeni zorla devirir ama yerine yeni kurum kurma aşaması **inkılap** ile tamamlanır. **Evrim** yavaş ve kendiliğinden değişimdir.\n\n**2. Osmanlı'nın Gerileme ve Çöküş Dinamikleri**\n16. yüzyılda Coğrafi Keşifler İpek ve Baharat yollarını Akdeniz'den Atlas Okyanusu'na kaydırdı. 18. yüzyılda başlayan **Sanayi İnkılabı** karşısında el tezgâhlarına dayalı lonca üretimi çöktü; **1838 Balta Limanı Ticaret Antlaşması** ile Osmanlı yarı sömürge pazarına dönüştü. İlk dış borç **1854 Kırım Savaşı**'nda İngiltere'den alındı; borçlar ödenemeyince 1881'de **Düyun-ı Umumiye İdaresi** kuruldu. 1789 Fransız İhtilali'nin yaydığı **milliyetçilik** çok uluslu imparatorluk yapısını Balkanlar'dan başlayarak parçaladı.",
+      "formulas": [
+        {
+          "name": "İnkılap vs Islahat vs Darbe",
+          "formula": "`İnkılap` = kökten yıkıp yenisini kurma | `Islahat` = mevcut düzeni onarma | `Darbe` = halk desteksiz tepeden el koyma"
+        },
+        {
+          "name": "Ekonomik Çöküş Kilometre Taşları",
+          "formula": "`1740` Kapitülasyonlar sürekli → `1838` Balta Limanı → `1854` İlk dış borç → `1881` Düyun-ı Umumiye"
+        }
+      ]
+    },
+    {
+      "topic": "Ünite 2: Osmanlı'da Yenileşme Hareketleri (Lale Devri → II. Meşrutiyet)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Lale Devri (1718–1730):** Batı'ya ilk açılış (geçici elçilikler, İbrahim Müteferrika ilk Türk matbaası); askeri ıslahat YOK.\n• **III. Selim (Nizam-ı Cedid):** İlk köklü/planlı Batılı askeri ıslahat ve daimi elçilikler (Londra).\n• **II. Mahmut:** **Sened-i İttifak (1808)** ile padişah yetkisi ilk kez sınırlandı; **1826 Vaka-i Hayriye** ile Yeniçeri Ocağı kaldırıldı.\n• **Tanzimat Fermanı (1839):** Kanun üstünlüğü ilk kez kabul edildi (Müslüman/gayrimüslim eşitliği, can-mal-ırz güvencesi). **Islahat Fermanı (1856):** Gayrimüslimlere geniş haklar (dış baskı).\n• **I. Meşrutiyet (1876):** İlk anayasa (**Kanun-ı Esasi**) ve ilk meclis (Mebusan + Ayan). **II. Meşrutiyet (1908):** İttihat ve Terakki etkisi; 1909 değişiklikleriyle padişahın yetkisi kısıtlandı (31 Mart Olayı'nı Hareket Ordusu bastırdı).",
+      "detailedSummary": "**1. Demokratikleşme ve Anayasallaşma Aşamaları**\n- **Sened-i İttifak (1808):** Padişah II. Mahmut ile ayanlar arasında imzalandı (İngiltere'deki Magna Carta'ya benzetilir); ilk kez padişah otoritesi belgeyle sınırlandı.\n- **Tanzimat Fermanı (3 Kasım 1839, Gülhane):** Mustafa Reşit Paşa okudu. Padişah kendi iradesiyle kanun gücünün üstünlüğünü tanıdı; vergide adalet, yargısız ceza yasağı ve askerlikte düzenleme geldi.\n- **Islahat Fermanı (1856):** Paris Barış Konferansı öncesinde Avrupa baskısıyla ilan edildi; gayrimüslimlere memuriyet, okul/kilise açma ve bedelli askerlik (cizye kalktı) hakları verdi.\n- **I. Meşrutiyet (23 Aralık 1876):** Genç Osmanlılar (Jön Türkler) etkisiyle Mithat Paşa başkanlığında hazırlanan **Kanun-ı Esasi** ile Osmanlı parlamenter sisteme geçti. Ancak son söz yine padişahtaydı; 1877–78 Osmanlı-Rus Savaşı (93 Harbi) bahanesiyle meclis kapatıldı.\n- **II. Meşrutiyet (1908) & 1909 Değişikliği:** Reval Görüşmeleri üzerine İttihat ve Terakki'nin baskısıyla yeniden açıldı. Rejim karşıtı **31 Mart Olayı (1909)** Selanik'ten gelen (kurmay başkanı Mustafa Kemal olan) **Hareket Ordusu** tarafından bastırıldı; 1909 anayasa değişikliğiyle hükümet padişaha değil **meclise** karşı sorumlu oldu.",
+      "formulas": [
+        {
+          "name": "Anayasal Süreç Kronolojisi",
+          "formula": "`1808` Sened-i İttifak → `1839` Tanzimat → `1856` Islahat → `1876` Kanun-ı Esasi (I. Meşr.) → `1908` II. Meşrutiyet"
+        },
+        {
+          "name": "31 Mart Olayı (1909)",
+          "formula": "Meşrutiyet karşıtı ilk gerici isyan → **Hareket Ordusu** (Mahmut Şevket Paşa, Kurmay Bşk. Mustafa Kemal) bastırdı"
+        }
+      ]
+    },
+    {
+      "topic": "Ünite 3: Fikir Akımları, Trablusgarp & Balkan Savaşları",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **4 Fikir Akımı:** **Osmanlıcılık** (din-dil ayrımı olmadan tüm tebaa eşit — Balkan Savaşları'yla bitti), **İslamcılık** (halife etrafında Müslüman birliği — I. Dünya Savaşı Arap isyanlarıyla bitti), **Türkçülük** (Milli Mücadele ve Cumhuriyet'in temel dayanağı), **Batıcılık** (çağdaşlaşma).\n• **Trablusgarp Savaşı (1911–1912):** İtalya sömürge için saldırdı; Mustafa Kemal (Gazeteci Şerif takma adıyla) Derne ve Tobruk'ta direndi. Balkan Savaşı çıkınca **Uşi Antlaşması (1912)** imzalandı → Kuzey Afrika'daki son toprak kaybedildi, 12 Ada geçici İtalya'ya bırakıldı.\n• **I. Balkan Savaşı (1912–1913):** Karadağ, Sırbistan, Bulgaristan, Yunanistan saldırdı; orduda siyaset (alaylı-mektepli / İttihatçı-İtilafçı) ağır yenilgi getirdi → **Londra Antlaşması** (Midye-Enez hattı, Arnavutluk bağımsız oldu).\n• **II. Balkan Savaşı (1913):** Balkan devletleri Bulgaristan'a saldırdı; Osmanlı fırsat bilip **Edirne ve Kırklareli'ni** geri aldı (İstanbul ve Atina antlaşmaları).",
+      "detailedSummary": "**1. Devleti Kurtarma Fikir Akımları**\n- **Osmanlıcılık:** Namık Kemal, Ziya Paşa, Mithat Paşa; Tanzimat ve I. Meşrutiyet'te etkili oldu.\n- **İslamcılık (Ümmetçilik):** II. Abdülhamit döneminde devlet politikası oldu; Mehmet Akif, Sait Halim Paşa.\n- **Türkçülük:** Ziya Gökalp, Yusuf Akçura (*Üç Tarz-ı Siyaset*), Mehmet Emin Yurdakul; II. Meşrutiyet sonrası güçlendi.\n- **Batıcılık:** Abdullah Cevdet, Tevfik Fikret.\n\n**2. Trablusgarp ve Balkan Savaşlarının Stratejik Sonuçları**\nTrablusgarp'ta karadan (Mısır İngiliz işgalinde) ve denizden (donanma zayıf) yardım gidemediği için gönüllü subaylar gizlice geçti; Mustafa Kemal ilk sömürgecilik karşıtı askeri başarısını burada kazandı. **I. Balkan Savaşı** sırasında İttihat ve Terakki **Bab-ı Ali Baskını (1913)** ile iktidarı tamamen ele geçirdi. Balkan Savaşları sonunda **Arnavutluk** Osmanlı'dan ayrılan **son Balkan devleti** oldu ve Anadolu'ya büyük Türk göçü yaşandı.",
+      "formulas": [
+        {
+          "name": "Trablusgarp — Uşi Antlaşması (1912)",
+          "formula": "Kuzey Afrika'daki son toprak kaybedildi + 12 Ada geçici olarak İtalya'ya bırakıldı"
+        },
+        {
+          "name": "Balkan Savaşları Antlaşmaları",
+          "formula": "I. Balkan: `Londra` (Midye-Enez) | II. Balkan: `Bükreş`, `İstanbul` (Bulgar/Sırp), `Atina` (Yunan)"
+        }
+      ]
+    },
+    {
+      "topic": "Ünite 4: I. Dünya Savaşı, Cepheler & Gizli Antlaşmalar",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Bloklar:** İttifak (Almanya, Avusturya-Macaristan, Osmanlı, Bulgaristan) vs İtilaf (İngiltere, Fransa, Rusya, sonradan İtalya/ABD/Yunanistan). Osmanlı'nın savaşa girişi: **Goben (Yavuz) ve Breslav (Midilli)** gemilerinin Rus limanlarını bombalaması (Ekim 1914).\n• **Cephe Türleri:** **Taarruz** (Kafkas, Kanal), **Savunma** (Çanakkale, Irak, Suriye-Filistin, Hicaz-Yemen), **Yardım** (Galiçya, Romanya, Makedonya).\n• **Çanakkale (1915):** Kazanılan tek cephe! Rusya'ya yardım engellendi, Bolşevik İhtilali hızlandı, savaş 2 yıl uzadı, **Mustafa Kemal (Anafartalar Kahramanı)** dünyaca tanındı.\n• **Kafkas Cephesi:** Sarıkamış faciası; 1916'da Mustafa Kemal **Muş ve Bitlis'i** geri aldı; **Brest-Litovsk (1918)** ile Rusya savaştan çekilip Kars-Ardahan-Batum'u iade etti.\n• **Gizli Antlaşmalar & Wilson İlkeleri:** **Sykes-Picot** (Ortadoğu paylaşımı), **Saint Jean de Maurienne** (İtalya'ya İzmir/Batı Anadolu — sonra Yunanistan'a verildi!). **Wilson İlkeleri (8 Ocak 1918):** Yenilenlerden toprak/tazminat alınmayacak, self-determinasyon.",
+      "detailedSummary": "**1. Osmanlı'nın Savaştığı Cepheler ve Mustafa Kemal'in Görevleri**\nMustafa Kemal I. Dünya Savaşı'nda sırasıyla **Çanakkale** (19. Tümen / Anafartalar), **Kafkas** (16. Kolordu — Muş ve Bitlis'in kurtarılması) ve **Suriye-Filistin** (7. Ordu ve Yıldırım Orduları Grup Komutanlığı — Katma Muharebesi ile Halep kuzeyinde durdurma) cephelerinde savaştı (kısaltma: **ÇKS**).\n- **Irak Cephesi:** 1916'da Halil Kut Paşa komutasındaki Osmanlı ordusu **Kut'ül Amare**'de İngiliz General Townshend'i esir aldı.\n\n**2. Gizli Antlaşmaların İfşası**\n1917 Bolşevik İhtilali sonrası Sovyet Rusya savaştan çekildi ve Çarlık Rusyası'nın imzaladığı tüm gizli paylaşım antlaşmalarını (Boğazlar, Londra, Sykes-Picot, Petrograd) dünyaya açıkladı. **Paris Barış Konferansı'nda (1919)** İngiltere güçlü İtalya yerine zayıf Yunanistan'ı tercih edince İzmir İtalya'dan alınıp Yunanistan'a verildi — İtilaf Devletleri arasındaki ilk görüş ayrılığı!",
+      "formulas": [
+        {
+          "name": "Mustafa Kemal'in I. Dünya Savaşı Cepheleri",
+          "formula": "`Çanakkale` (1915) → `Kafkas` (1916, Muş-Bitlis) → `Suriye-Filistin` (1918)"
+        },
+        {
+          "name": "Cephe Sınıflandırması",
+          "formula": "Taarruz: `Kafkas, Kanal` | Savunma: `Çanakkale, Irak, Suriye, Hicaz` | Yardım: `Galiçya, Makedonya, Romanya`"
+        }
+      ]
+    },
+    {
+      "topic": "Ünite 5: Mondros Ateşkesi, İşgaller & Cemiyetler",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Mondros Ateşkesi (30 Ekim 1918):** Osmanlı adına **Rauf Orbay**, İtilaf adına Amiral Calthorpe imzaladı. **7. Madde:** Güvenlik tehdidi bahanesiyle her stratejik nokta işgal edilebilir (işgallere hukuki kılıf!). **24. Madde:** Vilayat-ı Sitte'de (6 doğu ili) karışıklık çıkarsa işgal (amaç Ermeni devleti).\n• **İlk İşgal & İzmir'in İşgali:** İlk işgal edilen Osmanlı toprağı **Musul** (3 Kasım 1918). **15 Mayıs 1919 İzmir'in Yunanlarca işgali** (Hasan Tahsin ilk kurşunu sıktı) milli bilinci ateşledi ve **Kuva-yı Milliye** doğdu.\n• **Amiral Bristol Raporu (1919):** Yunan işgalinin haksızlığını ve Türklerin haklılığını kanıtlayan **ilk uluslararası belge**.\n• **Yararlı Cemiyetler:** Trakya-Paşaeli, İzmir Müdafaa-i Hukuk, Reddi İlhak, Doğu Anadolu Müdafaa-i Hukuk, Trabzon Muhafaza-i Hukuk, Kilikyalılar (Adana-Çukurova!), **Milli Kongre** (basın-yayın yoluyla, ulusal).\n• **Zararlı Cemiyetler:** Azınlık (Mavri Mira, Pontus Rum, Etniki Eterya, Taşnak-Hınçak) + Milli Varlığa Düşman (Sulh ve Selamet-i Osmaniye, Teali İslam, Kürt Teali, İngiliz Muhipleri, Wilson Prensipleri).",
+      "detailedSummary": "**1. Mondros'un Felç Edici Maddeleri**\nMondros yalnızca ateşkes değil, fiili teslimiyet belgesiydi: Osmanlı ordusu terhis edilecek, silahlarına el konacak, haberleşme (telsiz/telgraf) ve Toros tünelleri İtilaf denetimine geçecekti. Amaç işgallere karşı direniş örgütlenmesini önlemekti.\n\n**2. Cemiyetler Sınav Tuzakları**\n- **Kilikyalılar Cemiyeti** adı yüzünden sıkça zararlı sanılır — **YARARLI** bir milli cemiyettir (Çukurova/Adana'yı Fransız-Ermeni işgaline karşı savundu)!\n- **Milli Kongre Cemiyeti:** Dr. Esat Işık tarafından kuruldu; diğer bölgesel cemiyetlerden farklı olarak tüm yurdu savundu, silah değil **basın-yayın** kullandı ve **Kuva-yı Milliye** kavramını ilk kez kullandı.\n- **General Harbord Raporu:** Doğu Anadolu'da Türk nüfusunun çoğunlukta olduğunu belgeledi.",
+      "formulas": [
+        {
+          "name": "Mondros'un 2 Kritik Maddesi",
+          "formula": "`7. Madde` = tüm işgallere kılıf | `24. Madde` = 6 doğu ilinde (Vilayat-ı Sitte) Ermeni devleti zemini"
+        },
+        {
+          "name": "Uluslararası Haklılık Raporları",
+          "formula": "`Amiral Bristol` (Batı Anadolu/İzmir) | `General Harbord` (Doğu Anadolu)"
+        }
+      ]
+    },
+    {
+      "topic": "Ünite 6: Milli Mücadele'ye Hazırlık (Samsun → Amasya Görüşmeleri)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **19 Mayıs 1919 Samsun:** Mustafa Kemal **9. Ordu Müfettişi** olarak geniş yetkilerle çıktı.\n• **Havza Genelgesi (28 Mayıs 1919):** İşgallere karşı ilk protesto mitingleri çağrısı (azınlıklara taşkınlık yapılmayacak!).\n• **Amasya Genelgesi (22 Haziran 1919):** Milli Mücadele'nin **amaç, gerekçe ve yöntemi** belirlendi! ('Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır' → ilk kez **ulusal egemenlik** vurgusu!).\n• **Erzurum Kongresi (23 Temmuz–7 Ağustos 1919):** Toplanış **bölgesel**, kararlar **ulusal**. İlk kez milli sınırlar, ilk kez manda-himaye reddi, 9 kişilik **Temsil Heyeti** kuruldu.\n• **Sivas Kongresi (4–11 Eylül 1919):** Tamamen **ulusal**. Tüm cemiyetler **Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti** altında birleşti; manda-himaye **kesin** reddedildi; **İrade-i Milliye** gazetesi çıkarıldı; Ali Fuat Paşa Batı Cephesi'ne atandı (Temsil Heyeti ilk kez **yürütme** yetkisi kullandı!).\n• **Amasya Görüşmeleri (20–22 Ekim 1919):** İstanbul Hükümeti (Salih Paşa) Temsil Heyeti'nin hukuki varlığını **ilk kez resmen tanıdı**.",
+      "detailedSummary": "**1. Amasya Genelgesi'nin 3 Sacayağı (Sınav Klasiği!)**\n- **Gerekçe:** Vatanın bütünlüğü, milletin bağımsızlığı tehlikededir; İstanbul Hükümeti sorumluluğunu yerine getirememektedir.\n- **Amaç & Yöntem:** Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.\n- **Kurumsallaşma:** Her türlü etkiden uzak milli bir kurulun varlığı şarttır; Sivas'ta ulusal kongre toplanacaktır.\nAmasya'dan sonra Mustafa Kemal askerlik görevinden istifa edip **sine-i millete** döndü (8–9 Temmuz 1919, Erzurum Kongresi'nden hemen önce!).\n\n**2. Sivas Sonrası Gelişmeler**\nDamat Ferit Paşa'nın Sivas Kongresi'ni engelleme (Ali Galip olayı) girişimi boşa çıkınca Temsil Heyeti İstanbul ile haberleşmeyi kesti ve Damat Ferit istifa etti (Temsil Heyeti'nin **ilk siyasi başarısı**). Yerine gelen Ali Rıza Paşa Hükümeti ile **Amasya Görüşmeleri** yapıldı ve Mebusan Meclisi'nin açılması kararlaştırıldı. Temsil Heyeti **27 Aralık 1919'da Ankara'ya** geldi (merkez seçildi).",
+      "formulas": [
+        {
+          "name": "Amasya Genelgesi Özeti",
+          "formula": "Amaç + Gerekçe + Yöntem + İlk kez **ulusal egemenlik** sinyali + Sivas çağrısı"
+        },
+        {
+          "name": "Erzurum vs Sivas Farkı",
+          "formula": "`Erzurum`: Bölgesel toplanış, ulusal karar, manda ilk ret | `Sivas`: Ulusal toplanış, cemiyetler birleşti, manda KESİN ret"
+        }
+      ]
+    },
+    {
+      "topic": "Ünite 7: Misak-ı Milli, TBMM'nin Açılışı & Sevr Antlaşması",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Misak-ı Milli (28 Ocak 1920):** Son Osmanlı Mebusan Meclisi'nde **Felah-ı Vatan** grubu tarafından kabul edildi (**KAPSAR**: **K**apitülasyonlar, **A**zınlıklar, **P**lebiscite/Referandum: Kars-Ardahan-Batum/Batı Trakya/Arap illeri, **S**ınırlar — Mondros ateşkes hattı, **A**rbitrasyon/Borçlar, **R**egime/Boğazlar).\n• **16 Mart 1920:** İtilaf Devletleri İstanbul'u **resmen işgal etti**, Mebusan Meclisi dağıtıldı → TBMM'nin açılması hızlandı!\n• **I. TBMM (23 Nisan 1920):** **Meclis Hükümeti** sistemi, **Güçler Birliği** (yasama-yürütme-yargı tek elde — hızlı karar için), **Kurucu Meclis** (1921 Anayasası'nı yaptı), üzerinde hiçbir güç yoktur.\n• **Ayaklanmalara Karşı Önlemler:** **Hıyanet-i Vataniye Kanunu**, **İstiklal Mahkemeleri**, Ankara Müftüsü Rıfat Börekçi'nin karşı fetvası, Anadolu Ajansı ve Hakimiyet-i Milliye.\n• **Sevr Antlaşması (10 Ağustos 1920):** Mebusan Meclisi onaylamadığı için **hukuken geçersiz (ölü doğmuş)**; Saltanat Şurası imzaladı, TBMM imzalayanları vatan haini ilan etti.",
+      "detailedSummary": "**1. I. TBMM'nin Özellikleri (23 Nisan 1920 – 1923)**\n24 Nisan Önergesi ile: 'Hükümet kurmak zorunludur; geçici bir hükümet başkanı veya padişah vekili tanımak doğru değildir; TBMM'nin üstünde güç yoktur; yasama ve yürütme TBMM'de toplanır; Meclis başkanı hükümetin de başkanıdır (**Meclis Hükümeti Sistemi**).' İlk mecliste siyasi partiler yerine gruplar (Müdafaa-i Hukuk, Tesanüt, İstiklal, Halk Zümresi, Islahat) vardı. I. TBMM'nin yaptığı **tek inkılap** Saltanatın Kaldırılmasıdır (1 Kasım 1922)!\n\n**2. 1921 Teşkilat-ı Esasiye Kanunu**\nYeni Türk Devleti'nin ilk anayasasıdır; kısa ve çerçeve anayasadır. **Madde 1:** *'Egemenlik kayıtsız şartsız milletindir.'* Güçler birliği ve meclis hükümeti esasını anayasal güvenceye aldı.",
+      "formulas": [
+        {
+          "name": "Misak-ı Milli Kodlaması (KAPSAR)",
+          "formula": "`K`apitülasyonlar | `A`zınlıklar | `P`lebisit (Referandum) | `S`ınırlar | `A`rbitrasyon/Borçlar | `R`ejim/Boğazlar"
+        },
+        {
+          "name": "I. TBMM'nin 4 Temel Özelliği",
+          "formula": "`Kurucu` + `İhtilalci` + `Olağanüstü (Güçler Birliği)` + `Meclis Hükümeti`"
+        }
+      ]
+    },
+    {
+      "topic": "Ünite 8: Kurtuluş Savaşı Cepheleri (Doğu, Güney, İnönü & Eskişehir)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Doğu Cephesi:** Kazım Karabekir (15. Kolordu) Ermenileri yendi → **Gümrü Antlaşması (3 Aralık 1920)**: TBMM'nin **ilk askeri ve siyasi başarısı**, Ermenistan Sevr'i geçersiz saydı, ilk kez uluslararası belgede **'Türkiye'** adı geçti.\n• **Güney Cephesi:** Düzenli ordu değil **Kuva-yı Milliye** savaştı (Maraş: Sütçü İmam; Urfa: Ali Saip; Antep: Şahin Bey) → Sakarya sonrası **1921 Ankara Antlaşması** ile kapandı.\n• **I. İnönü (6–10 Ocak 1921):** Düzenli ordunun **ilk zaferi** (İsmet Paşa). Sonuçları (**MİLAT**): **M**oskova Ant. (16 Mart 1921 — Batum ilk taviz!), **İ**stiklal Marşı (12 Mart), **L**ondra Konferansı (İtilaf TBMM'yi ilk kez resmen tanıdı), **A**fgan Dostluk Ant., **T**eşkilat-ı Esasiye (20 Ocak 1921).\n• **II. İnönü (23 Mart–1 Nisan 1921):** 'Siz orada yalnız düşmanı değil, milletin makus talihini de yendiniz.' İtalya çekilmeye başladı.\n• **Kütahya-Eskişehir (Temmuz 1921):** Düzenli ordunun **tek yenilgisi** → ordu Sakarya doğusuna çekildi; Mustafa Kemal'e **Başkomutanlık** verildi (5 Ağustos 1921) ve **Tekalif-i Milliye Emirleri** (7–8 Ağustos) yayınlandı; savaş ortasında **Maarif Kongresi** toplandı!",
+      "detailedSummary": "**1. Düzenli Orduya Geçiş ve Çerkez Ethem**\nGediz Taarruzu'ndaki başarısızlık üzerine Kuva-yı Milliye kaldırılıp düzenli orduya geçildi; Batı Cephesi kuzey (İsmet Paşa) ve güney (Refet Bele) olarak ikiye ayrıldı. Çerkez Ethem düzenli orduya katılmayı reddedip isyan edince I. İnönü sırasında bastırıldı.\n\n**2. Moskova Antlaşması (16 Mart 1921) & Londra Konferansı**\n- **Londra Konferansı:** İtilaf Devletleri Sevr'i hafifletip kabul ettirmek için İstanbul Hükümeti'yle birlikte TBMM'yi de çağırdı; Tevfik Paşa sözü TBMM temsilcisi Bekir Sami Bey'e bırakınca ikilik planı çöktü.\n- **Moskova Antlaşması:** Sovyet Rusya Misak-ı Milli'yi tanıyan **ilk büyük Avrupa devleti** oldu; ancak Batum Gürcistan'a bırakılarak Misak-ı Milli'den **ilk taviz** verildi.",
+      "formulas": [
+        {
+          "name": "I. İnönü Sonuçları (MİLAT)",
+          "formula": "`M`oskova Ant. | `İ`stiklal Marşı | `L`ondra Konf. | `A`fgan Ant. | `T`eşkilat-ı Esasiye (1921)"
+        },
+        {
+          "name": "Kütahya-Eskişehir Sonrası 2 Kritik Adım",
+          "formula": "`Başkomutanlık Yasası` (5 Ağu 1921) + `Tekalif-i Milliye Emirleri` (7-8 Ağu 1921)"
+        }
+      ]
+    },
+    {
+      "topic": "Ünite 9: Sakarya Meydan Muharebesi, Büyük Taarruz & Mudanya",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Sakarya Meydan Muharebesi (23 Ağustos–13 Eylül 1921):** 22 gün 22 gece sürdü (**Subaylar Savaşı**). 'Hattı müdafaa yoktur, sathı müdafaa vardır.' 1683 II. Viyana'dan beri süren geri çekilme bitti! Mustafa Kemal'e **Gazi** ve **Mareşal** unvanı verildi.\n• **Sakarya Diplomatik Zaferleri:** **Kars Antlaşması (13 Ekim 1921)** → Doğu sınırı **kesinleşti**; **Ankara Antlaşması (20 Ekim 1921, Fransa)** → Güney Cephesi kapandı, **Hatay** Misak-ı Milli'den **ikinci taviz** oldu (1939'da katıldı); İtalya tamamen çekildi.\n• **Büyük Taarruz (26 Ağustos–9 Eylül 1922):** **30 Ağustos Başkomutanlık Meydan Muharebesi** (Dumlupınar); 'Ordular, ilk hedefiniz Akdeniz'dir, ileri!'; 9 Eylül İzmir'in kurtuluşu.\n• **Mudanya Ateşkesi (11 Ekim 1922):** TBMM adına **İsmet İnönü** imzaladı. **Doğu Trakya, İstanbul ve Boğazlar savaşsız** kurtarıldı! İstanbul'un TBMM'ye bırakılmasıyla Osmanlı Devleti **hukuken** sona erdi.",
+      "detailedSummary": "**1. Sakarya → Büyük Taarruz (1 Yıllık Hazırlık)**\nSakarya sonrası Türk ordusu taarruz gücüne ulaşmak için 1 yıl hazırlandı; Başkomutanlık süresi süresiz uzatıldı. 26 Ağustos 1922 sabahı Afyon Kocatepe'den başlayan Büyük Taarruz'da Yunan savunma hatları 4 günde çökertildi ve 30 Ağustos'ta Dumlupınar'da Yunan başkomutanı Trikopis esir alındı.\n\n**2. Mudanya Ateşkes Antlaşması'nın Önemi**\nİngiltere, Fransa, İtalya ve TBMM arasında imzalandı (Yunanistan katılmadı, İngiltere temsil etti). Silahlı çatışma bitti; Doğu Trakya Meriç Nehri'ne kadar 15 günde boşaltıldı (Refet Bele teslim aldı). Kurtuluş Savaşı'nın **askeri safhası** sona erip **diplomatik safha (Lozan)** başladı.",
+      "formulas": [
+        {
+          "name": "Sakarya Sonrası 2 Antlaşma",
+          "formula": "`Kars` (13 Ekm 1921: Doğu sınırı kesin) | `Ankara` (20 Ekm 1921: Fransa çekildi, Hatay 2. taviz)"
+        },
+        {
+          "name": "Mudanya Ateşkesi (11 Ekim 1922)",
+          "formula": "İstanbul + Boğazlar + Doğu Trakya **savaşsız** alındı → Osmanlı **hukuken** sona erdi"
+        }
+      ]
+    },
+    {
+      "topic": "Ünite 10: Saltanatın Kaldırılması, Lozan & Cumhuriyet'in İlanı",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Saltanatın Kaldırılması (1 Kasım 1922):** İtilaf Devletleri Lozan'a hem TBMM'yi hem İstanbul Hükümeti'ni çağırınca ikiliği bitirmek için kaldırıldı! Osmanlı **resmen** sona erdi; **laikliğin ilk adımı**; I. TBMM'nin yaptığı **tek inkılap**.\n• **Lozan Barış Antlaşması (24 Temmuz 1923):** TBMM adına **İsmet İnönü**. **Kazanımlar:** Kapitülasyonlar ve Düyun-ı Umumiye tamamen kalktı; azınlıklar Türk vatandaşı sayıldı; Yunanistan savaş tazminatı olarak **Karaağaç**'ı verdi; yeni Türkiye'nin bağımsızlığı tüm dünyaca tanındı.\n• **Lozan'da Kısıtlı / Çözülemeyenler:** **Boğazlar** uluslararası komisyona bırakıldı (1936 **Montrö** ile çözüldü); **Hatay** Fransa'da kaldı (1939'da katıldı); **Musul (Irak sınırı)** çözülemeyen tek konu oldu (1926 Ankara Ant. ile Irak'a bırakıldı).\n• **13 Ekim 1923:** Ankara başkent oldu. **29 Ekim 1923:** Sonbahar Hükümet Bunalımı üzerine **Cumhuriyet ilan edildi** — devletin adı, rejimi ve devlet başkanı sorunu çözüldü, **Kabine Sistemi**'ne geçildi.",
+      "detailedSummary": "**1. Lozan Barış Antlaşması'nın Temel Maddeleri (24 Temmuz 1923)**\nTBMM Lozan'a giderken İsmet İnönü'ye iki konuda kesinlikle taviz verilmemesini emretti: **Ermeni Yurdu** ve **Kapitülasyonlar** (ilk görüşmeler bu yüzden kesildi, 2. turda kabul ettirildi).\n- **Sınırlar:** Doğu (Kars), Güney (1921 Ankara), Batı (Meriç Nehri, Karaağaç Türkiye'de), Adalar (Gökçeada-Bozcaada Türkiye'de, 12 Ada İtalya'da).\n- **Dış Borçlar:** Osmanlı'dan ayrılan devletler arasında paylaştırıldı; Türkiye kendi payını Frank/TL olarak taksitle ödedi.\n- **Nüfus Mübadelesi:** İstanbul Rumları ile Batı Trakya Türkleri (**Etabli**) hariç karşılıklı yer değiştirme.\n\n**2. Cumhuriyet'in İlanı (29 Ekim 1923)**\nMeclis Hükümeti sisteminde bakanların tek tek mecliste seçilmesi **Ekim 1923 Hükümet Bunalımı**'na (Fethi Okyar istifası) yol açtı. 1921 Anayasası'nda yapılan değişiklikle: *'Türkiye Devleti'nin hükümet şekli Cumhuriyettir.'* İlk Cumhurbaşkanı Mustafa Kemal, ilk Başbakan İsmet İnönü, ilk Meclis Başkanı Fethi Okyar oldu.",
+      "formulas": [
+        {
+          "name": "Osmanlı'nın Sona Eriş Aşamaları",
+          "formula": "`Fiilen`: Mondros (1918) | `Hukuken`: Mudanya (1922) | `Resmen`: Saltanatın Kaldırılması (1 Kas 1922)"
+        },
+        {
+          "name": "Lozan'da Tavizsiz 2 Kırmızı Çizgi",
+          "formula": "`Kapitülasyonların kaldırılması` + `Ermeni yurdu kurulmaması`"
+        },
+        {
+          "name": "Lozan Sonrası Çözülen 3 Dosya",
+          "formula": "`Musul` (1926 Ankara) | `Boğazlar` (1936 Montrö) | `Hatay` (1939 anavatana katılım)"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ata01",
+      "type": "mcq",
+      "topic": "Ünite 1: İnkılap Kavramı & Osmanlı'nın Çöküş Nedenleri",
+      "tags": [
+        "Kavramlar"
+      ],
+      "difficulty": "temel",
+      "prompt": "Eskimiş ve işlevini yitirmiş kurumların kökten yıkılarak yerlerine çağdaş ve yeni kurumların kurulması sürecine ne ad verilir?",
+      "options": [
+        "Islahat (Reform)",
+        "İnkılap (Devrim)",
+        "Darbe",
+        "Evrim"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Islahat mevcut düzeni yıkmadan iyileştirir.",
+        "Doğru: Kökten yıkım + yerine çağdaş yeni kurumlar kurma = İnkılap.",
+        "Darbe halk desteğinden yoksun tepeden el koymadır.",
+        "Evrim zamana yayılan kendiliğinden değişimdir."
+      ],
+      "solution": "İnkılap hem yıkıcı (eski düzeni tasfiye) hem kurucu (yeni ve ileri kurumlar inşa etme) aşamalarını kapsar.",
+      "trap": "İhtilal yalnızca yıkım aşamasıdır; yerine yeni kurumlar kurma bütününe **inkılap** denir."
+    },
+    {
+      "id": "ata02",
+      "type": "mcq",
+      "topic": "Ünite 1: İnkılap Kavramı & Osmanlı'nın Çöküş Nedenleri",
+      "tags": [
+        "Ekonomi",
+        "Çöküş"
+      ],
+      "difficulty": "temel",
+      "prompt": "1881 yılında Muharrem Kararnamesi ile kurularak Osmanlı Devleti'nin önemli gelir kaynaklarına el koyan ve ekonomik bağımsızlığı fiilen sona erdiren kuruluş hangisidir?",
+      "options": [
+        "Reji İdaresi",
+        "Düyun-ı Umumiye İdaresi",
+        "Tımar Teşkilatı",
+        "Ahi Teşkilatı"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Reji tütün tekelini yöneten alt kuruluştur.",
+        "Doğru: Genel Borçlar İdaresi (Düyun-ı Umumiye) 1881'de alacaklı devletlerce kuruldu.",
+        "Klasik dönem toprak/askerlik sistemidir.",
+        "Esnaf örgütlenmesidir."
+      ],
+      "solution": "1854'te başlayan dış borçlar ödenemeyince 1881'de Muharrem Kararnamesi ile Düyun-ı Umumiye kuruldu.",
+      "trap": "İlk dış borç 1854 Kırım Savaşı'nda alındı; Düyun-ı Umumiye 1881'de kuruldu."
+    },
+    {
+      "id": "ata03",
+      "type": "mcq",
+      "topic": "Ünite 1: İnkılap Kavramı & Osmanlı'nın Çöküş Nedenleri",
+      "tags": [
+        "Çöküş Nedenleri"
+      ],
+      "difficulty": "orta",
+      "prompt": "1789 Fransız İhtilali'nin çok uluslu Osmanlı İmparatorluğu üzerindeki en yıkıcı doğrudan etkisi hangisidir?",
+      "options": [
+        "Tımar sisteminin kurulması",
+        "Milliyetçilik akımının yayılarak Balkan azınlık isyanlarını tetiklemesi",
+        "Coğrafi Keşiflerin başlaması",
+        "Kapitülasyonların tamamen kaldırılması"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Tımar çok daha eskidir.",
+        "Doğru: Her ulusa kendi devleti fikri Sırp (1804) ve Yunan (1821) isyanlarıyla imparatorluğu parçaladı.",
+        "Coğrafi Keşifler 15–16. yüzyıldadır.",
+        "Kapitülasyonlar Lozan'da (1923) kaldırıldı."
+      ],
+      "solution": "Fransız İhtilali ile yayılan milliyetçilik (ulusçuluk) çok uluslu Osmanlı'da azınlık isyanlarını başlattı.",
+      "trap": "İlk isyan eden Sırplar (1804), ilk bağımsız olan Yunanlılardır (1829 Edirne Ant.)."
+    },
+    {
+      "id": "ata04",
+      "type": "mcq",
+      "topic": "Ünite 1: İnkılap Kavramı & Osmanlı'nın Çöküş Nedenleri",
+      "tags": [
+        "Ekonomi"
+      ],
+      "difficulty": "orta",
+      "prompt": "Osmanlı Devleti'ni Avrupa sanayisinin açık pazarı haline getiren ve yerli lonca üretimini çökerten 1838 tarihli antlaşma hangisidir?",
+      "options": [
+        "Uşi Antlaşması",
+        "Balta Limanı Ticaret Antlaşması",
+        "Brest-Litovsk Antlaşması",
+        "Küçük Kaynarca Antlaşması"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "1912 Trablusgarp sonudur.",
+        "Doğru: 1838 Balta Limanı Ticaret Antlaşması (İngiltere ile) düşük gümrükle Osmanlı'yı açık pazar yaptı.",
+        "1918'de Rusya ile imzalandı.",
+        "1774'te Rusya ile imzalandı."
+      ],
+      "solution": "1838 Balta Limanı Antlaşması iç gümrükleri kaldırıp yabancılara büyük imtiyazlar tanıyarak yerli sanayiyi çökertti.",
+      "trap": "Balta Limanı (1838) → İlk dış borç (1854) → Düyun-ı Umumiye (1881) sırasını unutma."
+    },
+    {
+      "id": "ata05",
+      "type": "mcq",
+      "topic": "Ünite 1: İnkılap Kavramı & Osmanlı'nın Çöküş Nedenleri",
+      "tags": [
+        "Kavramlar"
+      ],
+      "difficulty": "temel",
+      "prompt": "Aşağıdakilerden hangisi Türk İnkılabı'nı diğer klasik ihtilallerden (ör. Fransız veya Rus İhtilali) ayıran temel özelliklerden biridir?",
+      "options": [
+        "Yalnızca ekonomik alanla sınırlı olması",
+        "Hem anti-emperyalist bağımsızlık mücadelesini hem de çağdaşlaşma devrimini birlikte gerçekleştirmesi",
+        "Halk desteğine dayanmaması",
+        "Belli bir sınıfsal (proletarya) diktatörlüğü hedeflemesi"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Siyasi, hukuki, kültürel ve ekonomik tüm alanları kapsar.",
+        "Doğru: Önce dış işgale karşı tam bağımsızlık, ardından çağdaş/laik ulus-devlet inşası.",
+        "Tam tersine ulusal egemenlik ve halk iradesine dayanır.",
+        "Sınıfsal değil, halkçı ve ulusal karakterlidir."
+      ],
+      "solution": "Türk İnkılabı emperyalizme karşı ulusal kurtuluşla birlikte köklü bir çağdaşlaşma hareketidir.",
+      "trap": "İki boyutu birlikte hatırla: **Bağımsızlık + Çağdaşlaşma**."
+    },
+    {
+      "id": "ata06",
+      "type": "mcq",
+      "topic": "Ünite 2: Osmanlı'da Yenileşme Hareketleri (Lale Devri → II. Meşrutiyet)",
+      "tags": [
+        "Anayasal Süreç"
+      ],
+      "difficulty": "temel",
+      "prompt": "Osmanlı tarihinde padişahın yetkilerinin bir belgeyle **ilk kez** sınırlandırıldığı gelişme hangisidir?",
+      "options": [
+        "Tanzimat Fermanı (1839)",
+        "Sened-i İttifak (1808)",
+        "Islahat Fermanı (1856)",
+        "Kanun-ı Esasi (1876)"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Tanzimat kanun üstünlüğünü ilk kez tanıdı ama padişahın yetkisini ilk sınırlayan belge 1808'dir.",
+        "Doğru: II. Mahmut ile ayanlar arasında imzalanan Sened-i İttifak (1808) ilk sınırlamadır.",
+        "Gayrimüslim haklarını genişleten fermandır.",
+        "İlk anayasadır."
+      ],
+      "solution": "Sened-i İttifak (1808) padişah otoritesini ayanlar karşısında ilk kez sınırlayan belgedir.",
+      "trap": "**İlk yetki sınırlaması** = Sened-i İttifak (1808); **ilk kanun üstünlüğü** = Tanzimat (1839); **ilk anayasa** = Kanun-ı Esasi (1876)!"
+    },
+    {
+      "id": "ata07",
+      "type": "mcq",
+      "topic": "Ünite 2: Osmanlı'da Yenileşme Hareketleri (Lale Devri → II. Meşrutiyet)",
+      "tags": [
+        "Islahatlar"
+      ],
+      "difficulty": "temel",
+      "prompt": "1826 yılında II. Mahmut tarafından Yeniçeri Ocağı'nın kaldırılarak yerine Asakir-i Mansure-i Muhammediye ordusunun kurulması tarihte hangi adla anılır?",
+      "options": [
+        "31 Mart Olayı",
+        "Vaka-i Hayriye",
+        "Bab-ı Ali Baskını",
+        "Kabakçı Mustafa İsyanı"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "1909'da II. Meşrutiyet'e karşı çıkan isyandır.",
+        "Doğru: 'Hayırlı Olay' (Vaka-i Hayriye, 1826) ıslahatların önündeki en büyük engeli kaldırdı.",
+        "1913'te İttihat ve Terakki'nin hükümet darbesidir.",
+        "1807'de III. Selim'i tahttan indiren isyandır."
+      ],
+      "solution": "Yeniçeri Ocağı'nın kaldırılması (1826) Vaka-i Hayriye olarak adlandırılır.",
+      "trap": "Vaka-i Hayriye (1826) ile Vaka-i Vakvakiye'yi karıştırma."
+    },
+    {
+      "id": "ata08",
+      "type": "mcq",
+      "topic": "Ünite 2: Osmanlı'da Yenileşme Hareketleri (Lale Devri → II. Meşrutiyet)",
+      "tags": [
+        "Meşrutiyet"
+      ],
+      "difficulty": "orta",
+      "prompt": "1909 yılında II. Meşrutiyet rejimini yıkmak amacıyla çıkan 31 Mart Olayı'nı bastıran ve Mustafa Kemal'in kurmay başkanlığını yaptığı ordu hangisidir?",
+      "options": [
+        "Yıldırım Orduları",
+        "Hareket Ordusu",
+        "Nizam-ı Cedid",
+        "Kuva-yı İnzibatiye"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "I. Dünya Savaşı sonunda Suriye cephesindeki ordudur.",
+        "Doğru: Selanik'ten gelen Hareket Ordusu (Komutanı Mahmut Şevket Paşa, Kurmay Bşk. Mustafa Kemal) isyanı bastırdı.",
+        "III. Selim dönemi ordusudur.",
+        "Kurtuluş Savaşı'nda TBMM'ye karşı İstanbul Hükümeti'nin kurduğu ordudur."
+      ],
+      "solution": "Hareket Ordusu 31 Mart Olayı'nı bastırarak meşrutiyet rejimini korudu; ardından 1909 anayasa değişikliğiyle meclis üstünlüğü sağlandı.",
+      "trap": "31 Mart Olayı Osmanlı tarihinde **mevcut rejimi değiştirmeye yönelik ilk isyandır**."
+    },
+    {
+      "id": "ata09",
+      "type": "mcq",
+      "topic": "Ünite 2: Osmanlı'da Yenileşme Hareketleri (Lale Devri → II. Meşrutiyet)",
+      "tags": [
+        "Tanzimat",
+        "Islahat"
+      ],
+      "difficulty": "orta",
+      "prompt": "Tanzimat Fermanı (1839) ile Islahat Fermanı (1856) arasındaki temel fark aşağıdakilerden hangisidir?",
+      "options": [
+        "Tanzimat yalnızca gayrimüslimlere, Islahat yalnızca Müslümanlara yöneliktir.",
+        "Tanzimat tüm Osmanlı tebaasını kapsarken, Islahat ağırlıklı olarak gayrimüslimlere yönelik yeni haklar getirmiştir.",
+        "Islahat Fermanı ile ilk kez meclis açılmıştır.",
+        "Tanzimat Fermanı padişahın izni olmadan ilan edilmiştir."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Tam tersi.",
+        "Doğru: Tanzimat tüm halka can-mal-ırz güvencesi ve eşitlik; Islahat ise Avrupa baskısıyla gayrimüslimlere memuriyet, okul, cizyenin kalkması gibi haklar getirdi.",
+        "Meclis 1876 I. Meşrutiyet ile açıldı.",
+        "Abdülmecit'in iradesiyle Gülhane'de okundu."
+      ],
+      "solution": "Tanzimat tüm tebaayı kapsayan hukuk devleti adımıdır; Islahat ise 1856 Paris Konferansı öncesi gayrimüslim haklarını genişletmiştir.",
+      "trap": "İkisinde de **meclis yoktur** — meclis 1876'da gelir!"
+    },
+    {
+      "id": "ata10",
+      "type": "mcq",
+      "topic": "Ünite 2: Osmanlı'da Yenileşme Hareketleri (Lale Devri → II. Meşrutiyet)",
+      "tags": [
+        "Lale Devri",
+        "III. Selim"
+      ],
+      "difficulty": "temel",
+      "prompt": "Osmanlı Devleti'nde Avrupa başkentlerinde (ilk olarak Londra'da) **daimi (sürekli) elçilikler** hangi padişah döneminde açılmıştır?",
+      "options": [
+        "III. Ahmet (Lale Devri)",
+        "III. Selim",
+        "II. Abdülhamit",
+        "I. Abdülhamit"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Lale Devri'nde yalnızca **geçici** elçilikler (Yirmisekiz Çelebi Mehmet) gönderildi.",
+        "Doğru: İlk daimi elçilik III. Selim döneminde Londra'da açıldı (Yusuf Agâh Efendi).",
+        "Çok daha sonradır.",
+        "Değildir."
+      ],
+      "solution": "Geçici elçilikler = Lale Devri (III. Ahmet); Daimi elçilikler = III. Selim (Nizam-ı Cedid).",
+      "trap": "**Geçici** (Lale Devri) ile **Daimi** (III. Selim) elçilik farkı çok sorulur!"
+    },
+    {
+      "id": "ata11",
+      "type": "mcq",
+      "topic": "Ünite 3: Fikir Akımları, Trablusgarp & Balkan Savaşları",
+      "tags": [
+        "Fikir Akımları"
+      ],
+      "difficulty": "temel",
+      "prompt": "Din, dil ve ırk ayrımı gözetmeksizin Osmanlı sınırları içinde yaşayan herkesi eşit 'Osmanlı vatandaşı' kabul ederek devleti dağılmaktan kurtarmayı amaçlayan fikir akımı hangisidir?",
+      "options": [
+        "İslamcılık",
+        "Osmanlıcılık",
+        "Türkçülük",
+        "Batıcılık"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Yalnızca Müslümanları halife etrafında birleştirmeyi amaçlar.",
+        "Doğru: Osmanlıcılık (Tanzimat, Islahat ve I. Meşrutiyet'te etkili oldu; Balkan Savaşları'yla geçerliliğini yitirdi).",
+        "Türk ulus bilincine dayanır.",
+        "Batı bilim ve tekniğini esas alır."
+      ],
+      "solution": "Osmanlıcılık tüm tebaayı eşit vatandaş sayarak ayrılıkçı milliyetçiliği önlemeyi hedefledi.",
+      "trap": "Osmanlıcılık **Balkan Savaşları** ile, İslamcılık **I. Dünya Savaşı** ile geçerliliğini yitirdi."
+    },
+    {
+      "id": "ata12",
+      "type": "mcq",
+      "topic": "Ünite 3: Fikir Akımları, Trablusgarp & Balkan Savaşları",
+      "tags": [
+        "Trablusgarp"
+      ],
+      "difficulty": "temel",
+      "prompt": "Trablusgarp Savaşı'nı (1911–1912) sona erdiren ve Osmanlı Devleti'nin Kuzey Afrika'daki son toprağını kaybetmesine yol açan antlaşma hangisidir?",
+      "options": [
+        "Londra Antlaşması",
+        "Uşi Antlaşması",
+        "Bükreş Antlaşması",
+        "Atina Antlaşması"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "I. Balkan Savaşı'nı bitirdi.",
+        "Doğru: Uşi Antlaşması (18 Ekim 1912) ile Trablusgarp-Bingazi İtalya'ya bırakıldı, 12 Ada geçici olarak İtalya'ya verildi.",
+        "II. Balkan Savaşı'nda Balkan devletleri arasında imzalandı.",
+        "II. Balkan sonrası Yunanistan ile imzalandı."
+      ],
+      "solution": "Balkan Savaşı'nın patlak vermesi üzerine İtalya ile Uşi Antlaşması (1912) imzalandı.",
+      "trap": "Uşi'de 12 Ada Yunan işgalinden korumak için **geçici** olarak İtalya'ya bırakıldı ama bir daha geri alınamadı!"
+    },
+    {
+      "id": "ata13",
+      "type": "mcq",
+      "topic": "Ünite 3: Fikir Akımları, Trablusgarp & Balkan Savaşları",
+      "tags": [
+        "Balkan Savaşları"
+      ],
+      "difficulty": "orta",
+      "prompt": "I. Balkan Savaşı sonucunda Osmanlı Devleti'nden ayrılarak bağımsızlığını ilan eden **son Balkan devleti** hangisidir?",
+      "options": [
+        "Yunanistan",
+        "Bulgaristan",
+        "Arnavutluk",
+        "Sırbistan"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "1829'da ilk ayrılan devlettir.",
+        "1908'de bağımsız oldu.",
+        "Doğru: Arnavutluk (1912) Osmanlı'dan ayrılan son Balkan devletidir (Osmanlıcılık ve İslamcılığa ağır darbe vurdu).",
+        "1878 Berlin Antlaşması ile bağımsız oldu."
+      ],
+      "solution": "Arnavutluk'un bağımsızlığı Osmanlı'nın Balkanlar'daki son tutunma dayanağını da bitirdi.",
+      "trap": "İlk ayrılan **Yunanistan (1829)**, son ayrılan **Arnavutluk (1912)**!"
+    },
+    {
+      "id": "ata14",
+      "type": "mcq",
+      "topic": "Ünite 3: Fikir Akımları, Trablusgarp & Balkan Savaşları",
+      "tags": [
+        "Balkan Savaşları"
+      ],
+      "difficulty": "orta",
+      "prompt": "Osmanlı Devleti, I. Balkan Savaşı'nda kaybettiği **Edirne ve Kırklareli'ni** hangi gelişme sırasında geri almıştır?",
+      "options": [
+        "Trablusgarp Savaşı",
+        "II. Balkan Savaşı",
+        "Çanakkale Savaşı",
+        "Sakarya Meydan Muharebesi"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Trablusgarp Balkan Savaşları'ndan öncedir.",
+        "Doğru: II. Balkan Savaşı'nda (1913) Balkan devletleri Bulgaristan'a saldırınca Osmanlı ordusu (Enver Paşa) Edirne ve Kırklareli'ni geri aldı.",
+        "I. Dünya Savaşı cephesidir.",
+        "Kurtuluş Savaşı muharebesidir."
+      ],
+      "solution": "II. Balkan Savaşı'nda Bulgaristan'ın zor durumda kalmasından yararlanılarak Midye-Enez hattı aşıldı ve Edirne-Kırklareli kurtarıldı.",
+      "trap": "Balkan Savaşları'ndaki ağır yenilginin ana iç sebebi **orduya siyasetin karışmasıdır**."
+    },
+    {
+      "id": "ata15",
+      "type": "mcq",
+      "topic": "Ünite 3: Fikir Akımları, Trablusgarp & Balkan Savaşları",
+      "tags": [
+        "Mustafa Kemal",
+        "Trablusgarp"
+      ],
+      "difficulty": "temel",
+      "prompt": "Mustafa Kemal'in emperyalizme karşı ilk askeri mücadelesini vererek **Derne ve Tobruk**'ta başarı kazandığı savaş hangisidir?",
+      "options": [
+        "I. Balkan Savaşı",
+        "Trablusgarp Savaşı",
+        "Çanakkale Savaşı",
+        "Kafkas Cephesi"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "I. Balkan'da Bolayır/Gelibolu'da görev yaptı.",
+        "Doğru: Gazeteci Şerif takma adıyla gizlice gittiği Trablusgarp'ta (1911–1912) yerli halkı örgütleyip Derne ve Tobruk'ta İtalyanları durdurdu.",
+        "1915'tedir.",
+        "1916'dadır."
+      ],
+      "solution": "Trablusgarp Savaşı Mustafa Kemal'in halkı örgütleme ve sömürgeciliğe karşı direniş tecrübesinin ilk örneğidir.",
+      "trap": "Derne ve Tobruk = Trablusgarp; Conkbayırı ve Anafartalar = Çanakkale."
+    },
+    {
+      "id": "ata16",
+      "type": "mcq",
+      "topic": "Ünite 4: I. Dünya Savaşı, Cepheler & Gizli Antlaşmalar",
+      "tags": [
+        "Cepheler"
+      ],
+      "difficulty": "temel",
+      "prompt": "Aşağıdakilerden hangisi Osmanlı Devleti'nin I. Dünya Savaşı'nda açtığı **taarruz (saldırı)** cepheleridir?",
+      "options": [
+        "Çanakkale ve Irak",
+        "Kafkas ve Kanal",
+        "Suriye-Filistin ve Hicaz-Yemen",
+        "Galiçya ve Makedonya"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Savunma cepheleridir.",
+        "Doğru: Kafkas (Rusya'ya karşı) ve Kanal (Süveyş/İngiltere'ye karşı) iki taarruz cephesidir.",
+        "Savunma cepheleridir.",
+        "Müttefiklere yardım cepheleridir."
+      ],
+      "solution": "Kafkas ve Kanal taarruz; Çanakkale, Irak, Suriye-Filistin, Hicaz-Yemen savunma; Galiçya, Romanya, Makedonya yardım cepheleridir.",
+      "trap": "Kodlama: Taarruz cepheleri ikisi de **K** ile başlar (**Kafkas, Kanal**)!"
+    },
+    {
+      "id": "ata17",
+      "type": "mcq",
+      "topic": "Ünite 4: I. Dünya Savaşı, Cepheler & Gizli Antlaşmalar",
+      "tags": [
+        "Çanakkale"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdakilerden hangisi Çanakkale Zaferi'nin (1915) sonuçlarından biri **DEĞİLDİR**?",
+      "options": [
+        "I. Dünya Savaşı'nın yaklaşık iki yıl uzaması",
+        "İtilaf Devletleri'nin Rusya'ya yardım götürememesi ve Çarlık Rusyası'nın çöküşünün hızlanması",
+        "Bulgaristan'ın İttifak Devletleri yanında savaşa girmesi",
+        "Sovyet Rusya ile Moskova Antlaşması'nın imzalanması"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Doğru sonuçtur.",
+        "Doğru sonuçtur.",
+        "Doğru sonuçtur (Osmanlı-Almanya kara bağlantısı kuruldu).",
+        "YANLIŞ! Moskova Antlaşması 1921'de Kurtuluş Savaşı'nda I. İnönü Zaferi sonrası imzalandı."
+      ],
+      "solution": "Çanakkale Zaferi savaşı uzattı, Bulgaristan'ı İttifak bloğuna çekti, Rusya'da Bolşevik İhtilali'ni hızlandırdı ve Mustafa Kemal'i tanıttı.",
+      "trap": "1915 Çanakkale ile 1921 Kurtuluş Savaşı antlaşmalarını karıştırma!"
+    },
+    {
+      "id": "ata18",
+      "type": "mcq",
+      "topic": "Ünite 4: I. Dünya Savaşı, Cepheler & Gizli Antlaşmalar",
+      "tags": [
+        "Kafkas",
+        "Brest-Litovsk"
+      ],
+      "difficulty": "orta",
+      "prompt": "Osmanlı Devleti'nin I. Dünya Savaşı'nda toprak kazandığı tek cephe olan Kafkas Cephesi'ni kapatan ve Kars, Ardahan ile Batum'un (Elviye-i Selase) geri alınmasını sağlayan antlaşma hangisidir?",
+      "options": [
+        "Brest-Litovsk Antlaşması",
+        "Gümrü Antlaşması",
+        "Mondros Ateşkesi",
+        "Sykes-Picot Antlaşması"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Doğru: 3 Mart 1918 Brest-Litovsk Antlaşması ile Bolşevik Rusya savaştan çekilip Elviye-i Selase'yi iade etti.",
+        "1920'de TBMM ile Ermenistan arasında imzalandı.",
+        "I. Dünya Savaşı'nı Osmanlı adına bitiren ateşkestir.",
+        "Ortadoğu gizli paylaşım antlaşmasıdır."
+      ],
+      "solution": "Bolşevik İhtilali sonrası Sovyet Rusya Brest-Litovsk (1918) ile savaştan çekildi ve 1878'de aldığı Kars, Ardahan, Batum'u geri verdi.",
+      "trap": "Brest-Litovsk (1918, Osmanlı-Rusya) ile Kars (1921, TBMM-Kafkas cumhuriyetleri) farkını bil!"
+    },
+    {
+      "id": "ata19",
+      "type": "mcq",
+      "topic": "Ünite 4: I. Dünya Savaşı, Cepheler & Gizli Antlaşmalar",
+      "tags": [
+        "Gizli Antlaşmalar"
+      ],
+      "difficulty": "orta",
+      "prompt": "I. Dünya Savaşı sırasında İtilaf Devletleri arasında imzalanan gizli paylaşım antlaşmalarını 1917 İhtilali sonrasında dünyaya açıklayan devlet hangisidir?",
+      "options": [
+        "ABD",
+        "Sovyet Rusya",
+        "İtalya",
+        "Almanya"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "ABD Wilson İlkeleri'ni yayınladı.",
+        "Doğru: Bolşevik (Sovyet) Rusya Çarlık arşivlerindeki gizli antlaşmaları (Sykes-Picot, Londra vb.) ifşa etti.",
+        "İtalya gizli antlaşmaların tarafıydı.",
+        "İttifak devletidir."
+      ],
+      "solution": "1917 Bolşevik Devrimi sonrası Sovyet Rusya emperyalist paylaşımı protesto ederek gizli antlaşmaları yayınladı.",
+      "trap": "Sykes-Picot = İngiltere-Fransa Ortadoğu paylaşımı; Saint Jean de Maurienne = İtalya'ya Batı Anadolu."
+    },
+    {
+      "id": "ata20",
+      "type": "mcq",
+      "topic": "Ünite 4: I. Dünya Savaşı, Cepheler & Gizli Antlaşmalar",
+      "tags": [
+        "Wilson İlkeleri"
+      ],
+      "difficulty": "temel",
+      "prompt": "ABD Başkanı Woodrow Wilson'ın 8 Ocak 1918'de yayınladığı Wilson İlkeleri'nde 'yenilenlerden toprak ve savaş tazminatı alınmayacak' ilkesine karşı İngiltere ve Fransa sömürgeciliklerini hangi yeni kavram altında sürdürmüştür?",
+      "options": [
+        "Kapitülasyon",
+        "Manda ve Himaye",
+        "Düyun-ı Umumiye",
+        "Self-Determinasyon"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Ekonomik ayrıcalıklardır.",
+        "Doğru: Sömürgecilik yerine 'Manda ve Himaye' (ve tazminat yerine 'onarım bedeli') kavramlarını icat ettiler!",
+        "Osmanlı borç idaresidir.",
+        "Ulusların kendi kaderini tayin hakkıdır."
+      ],
+      "solution": "İngiltere ve Fransa Wilson İlkeleri'ni aşmak için Paris Barış Konferansı'nda sömürgeciliğin adını 'Manda ve Himaye' olarak değiştirdi.",
+      "trap": "Manda ve himaye = sömürgeciliğin makyajlı adıdır!"
+    },
+    {
+      "id": "ata21",
+      "type": "mcq",
+      "topic": "Ünite 5: Mondros Ateşkesi, İşgaller & Cemiyetler",
+      "tags": [
+        "Mondros"
+      ],
+      "difficulty": "temel",
+      "prompt": "Mondros Ateşkes Antlaşması'nın (30 Ekim 1918) İtilaf Devletleri'ne 'güvenliklerini tehdit eden herhangi bir stratejik noktayı işgal etme' hakkı vererek tüm işgallere hukuki zemin hazırlayan maddesi hangisidir?",
+      "options": [
+        "1. Madde",
+        "7. Madde",
+        "12. Madde",
+        "24. Madde"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Boğazların açılmasıyla ilgilidir.",
+        "Doğru: 7. Madde Anadolu'nun her yerinin işgaline kılıf oluşturdu.",
+        "Haberleşme denetimiyle ilgilidir.",
+        "24. Madde yalnızca 6 doğu ilinde (Vilayat-ı Sitte) Ermeni devleti kurma amaçlıdır."
+      ],
+      "solution": "7. Madde Mondros'un en tehlikeli maddesidir; işgallere sözde hukuki gerekçe sağlamıştır.",
+      "trap": "7. Madde = tüm yurt; 24. Madde = 6 doğu ili (Vilayat-ı Sitte)."
+    },
+    {
+      "id": "ata22",
+      "type": "mcq",
+      "topic": "Ünite 5: Mondros Ateşkesi, İşgaller & Cemiyetler",
+      "tags": [
+        "İşgaller"
+      ],
+      "difficulty": "temel",
+      "prompt": "Mondros Ateşkesi sonrasında İngilizler tarafından **ilk işgal edilen** Osmanlı toprağı aşağıdakilerden hangisidir?",
+      "options": [
+        "İzmir",
+        "Musul",
+        "Antalya",
+        "Kars"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "İzmir 15 Mayıs 1919'da Yunanlarca işgal edildi.",
+        "Doğru: Musul (3 Kasım 1918) petrol zenginliği nedeniyle ilk işgal edilen yerdir.",
+        "İtalyanlarca daha sonra işgal edildi.",
+        "Değildir."
+      ],
+      "solution": "İngiltere ateşkesten yalnızca 4 gün sonra (3 Kasım 1918) Musul'u işgal etti.",
+      "trap": "Anadolu'da ilk direniş Hatay/Dörtyol'da; ilk işgal edilen Osmanlı toprağı **Musul**'dur!"
+    },
+    {
+      "id": "ata23",
+      "type": "mcq",
+      "topic": "Ünite 5: Mondros Ateşkesi, İşgaller & Cemiyetler",
+      "tags": [
+        "Cemiyetler"
+      ],
+      "difficulty": "orta",
+      "prompt": "Adı nedeniyle sıkça zararlı sanılan ancak aslında Çukurova (Adana) bölgesini Fransız ve Ermeni işgaline karşı savunmak için kurulmuş **yararlı (milli)** cemiyet hangisidir?",
+      "options": [
+        "Mavri Mira",
+        "Kilikyalılar Cemiyeti",
+        "Etniki Eterya",
+        "Teali İslam Cemiyeti"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Rum azınlıkların zararlı cemiyetidir.",
+        "Doğru: Kilikya, Çukurova'nın antik adıdır; Kilikyalılar Cemiyeti yararlı bir milli cemiyettir!",
+        "Rum zararlı cemiyetidir.",
+        "Milli varlığa düşman cemiyettir."
+      ],
+      "solution": "Kilikyalılar Cemiyeti Adana ve çevresini korumak için kurulan yararlı cemiyettir.",
+      "trap": "KPSS ve üniversite İnkılap sınavlarının en meşhur tuzak sorusudur: **Kilikyalılar = YARARLI**!"
+    },
+    {
+      "id": "ata24",
+      "type": "mcq",
+      "topic": "Ünite 5: Mondros Ateşkesi, İşgaller & Cemiyetler",
+      "tags": [
+        "Raporlar"
+      ],
+      "difficulty": "temel",
+      "prompt": "İzmir'in Yunanistan tarafından işgalinin haksız olduğunu ve bölgede Türklerin çoğunlukta bulunduğunu ortaya koyarak Türk haklılığını kanıtlayan **ilk uluslararası belge** hangisidir?",
+      "options": [
+        "General Harbord Raporu",
+        "Amiral Bristol Raporu",
+        "Milne Hattı Raporu",
+        "Sandler Raporu"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Harbord Raporu Doğu Anadolu içindir.",
+        "Doğru: ABD'li Amiral Bristol'ün raporu (1919) İzmir işgalinin haksızlığını kanıtlayan ilk uluslararası belgedir.",
+        "Milne Hattı Yunan-Türk cephe sınırını çizen rapordur.",
+        "Hatay sorunuyla ilgilidir (1937)."
+      ],
+      "solution": "Amiral Bristol Raporu Batı Anadolu'da Yunan iddialarını çürüten ilk uluslararası belgedir.",
+      "trap": "Batı Anadolu = Amiral Bristol; Doğu Anadolu = General Harbord."
+    },
+    {
+      "id": "ata25",
+      "type": "mcq",
+      "topic": "Ünite 5: Mondros Ateşkesi, İşgaller & Cemiyetler",
+      "tags": [
+        "Cemiyetler"
+      ],
+      "difficulty": "orta",
+      "prompt": "Diğer bölgesel yararlı cemiyetlerden farklı olarak tüm yurdu savunan, silahlı mücadele yerine **basın-yayın** yolunu kullanan ve **Kuva-yı Milliye** kavramını ilk kez kullanan cemiyet hangisidir?",
+      "options": [
+        "Reddi İlhak Cemiyeti",
+        "Milli Kongre Cemiyeti",
+        "Trakya-Paşaeli Cemiyeti",
+        "Trabzon Muhafaza-i Hukuk Cemiyeti"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "İzmir ve çevresi için kurulmuştur.",
+        "Doğru: Dr. Esat Işık öncülüğünde kurulan Milli Kongre Cemiyeti ulusal çapta basın-yayınla mücadele etmiştir.",
+        "Bölgeseldir.",
+        "Bölgeseldir."
+      ],
+      "solution": "Milli Kongre Cemiyeti ulusal nitelikli tek yararlı cemiyet olup basın-yayınla Türk haklılığını dünyaya duyurmuştur.",
+      "trap": "Ulusal + basın-yayın + Kuva-yı Milliye terimi = **Milli Kongre Cemiyeti**."
+    },
+    {
+      "id": "ata26",
+      "type": "mcq",
+      "topic": "Ünite 6: Milli Mücadele'ye Hazırlık (Samsun → Amasya Görüşmeleri)",
+      "tags": [
+        "Amasya Genelgesi"
+      ],
+      "difficulty": "temel",
+      "prompt": "Milli Mücadele'nin **amacının, gerekçesinin ve yönteminin** ilk kez belirlendiği ve 'Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır' maddesiyle **ulusal egemenliğe** ilk kez işaret eden belge hangisidir?",
+      "options": [
+        "Havza Genelgesi",
+        "Amasya Genelgesi",
+        "Erzurum Kongresi",
+        "Misak-ı Milli"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Havza yalnızca protesto mitingleri çağrısıdır.",
+        "Doğru: 22 Haziran 1919 Amasya Genelgesi ihtilal beyannamesi niteliğindedir.",
+        "Amasya'dan sonradır.",
+        "1920'de Mebusan Meclisi kararıdır."
+      ],
+      "solution": "Amasya Genelgesi Milli Mücadele'nin yol haritasıdır; 'milletin azim ve kararı' ifadesi hem yöntemi hem ulusal egemenliği gösterir.",
+      "trap": "Amasya **Genelgesi** (Haziran 1919) ile Amasya **Görüşmeleri**'ni (Ekim 1919) karıştırma!"
+    },
+    {
+      "id": "ata27",
+      "type": "mcq",
+      "topic": "Ünite 6: Milli Mücadele'ye Hazırlık (Samsun → Amasya Görüşmeleri)",
+      "tags": [
+        "Erzurum Kongresi"
+      ],
+      "difficulty": "orta",
+      "prompt": "Erzurum Kongresi (23 Temmuz–7 Ağustos 1919) için aşağıdakilerden hangisi **DOĞRUDUR**?",
+      "options": [
+        "Hem toplanış hem de aldığı kararlar bakımından ulusaldır.",
+        "Toplanış bakımından bölgesel, aldığı kararlar bakımından ulusaldır; manda ve himaye ilk kez burada reddedilmiştir.",
+        "Tüm yararlı cemiyetler burada tek çatı altında birleştirilmiştir.",
+        "Mustafa Kemal bu kongreye 9. Ordu Müfettişi sıfatıyla katılmıştır."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "O Sivas Kongresi'dir.",
+        "Doğru: Doğu illerinden delegelerle bölgesel toplandı ama 'Milli sınırlar içinde vatan bir bütündür, parçalanamaz' diyerek ulusal kararlar aldı ve mandayı ilk kez reddetti.",
+        "Cemiyetlerin birleşmesi Sivas Kongresi'ndedir.",
+        "Mustafa Kemal Erzurum'dan önce askerlikten istifa etmişti (sivil olarak katıldı!)."
+      ],
+      "solution": "Erzurum: Bölgesel toplanış + ulusal kararlar + ilk kez milli sınırlar + ilk kez manda reddi + Temsil Heyeti'nin kuruluşu.",
+      "trap": "Mustafa Kemal'in **sivil** olarak katıldığı ilk çalışma Erzurum Kongresi'dir!"
+    },
+    {
+      "id": "ata28",
+      "type": "mcq",
+      "topic": "Ünite 6: Milli Mücadele'ye Hazırlık (Samsun → Amasya Görüşmeleri)",
+      "tags": [
+        "Sivas Kongresi"
+      ],
+      "difficulty": "orta",
+      "prompt": "Sivas Kongresi'nde Temsil Heyeti'nin Ali Fuat Paşa'yı Batı Cephesi Komutanlığı'na ataması, Temsil Heyeti'nin hangi yetkiyi **ilk kez** kullandığını gösterir?",
+      "options": [
+        "Yargı yetkisi",
+        "Yürütme (hükümet gibi davranma) yetkisi",
+        "Anayasa yapma yetkisi",
+        "Saltanat yetkisi"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Yargı İstiklal Mahkemeleri ile ilgilidir.",
+        "Doğru: Atama yapmak bir yürütme (hükümet) işlemidir!",
+        "1921'de TBMM yaptı.",
+        "İlgisiz."
+      ],
+      "solution": "Temsil Heyeti bir komutan ataması yaparak ilk kez yürütme organı (hükümet) gibi hareket etmiştir.",
+      "trap": "Atama = **Yürütme** yetkisi."
+    },
+    {
+      "id": "ata29",
+      "type": "mcq",
+      "topic": "Ünite 6: Milli Mücadele'ye Hazırlık (Samsun → Amasya Görüşmeleri)",
+      "tags": [
+        "Amasya Görüşmeleri"
+      ],
+      "difficulty": "temel",
+      "prompt": "İstanbul Hükümeti'nin (Ali Rıza Paşa Hükümeti adına Salih Paşa) Temsil Heyeti'nin hukuki varlığını **ilk kez resmen tanıdığı** gelişme hangisidir?",
+      "options": [
+        "Havza Genelgesi",
+        "Amasya Genelgesi",
+        "Amasya Görüşmeleri",
+        "Bilecik Görüşmeleri"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Tek taraflı genelgedir.",
+        "İstanbul Hükümeti'yle yapılan bir görüşme değildir.",
+        "Doğru: 20–22 Ekim 1919 Amasya Görüşmeleri ile İstanbul Hükümeti Temsil Heyeti'ni ilk kez resmen muhatap aldı.",
+        "Bilecik Görüşmeleri TBMM açıldıktan sonradır (Aralık 1920)."
+      ],
+      "solution": "Damat Ferit'in düşürülmesinden sonra gelen Ali Rıza Paşa Hükümeti, Amasya Görüşmeleri ile Temsil Heyeti'ni resmen tanıdı.",
+      "trap": "İstanbul'un Temsil Heyeti'ni tanıması = **Amasya Görüşmeleri**; İtilaf'ın TBMM'yi tanıması = **Londra Konferansı**!"
+    },
+    {
+      "id": "ata30",
+      "type": "mcq",
+      "topic": "Ünite 6: Milli Mücadele'ye Hazırlık (Samsun → Amasya Görüşmeleri)",
+      "tags": [
+        "Sivas Kongresi"
+      ],
+      "difficulty": "temel",
+      "prompt": "Sivas Kongresi kararlarını halka duyurmak amacıyla çıkarılan gazete hangisidir?",
+      "options": [
+        "İrade-i Milliye",
+        "Takvim-i Vekayi",
+        "Tercüman-ı Ahval",
+        "Ceride-i Havadis"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Doğru: İrade-i Milliye Sivas Kongresi'nde çıkarıldı (Ankara'da çıkarılan ise Hakimiyet-i Milliye'dir).",
+        "Osmanlı'nın ilk resmi gazetesidir.",
+        "İlk özel Türk gazetesidir.",
+        "İlk yarı resmi gazetedir."
+      ],
+      "solution": "Sivas'ta **İrade-i Milliye**, Ankara'ya gelindikten sonra **Hakimiyet-i Milliye** gazetesi çıkarılmıştır.",
+      "trap": "Sivas = **İrade-i Milliye**; Ankara = **Hakimiyet-i Milliye**!"
+    },
+    {
+      "id": "ata31",
+      "type": "mcq",
+      "topic": "Ünite 7: Misak-ı Milli, TBMM'nin Açılışı & Sevr Antlaşması",
+      "tags": [
+        "Misak-ı Milli"
+      ],
+      "difficulty": "orta",
+      "prompt": "28 Ocak 1920'de Son Osmanlı Mebusan Meclisi'nde kabul edilen **Misak-ı Milli** kararları içinde aşağıdakilerden hangisi **YER ALMAZ**?",
+      "options": [
+        "Kapitülasyonların kesin olarak kaldırılması",
+        "Kars, Ardahan, Batum ve Batı Trakya'da halk oylaması (referandum) yapılması",
+        "Azınlık haklarının komşu ülkelerdeki Müslümanlara tanınan haklar kadar olması",
+        "Saltanat ve hilafetin derhal kaldırılıp cumhuriyetin ilan edilmesi"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Misak-ı Milli'de vardır.",
+        "Misak-ı Milli'de vardır.",
+        "Misak-ı Milli'de (eşitlik ilkesi) vardır.",
+        "YANLIŞ! Misak-ı Milli yalnızca **ulusal bağımsızlık** ve sınırlar belgesidir; rejim değişikliği/saltanatın kaldırılması yer almaz!"
+      ],
+      "solution": "Misak-ı Milli ulusal bağımsızlık programıdır (KAPSAR); rejim veya saltanat değişikliği içermez.",
+      "trap": "Misak-ı Milli'de **ulusal bağımsızlık** vardır, **ulusal egemenlik / rejim değişikliği** YOKTUR!"
+    },
+    {
+      "id": "ata32",
+      "type": "mcq",
+      "topic": "Ünite 7: Misak-ı Milli, TBMM'nin Açılışı & Sevr Antlaşması",
+      "tags": [
+        "TBMM"
+      ],
+      "difficulty": "orta",
+      "prompt": "I. TBMM'nin yasama, yürütme ve yargı yetkilerini kendi bünyesinde toplamasının (**Güçler Birliği**) temel sebebi nedir?",
+      "options": [
+        "Demokratik parlamenter geleneği uygulamak",
+        "Olağanüstü savaş koşullarında hızlı karar alıp uygulayabilmek",
+        "İstanbul Hükümeti'nin isteğini yerine getirmek",
+        "Çok partili hayata hemen geçmek"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Normal demokraside güçler ayrılığı esastır.",
+        "Doğru: Savaş ortamında acil ve etkin karar alabilmek için geçici olarak güçler birliği benimsendi.",
+        "İlgisiz.",
+        "I. TBMM'de partiler değil gruplar vardı."
+      ],
+      "solution": "Olağanüstü savaş dönemi hızlı karar almayı gerektirdiği için I. TBMM güçler birliği ilkesiyle çalıştı.",
+      "trap": "Güçler birliği demokratik ideal değil, **savaş şartlarının zorunluluğudur**."
+    },
+    {
+      "id": "ata33",
+      "type": "mcq",
+      "topic": "Ünite 7: Misak-ı Milli, TBMM'nin Açılışı & Sevr Antlaşması",
+      "tags": [
+        "Sevr"
+      ],
+      "difficulty": "temel",
+      "prompt": "10 Ağustos 1920'de imzalanan Sevr Antlaşması'nın Osmanlı Anayasası'na (Kanun-ı Esasi) göre **hukuken geçersiz (ölü doğmuş)** sayılmasının temel nedeni nedir?",
+      "options": [
+        "Padişahın imzalamaması",
+        "Mebusan Meclisi'nin onayından geçmemesi (Meclis dağıtılmış olduğu için)",
+        "İngiltere'nin antlaşmayı reddetmesi",
+        "TBMM'nin antlaşmayı yalnızca 1 yıllığına onaylaması"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Saltanat Şurası onaylamıştı.",
+        "Doğru: Kanun-ı Esasi'ye göre uluslararası antlaşmalar Mebusan Meclisi onaylamadan yürürlüğe giremez; meclis 16 Mart'ta dağıtıldığı için Sevr hukuken geçersizdir!",
+        "İngiltere baş mimarıdır.",
+        "TBMM Sevr'i tamamen reddedip imzalayanları vatan haini ilan etti."
+      ],
+      "solution": "Mebusan Meclisi kapalı olduğu için onaylanamayan Sevr hukuken geçersiz bir tasarı olarak kaldı.",
+      "trap": "Hukuki geçersizlik sebebi = **Mebusan Meclisi onayının olmaması**."
+    },
+    {
+      "id": "ata34",
+      "type": "mcq",
+      "topic": "Ünite 7: Misak-ı Milli, TBMM'nin Açılışı & Sevr Antlaşması",
+      "tags": [
+        "TBMM",
+        "İnkılaplar"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdakilerden hangisi I. TBMM (1920–1923) tarafından gerçekleştirilen **tek inkılap** hareketidir?",
+      "options": [
+        "Cumhuriyet'in ilanı",
+        "Saltanatın kaldırılması",
+        "Halifeliğin kaldırılması",
+        "Harf İnkılabı"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "II. TBMM (29 Ekim 1923) yaptı.",
+        "Doğru: 1 Kasım 1922 Saltanatın kaldırılması, savaş meclisi olan I. TBMM'nin yaptığı tek inkılaptır!",
+        "II. TBMM (3 Mart 1924) yaptı.",
+        "III. TBMM (1928) yaptı."
+      ],
+      "solution": "I. TBMM'nin önceliği kurtuluştu; Lozan öncesi ikiliği önlemek için yaptığı tek inkılap Saltanatın Kaldırılması'dır (1 Kasım 1922).",
+      "trap": "Cumhuriyet'in ilanı ve Lozan'ın onaylanması **II. TBMM** dönemindedir!"
+    },
+    {
+      "id": "ata35",
+      "type": "mcq",
+      "topic": "Ünite 7: Misak-ı Milli, TBMM'nin Açılışı & Sevr Antlaşması",
+      "tags": [
+        "1921 Anayasası"
+      ],
+      "difficulty": "temel",
+      "prompt": "Yeni Türk Devleti'nin ilk anayasası olan ve 'Egemenlik kayıtsız şartsız milletindir' ilkesini ilk kez anayasal güvenceye alan belge hangisidir?",
+      "options": [
+        "Kanun-ı Esasi (1876)",
+        "Teşkilat-ı Esasiye Kanunu (20 Ocak 1921)",
+        "1924 Anayasası",
+        "Misak-ı Milli"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Osmanlı'nın ilk anayasasıdır.",
+        "Doğru: 1921 Teşkilat-ı Esasiye Kanunu (I. İnönü sonrası kabul edildi).",
+        "İkinci anayasadır.",
+        "Anayasa değil, bağımsızlık bildirgesidir."
+      ],
+      "solution": "20 Ocak 1921 Teşkilat-ı Esasiye Kanunu yeni devletin kurucu anayasasıdır.",
+      "trap": "1921 Anayasası'nda başlangıçta devletin dini veya başkenti yoktu; 1923 değişikliğiyle Cumhuriyet ve din maddesi eklendi."
+    },
+    {
+      "id": "ata36",
+      "type": "mcq",
+      "topic": "Ünite 8: Kurtuluş Savaşı Cepheleri (Doğu, Güney, İnönü & Eskişehir)",
+      "tags": [
+        "Doğu Cephesi"
+      ],
+      "difficulty": "temel",
+      "prompt": "TBMM'nin uluslararası alandaki **ilk askeri ve siyasi başarısı** olan ve Ermenistan'ın Sevr'i geçersiz saydığını kabul ettiği antlaşma hangisidir?",
+      "options": [
+        "Moskova Antlaşması",
+        "Gümrü Antlaşması (3 Aralık 1920)",
+        "Kars Antlaşması",
+        "Ankara Antlaşması"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sovyet Rusya ile 1921'dedir.",
+        "Doğru: Kazım Karabekir'in Doğu zaferi sonrası imzalanan Gümrü Antlaşması TBMM'nin ilk siyasi başarısıdır.",
+        "Sakarya sonrası (Ekim 1921) imzalandı.",
+        "Fransa ile (Ekim 1921) imzalandı."
+      ],
+      "solution": "Gümrü Antlaşması (3 Aralık 1920) TBMM'yi resmen tanıyan ilk devletin Ermenistan olmasını sağladı.",
+      "trap": "İlk tanıyan devlet = **Ermenistan (Gümrü)**; ilk Müslüman devlet = **Afganistan**; ilk büyük Avrupa devleti = **Sovyet Rusya (Moskova)**; ilk İtilaf devleti = **Fransa (Ankara)**!"
+    },
+    {
+      "id": "ata37",
+      "type": "mcq",
+      "topic": "Ünite 8: Kurtuluş Savaşı Cepheleri (Doğu, Güney, İnönü & Eskişehir)",
+      "tags": [
+        "I. İnönü",
+        "MİLAT"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdakilerden hangisi **I. İnönü Zaferi'nin** (Ocak 1921) sonuçlarından biri **DEĞİLDİR**?",
+      "options": [
+        "1921 Teşkilat-ı Esasiye Kanunu'nun kabulü",
+        "İstiklal Marşı'nın kabulü",
+        "Londra Konferansı'nın toplanması ve Moskova Antlaşması'nın imzalanması",
+        "Fransa ile Ankara Antlaşması'nın imzalanması"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "MİLAT'ın T'si — I. İnönü sonucudur.",
+        "MİLAT'ın İ'si — I. İnönü sonucudur.",
+        "MİLAT'ın L ve M'si — I. İnönü sonucudur.",
+        "YANLIŞ! Fransa ile Ankara Antlaşması **Sakarya Zaferi** sonrası (20 Ekim 1921) imzalandı!"
+      ],
+      "solution": "I. İnönü sonuçları = **MİLAT** (Moskova, İstiklal Marşı, Londra, Afgan Dostluk, Teşkilat-ı Esasiye).",
+      "trap": "MİLAT kodlamasını bilmek bu tip soruları 5 saniyede çözdürür!"
+    },
+    {
+      "id": "ata38",
+      "type": "mcq",
+      "topic": "Ünite 8: Kurtuluş Savaşı Cepheleri (Doğu, Güney, İnönü & Eskişehir)",
+      "tags": [
+        "Moskova Antlaşması"
+      ],
+      "difficulty": "orta",
+      "prompt": "16 Mart 1921 Moskova Antlaşması ile Sovyet Rusya Misak-ı Milli'yi tanımış; ancak hangi şehrin Gürcistan'a bırakılmasıyla Misak-ı Milli'den **ilk taviz** verilmiştir?",
+      "options": [
+        "Hatay",
+        "Musul",
+        "Batum",
+        "Kars"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Hatay 2. tavizdir (1921 Ankara Ant.).",
+        "Musul 3. tavizdir (1926 Ankara Ant.).",
+        "Doğru: Batum'un Gürcistan'a bırakılması Misak-ı Milli'den verilen **ilk tavizdir**!",
+        "Kars Türkiye'de kaldı."
+      ],
+      "solution": "Misak-ı Milli'den taviz sırası: 1) Batum (1921 Moskova), 2) Hatay (1921 Ankara — 1939'da geri alındı), 3) Musul (1926 Ankara).",
+      "trap": "İlk taviz = **Batum**!"
+    },
+    {
+      "id": "ata39",
+      "type": "mcq",
+      "topic": "Ünite 8: Kurtuluş Savaşı Cepheleri (Doğu, Güney, İnönü & Eskişehir)",
+      "tags": [
+        "Kütahya-Eskişehir",
+        "Tekalif-i Milliye"
+      ],
+      "difficulty": "orta",
+      "prompt": "Kütahya-Eskişehir yenilgisi sonrası Mustafa Kemal'in Başkomutan sıfatıyla ordunun ihtiyaçlarını halktan karşılamak için yayınladığı **Tekalif-i Milliye Emirleri** hangi yetkinin kullanıldığını gösterir?",
+      "options": [
+        "Yalnızca yargı yetkisi",
+        "TBMM'ye ait yasama yetkisinin geçici olarak Başkomutan tarafından kullanılması",
+        "Saltanat yetkisi",
+        "Dış temsil yetkisi"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Yargı İstiklal Mahkemeleri'ndedir.",
+        "Doğru: Başkomutanlık Kanunu ile TBMM'nin yetkileri 3 aylığına Mustafa Kemal'e devredildi; kanun hükmündeki Tekalif-i Milliye Emirleri yasama yetkisidir!",
+        "İlgisiz.",
+        "İlgisiz."
+      ],
+      "solution": "Tekalif-i Milliye Emirleri topyekûn seferberlik kararıdır ve yasama yetkisinin kullanımına örnektir.",
+      "trap": "Tekalif-i Milliye ağırlıklı olarak **Sakarya** ve özellikle **Büyük Taarruz**'un zaferinde etkili oldu!"
+    },
+    {
+      "id": "ata40",
+      "type": "mcq",
+      "topic": "Ünite 8: Kurtuluş Savaşı Cepheleri (Doğu, Güney, İnönü & Eskişehir)",
+      "tags": [
+        "Güney Cephesi"
+      ],
+      "difficulty": "temel",
+      "prompt": "Kurtuluş Savaşı'nda düzenli ordu bulunmadan, tamamen **Kuva-yı Milliye** (halk direnişi) ile Fransız ve Ermeni kuvvetlerine karşı savaşılan cephe hangisidir?",
+      "options": [
+        "Doğu Cephesi",
+        "Güney Cephesi",
+        "Batı Cephesi",
+        "Çanakkale Cephesi"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Doğu'da Osmanlı'dan kalan düzenli 15. Kolordu (Kazım Karabekir) savaştı.",
+        "Doğru: Güney Cephesi'nde (Maraş, Urfa, Antep, Adana) yerel halk (Kuva-yı Milliye) direndi.",
+        "Batı'da I. İnönü'den itibaren düzenli ordu savaştı.",
+        "I. Dünya Savaşı cephesidir."
+      ],
+      "solution": "Güney Cephesi düzenli orduya gerek kalmadan halk direnişiyle savunuldu ve Sakarya sonrası 1921 Ankara Antlaşması'yla kapandı.",
+      "trap": "Doğu = 15. Kolordu; Güney = Kuva-yı Milliye; Batı = TBMM'nin kurduğu Düzenli Ordu!"
+    },
+    {
+      "id": "ata41",
+      "type": "mcq",
+      "topic": "Ünite 9: Sakarya Meydan Muharebesi, Büyük Taarruz & Mudanya",
+      "tags": [
+        "Sakarya"
+      ],
+      "difficulty": "temel",
+      "prompt": "Mustafa Kemal'in 'Hattı müdafaa yoktur, sathı müdafaa vardır. O satıh bütün vatandır' emrini verdiği ve 1683 II. Viyana Kuşatması'ndan beri süren geri çekilişin sona erdiği savaş hangisidir?",
+      "options": [
+        "II. İnönü Muharebesi",
+        "Sakarya Meydan Muharebesi",
+        "Büyük Taarruz",
+        "Çanakkale Muharebesi"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "İsmet Paşa'nın savunma zaferidir.",
+        "Doğru: Sakarya (23 Ağustos–13 Eylül 1921) son savunma savaşıdır; ardından Mustafa Kemal'e Gazi ve Mareşal unvanları verildi.",
+        "Taarruz savaşıdır.",
+        "I. Dünya Savaşı cephesidir."
+      ],
+      "solution": "Sakarya Meydan Muharebesi Türk tarihinin dönüm noktasıdır; savunmadan taarruza geçişi başlatmıştır.",
+      "trap": "Son savunma = **Sakarya**; taarruz ve kesin zafer = **Büyük Taarruz**!"
+    },
+    {
+      "id": "ata42",
+      "type": "mcq",
+      "topic": "Ünite 9: Sakarya Meydan Muharebesi, Büyük Taarruz & Mudanya",
+      "tags": [
+        "Kars Antlaşması"
+      ],
+      "difficulty": "temel",
+      "prompt": "Sakarya Zaferi sonrasında Kafkas Cumhuriyetleri (Azerbaycan, Gürcistan, Ermenistan) ile imzalanarak **Doğu sınırımızı kesin olarak çizen** antlaşma hangisidir?",
+      "options": [
+        "Gümrü Antlaşması",
+        "Moskova Antlaşması",
+        "Kars Antlaşması (13 Ekim 1921)",
+        "Lozan Antlaşması"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "İlk adımdı ama kesinleşmedi.",
+        "Sovyet Rusya ile imzalandı.",
+        "Doğru: 13 Ekim 1921 Kars Antlaşması Doğu sınırımızı kesinleştirdi.",
+        "Doğu sınırı zaten Kars ile kesinleşmişti."
+      ],
+      "solution": "Doğu sınırı sırasıyla: Gümrü (1920) → Moskova (Mart 1921) → **Kars (Ekim 1921, kesin)**.",
+      "trap": "Doğu sınırını kesinleştiren = **Kars Antlaşması** (kodlama: **GMK** — Gümrü, Moskova, Kars)!"
+    },
+    {
+      "id": "ata43",
+      "type": "mcq",
+      "topic": "Ünite 9: Sakarya Meydan Muharebesi, Büyük Taarruz & Mudanya",
+      "tags": [
+        "Ankara Antlaşması"
+      ],
+      "difficulty": "orta",
+      "prompt": "20 Ekim 1921 Ankara Antlaşması ile TBMM'yi resmen tanıyan **ilk İtilaf Devleti** hangisidir?",
+      "options": [
+        "İngiltere",
+        "Fransa",
+        "İtalya",
+        "Yunanistan"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "İngiltere Mudanya'da tanıdı.",
+        "Doğru: Fransa, 1921 Ankara Antlaşması ile Güney Cephesi'nden çekilerek TBMM'yi tanıyan ilk İtilaf devleti oldu.",
+        "İtalya fiilen çekildi ama antlaşma imzalamadı.",
+        "Savaş yenilenidir."
+      ],
+      "solution": "Fransa'nın Ankara Antlaşması'nı imzalaması İtilaf bloğunu resmen parçaladı.",
+      "trap": "İlk tanıyan **İtilaf** devleti = Fransa (1921 Ankara); ilk tanıyan **büyük Avrupa** devleti = Sovyet Rusya (1921 Moskova)!"
+    },
+    {
+      "id": "ata44",
+      "type": "mcq",
+      "topic": "Ünite 9: Sakarya Meydan Muharebesi, Büyük Taarruz & Mudanya",
+      "tags": [
+        "Mudanya"
+      ],
+      "difficulty": "orta",
+      "prompt": "11 Ekim 1922 Mudanya Ateşkes Antlaşması ile aşağıdakilerden hangisi **savaş yapılmadan** kurtarılmıştır?",
+      "options": [
+        "Batı Trakya ve 12 Ada",
+        "İstanbul, Boğazlar ve Doğu Trakya",
+        "Musul ve Kerkük",
+        "Hatay ve Batum"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Batı Trakya ve 12 Ada alınamadı.",
+        "Doğru: Mudanya ile İstanbul, Boğazlar ve Meriç'e kadar Doğu Trakya diplomatik yolla savaşsız kurtarıldı!",
+        "Musul Lozan sonrası 1926'da kaybedildi.",
+        "Hatay 1939'da katıldı, Batum bırakıldı."
+      ],
+      "solution": "Mudanya Ateşkesi'nde İsmet İnönü'nün başarısı, Lozan'a başdelege seçilmesinde belirleyici oldu.",
+      "trap": "Mudanya'da İstanbul'un TBMM yönetimine verilmesiyle Osmanlı Devleti **hukuken** sona erdi!"
+    },
+    {
+      "id": "ata45",
+      "type": "mcq",
+      "topic": "Ünite 9: Sakarya Meydan Muharebesi, Büyük Taarruz & Mudanya",
+      "tags": [
+        "Büyük Taarruz"
+      ],
+      "difficulty": "temel",
+      "prompt": "Mustafa Kemal'in bizzat yönettiği ve Yunan ordusunun ana kuvvetlerinin imha edildiği **30 Ağustos 1922** muharebesinin adı nedir?",
+      "options": [
+        "Sakarya Meydan Muharebesi",
+        "Başkomutanlık Meydan Muharebesi (Dumlupınar)",
+        "II. İnönü Muharebesi",
+        "Gediz Taarruzu"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "1921'dedir.",
+        "Doğru: 30 Ağustos 1922 Başkomutanlık (Dumlupınar) Meydan Muharebesi kesin zaferi getirdi.",
+        "1921'dedir.",
+        "1920'deki başarısız Kuva-yı Milliye taarruzudur."
+      ],
+      "solution": "26 Ağustos'ta başlayan Büyük Taarruz, 30 Ağustos Başkomutanlık Meydan Muharebesi ve 9 Eylül İzmir'in kurtuluşuyla taçlandı.",
+      "trap": "Başkomutanlık Meydan Muharebesi = **30 Ağustos Zafer Bayramı**."
+    },
+    {
+      "id": "ata46",
+      "type": "mcq",
+      "topic": "Ünite 10: Saltanatın Kaldırılması, Lozan & Cumhuriyet'in İlanı",
+      "tags": [
+        "Saltanat"
+      ],
+      "difficulty": "temel",
+      "prompt": "1 Kasım 1922'de Saltanatın kaldırılmasını doğrudan hızlandıran diplomatik gelişme nedir?",
+      "options": [
+        "Cumhuriyet'in ilan edilmesi",
+        "İtilaf Devletleri'nin Lozan Barış Konferansı'na TBMM'nin yanı sıra İstanbul Hükümeti'ni de davet etmesi",
+        "Halifeliğin kaldırılması",
+        "Şeyh Sait İsyanı'nın çıkması"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Cumhuriyet 1923'tedir.",
+        "Doğru: Lozan'da Türk tarafını bölme ve ikilik çıkarma planını bozmak için Saltanat kaldırıldı!",
+        "1924'tedir.",
+        "1925'tedir."
+      ],
+      "solution": "Saltanatın kaldırılmasıyla Osmanlı Devleti **resmen** sona erdi, yönetimdeki iki başlılık bitti ve laikliğin ilk adımı atıldı.",
+      "trap": "Saltanat kaldırılırken halifelik geçici olarak bırakıldı (Abdülmecit Efendi halife seçildi) — halifelik **3 Mart 1924**'te kaldırıldı."
+    },
+    {
+      "id": "ata47",
+      "type": "mcq",
+      "topic": "Ünite 10: Saltanatın Kaldırılması, Lozan & Cumhuriyet'in İlanı",
+      "tags": [
+        "Lozan"
+      ],
+      "difficulty": "orta",
+      "prompt": "24 Temmuz 1923 Lozan Barış Antlaşması'nda **çözüme kavuşturulamayarak** sonraya (Türkiye-İngiltere ikili görüşmelerine) bırakılan tek sorun hangisidir?",
+      "options": [
+        "Kapitülasyonlar",
+        "Musul Sorunu (Irak Sınırı)",
+        "Yunanistan Savaş Tazminatı",
+        "Dış Borçlar"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Lozan'da kesin olarak kaldırıldı.",
+        "Doğru: Musul (Irak sınırı) Lozan'da çözülemeyen tek sorundur (1926 Ankara Antlaşması ile sonuçlandı).",
+        "Karaağaç Türkiye'ye verilerek çözüldü.",
+        "Osmanlı'dan ayrılan devletlere paylaştırılarak çözüldü."
+      ],
+      "solution": "Musul petrol bölgesi nedeniyle İngiltere'yle anlaşılamadı ve konu Lozan'da çözülemeyen tek dosya olarak 9 ay içindeki ikili görüşmelere bırakıldı.",
+      "trap": "**Çözülemeyen** = Musul; **Türkiye aleyhine/kısıtlı çözülen** = Boğazlar (1936 Montrö ile düzeltildi) ve Hatay (1939'da katıldı)!"
+    },
+    {
+      "id": "ata48",
+      "type": "mcq",
+      "topic": "Ünite 10: Saltanatın Kaldırılması, Lozan & Cumhuriyet'in İlanı",
+      "tags": [
+        "Lozan"
+      ],
+      "difficulty": "orta",
+      "prompt": "Lozan Barış Antlaşması'nda Yunanistan'ın Anadolu'da yaptığı tahribata karşılık savaş tazminatı olarak Türkiye'ye bıraktığı yer neresidir?",
+      "options": [
+        "Gökçeada",
+        "Karaağaç",
+        "Bozcaada",
+        "Rodos"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Gökçeada ve Bozcaada egemenlik kapsamında Türkiye'de kaldı.",
+        "Doğru: Edirne'nin Meriç batısındaki **Karaağaç** kasabası savaş tazminatı olarak alındı.",
+        "Tazminat değil.",
+        "İtalya'da kaldı."
+      ],
+      "solution": "Yunanistan nakit ödeyemediği için savaş tazminatı karşılığında Karaağaç'ı Türkiye'ye verdi.",
+      "trap": "Karaağaç = Yunanistan savaş tazminatı."
+    },
+    {
+      "id": "ata49",
+      "type": "mcq",
+      "topic": "Ünite 10: Saltanatın Kaldırılması, Lozan & Cumhuriyet'in İlanı",
+      "tags": [
+        "Cumhuriyet"
+      ],
+      "difficulty": "temel",
+      "prompt": "29 Ekim 1923'te Cumhuriyet'in ilan edilmesiyle aşağıdakilerden hangisi **çözüme kavuşmamıştır**?",
+      "options": [
+        "Devletin rejimi ve adı sorunu",
+        "Devlet başkanlığı sorunu",
+        "Meclis Hükümeti sisteminden kaynaklanan hükümet kurma bunalımı (Kabine Sistemine geçildi)",
+        "Boğazlar üzerindeki uluslararası komisyonun kaldırılması"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Çözüldü (Türkiye Cumhuriyeti).",
+        "Çözüldü (İlk Cumhurbaşkanı Mustafa Kemal).",
+        "Çözüldü (Başbakanı Cumhurbaşkanı atar, bakanları Başbakan seçer — Kabine Sistemi).",
+        "YANLIŞ! Boğazlar Komisyonu 1936 **Montrö Boğazlar Sözleşmesi** ile kaldırıldı!"
+      ],
+      "solution": "Cumhuriyet'in ilanı rejim, devlet başkanı ve hükümet bunalımı sorunlarını tek hamlede çözdü.",
+      "trap": "Cumhuriyet'in ilanı = **Meclis Hükümeti → Kabine Sistemi** geçişidir!"
+    },
+    {
+      "id": "ata50",
+      "type": "mcq",
+      "topic": "Ünite 10: Saltanatın Kaldırılması, Lozan & Cumhuriyet'in İlanı",
+      "tags": [
+        "Lozan"
+      ],
+      "difficulty": "orta",
+      "prompt": "Lozan Barış Antlaşması'nda Türkiye-Yunanistan **Nüfus Mübadelesi** dışında (etabli / yerleşik) bırakılan iki bölge hangisidir?",
+      "options": [
+        "İzmir Rumları ve Selanik Türkleri",
+        "İstanbul Rumları ve Batı Trakya Türkleri",
+        "Trabzon Rumları ve Atina Türkleri",
+        "Antalya Rumları ve Girit Türkleri"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "İkisi de mübadeleye tabi tutuldu.",
+        "Doğru: İstanbul'daki Rumlar (Gökçeada-Bozcaada dahil) ile Batı Trakya'daki Türkler mübadele dışında bırakıldı.",
+        "Mübadeleye tabi tutuldu.",
+        "Mübadeleye tabi tutuldu."
+      ],
+      "solution": "İstanbul Rumları ile Batı Trakya Türkleri karşılıklılık esasına göre yerlerinde bırakıldı (Etabli sorunu 1930'da kesin çözüldü).",
+      "trap": "Etabli (yerleşik) kapsamı = **İstanbul Rumları ↔ Batı Trakya Türkleri**."
+    }
+  ]
+}
