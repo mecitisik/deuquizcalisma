@@ -1486,5 +1486,245 @@
       "solution": "$f_{\\text{avg}} = \\frac{1}{b-a}\\int_a^b f(x)\\,dx = \\frac{26}{2} = \\mathbf{13}$.",
       "trap": "$\\frac{1}{b-a}$ çarpanını unutmak."
     }
+  ],
+  "contentVersion": 2,
+  "studyNotes": [
+    {
+      "topic": "W1–W2: Fonksiyonlar, Ters & Logaritma",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "3 dk",
+      "shortSummary": "• **Tanım Kümesi (Domain):** Payda $\\neq 0$, çift dereceli kök içi $\\ge 0$, logaritma içi $> 0$.\n• **Çift / Tek Fonksiyon:** $f(-x) = f(x)$ çift ($y$-eksenine simetrik), $f(-x) = -f(x)$ tek (orijine simetrik).\n• **Ters Fonksiyon ($f^{-1}$):** Yalnızca **bire-bir** (yatay doğru testi) fonksiyonların tersi vardır; grafiği $y = x$'e simetriktir.\n• **Ters Trig Aralıkları:** $\\arcsin x \\in [-\\pi/2, \\pi/2]$, $\\arccos x \\in [0, \\pi]$, $\\arctan x \\in (-\\pi/2, \\pi/2)$.\n• **Logaritma & Üstel:** $e^{\\ln x} = x$ ($x>0$), $\\ln(e^x) = x$, taban değiştirme $\\log_a x = \\ln x / \\ln a$.",
+      "detailedSummary": "**1. Fonksiyon Dönüşümleri ve Simetri**\n$f(x-c)$ grafiği $c$ birim **sağa**, $f(x)+c$ ise $c$ birim **yukarı** kaydırır. $f(kx)$ ($k>1$) yatayda sıkıştırır. Mutlak değerli eşitsizliklerde $|x - a| < r \\iff a - r < x < a + r$.\n\n**2. Ters Fonksiyon Bulma ve Ters Trigonometri**\nTers bulmak için $y = f(x)$ yaz, $x$'i yalnız bırak, sonra $x$ ve $y$'yi yer değiştir. Ters trigonometrik ifadelerde (ör. $\\sin(\\arccos x)$) mutlaka **dik üçgen çiz**: $\\theta = \\arccos x \\implies \\cos\\theta = x/1$, karşı kenar $\\sqrt{1-x^2}$, dolayısıyla $\\sin\\theta = \\sqrt{1-x^2}$.\n\n**3. Üstel ve Logaritmik Özellikler**\nÇarpım toplama, bölüm farka, üs katsayıya dönüşür. $\\ln(a+b)$ ASLA $\\ln a + \\ln b$ değildir!\n\n**Sınav Tuzağı:** $\\arcsin(\\sin(5\\pi/6))$ değeri $5\\pi/6$ DEĞİLDİR! Değer aralığı $[-\\pi/2, \\pi/2]$ olduğu için cevap $\\pi/6$'dır.",
+      "formulas": [
+        {
+          "name": "Ters Fonksiyon Özdeşliği",
+          "formula": "$f(f^{-1}(x)) = x, \\quad f^{-1}(f(x)) = x$"
+        },
+        {
+          "name": "Logaritma Çarpım & Bölüm",
+          "formula": "$\\ln(ab) = \\ln a + \\ln b, \\quad \\ln\\left(\\frac{a}{b}\\right) = \\ln a - \\ln b$"
+        },
+        {
+          "name": "Logaritma Üs & Taban Değiştirme",
+          "formula": "$\\ln(a^r) = r\\ln a, \\quad \\log_a x = \\frac{\\ln x}{\\ln a}$"
+        },
+        {
+          "name": "Ters Trigonometrik Değer Aralıkları",
+          "formula": "$\\arcsin x \\in \\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right], \\; \\arccos x \\in [0,\\pi], \\; \\arctan x \\in \\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)$"
+        },
+        {
+          "name": "Temel Trigonometrik Özdeşlikler",
+          "formula": "$\\sin^2 x + \\cos^2 x = 1, \\quad 1 + \\tan^2 x = \\sec^2 x$"
+        }
+      ]
+    },
+    {
+      "topic": "W3–W4: Limit, Süreklilik & Türev Tanımı",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Limitin Varlığı:** Sağdan ve soldan limitler eşit ve sonlu olmalıdır ($\\lim_{x\\to a^-} f = \\lim_{x\\to a^+} f = L$).\n• **Sıkıştırma (Squeeze) Teoremi:** $g(x) \\le f(x) \\le h(x)$ ve uçların limiti $L$ ise ortadakinin limiti de $L$'dir (özellikle $x^2\\sin(1/x)$).\n• **Süreklilik (3 Şart):** $f(a)$ tanımlı, $\\lim_{x\\to a} f(x)$ var ve bu ikisi birbirine eşit.\n• **Ara Değer Teoremi (IVT):** $f$ $[a,b]$'de sürekli ve $f(a) \\cdot f(b) < 0$ ise arada en az bir kök $c$ vardır.\n• **Türevlenebilirlik $\\implies$ Süreklilik:** Ama tersi doğru değil ($|x|$ sıfırda sürekli ama sivri uç yüzünden türevsiz!).",
+      "detailedSummary": "**1. Limit Hesaplama Teknikleri**\nDoğrudan yerine koyma $0/0$ verirse: çarpanlara ayır, köklü ifadede **eşlenikle çarp** veya $\\lim_{x\\to 0}\\frac{\\sin x}{x} = 1$ kalıbına dönüştür. $x \\to \\pm\\infty$ limitlerinde pay ve paydayı en büyük dereceye böl; $\\sqrt{x^2} = |x|$ olduğunu unutma ($x \\to -\\infty$ iken $\\sqrt{x^2} = -x$!).\n\n**2. Asimptotlar**\n- **Düşey Asimptot:** $x \\to a^\\pm$ iken $f(x) \\to \\pm\\infty$ (sadeleşmeyen payda kökleri).\n- **Yatay Asimptot:** $\\lim_{x\\to\\pm\\infty} f(x) = L$.\n\n**3. Türevin Limit Tanımı ve Teğet Doğrusu**\n$f'(a) = \\lim_{h\\to 0}\\frac{f(a+h)-f(a)}{h}$ ifadesi $(a, f(a))$ noktasındaki teğet eğimini verir. Parçalı fonksiyonlarda kritik noktada önce sürekliliği, sonra sağ-sol türevi kontrol et.\n\n**Sınav Tuzağı:** $x \\to -\\infty$ iken $\\frac{\\sqrt{x^2+1}}{x}$ limitinde $x$'i kök içine alırken **eksi işareti** dışarıda kalır, cevap $-1$'dir!",
+      "formulas": [
+        {
+          "name": "Temel Trigonometrik Limitler",
+          "formula": "$\\lim_{x\\to 0}\\frac{\\sin x}{x} = 1, \\quad \\lim_{x\\to 0}\\frac{1-\\cos x}{x} = 0$"
+        },
+        {
+          "name": "Euler Sayısı Limiti",
+          "formula": "$\\lim_{x\\to 0}(1+x)^{1/x} = \\lim_{n\\to\\infty}\\left(1+\\frac{1}{n}\\right)^n = e$"
+        },
+        {
+          "name": "Süreklilik Şartı",
+          "formula": "$\\lim_{x\\to a} f(x) = f(a)$"
+        },
+        {
+          "name": "Türevin Limit Tanımı",
+          "formula": "$f'(x) = \\lim_{h\\to 0}\\frac{f(x+h) - f(x)}{h}$"
+        },
+        {
+          "name": "Teğet Doğrusu Denklemi",
+          "formula": "$y - f(a) = f'(a)(x - a)$"
+        }
+      ]
+    },
+    {
+      "topic": "W5: Türev Kuralları (Kapalı & Logaritmik)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Çarpım, Bölüm, Zincir:** $(fg)' = f'g + fg'$, $(f/g)' = (f'g - fg')/g^2$, $[f(g(x))]' = f'(g(x))g'(x)$.\n• **Kapalı (Implicit) Türev:** $y$ içeren her terimin türevini aldıktan sonra **$y'$ ($dy/dx$)** ile çarp, sonra $y'$'ü yalnız bırak.\n• **Logaritmik Türev:** $y = [f(x)]^{g(x)}$ ($x^x$, $(\\sin x)^x$ gibi) ifadelerde **iki tarafın $\\ln$'ini al**, sonra kapalı türev al!\n• **Ters Fonksiyon Türevi:** $(f^{-1})'(b) = \\frac{1}{f'(a)}$ (burada $f(a) = b$).\n• **Ters Trig Türevleri:** $(\\arcsin x)' = 1/\\sqrt{1-x^2}$, $(\\arctan x)' = 1/(1+x^2)$.",
+      "detailedSummary": "**1. Zincir Kuralı ve Bileşke Türevler**\nDıştan içe doğru soyarak türev al: $\\frac{d}{dx}[\\sin(e^{3x})] = \\cos(e^{3x}) \\cdot e^{3x} \\cdot 3$.\n\n**2. Kapalı Türev (Implicit Differentiation)**\nÖrnek: $x^2 + xy + y^3 = 7 \\implies 2x + (1\\cdot y + x\\cdot y') + 3y^2 y' = 0 \\implies y' = -\\frac{2x+y}{x+3y^2}$. `xy` teriminde çarpım kuralını unutma!\n\n**3. Logaritmik Türev Ne Zaman Kullanılır?**\n1) Hem tabanda hem üste $x$ varsa ($y = x^{\\cos x}$): $\\ln y = \\cos x \\ln x \\implies \\frac{y'}{y} = -\\sin x \\ln x + \\frac{\\cos x}{x}$, son adımda $y$ ile çarpmayı unutma! 2) Çok sayıda çarpım/bölüm/köklü ifade varsa işlemi büyük ölçüde kısaltır.\n\n**Sınav Tuzağı:** $(x^x)'$ için güç kuralı ($x\\cdot x^{x-1}$) veya üstel kuralı ($x^x\\ln x$) tek başına YANLIŞTIR; doğrusu $x^x(1 + \\ln x)$!",
+      "formulas": [
+        {
+          "name": "Çarpım & Bölüm Kuralı",
+          "formula": "$(fg)' = f'g + fg', \\quad \\left(\\frac{f}{g}\\right)' = \\frac{f'g - fg'}{g^2}$"
+        },
+        {
+          "name": "Zincir Kuralı",
+          "formula": "$\\frac{d}{dx}[f(g(x))] = f'(g(x)) \\cdot g'(x)$"
+        },
+        {
+          "name": "Üstel & Logaritmik Türevler",
+          "formula": "$(e^x)'=e^x, \\; (a^x)'=a^x\\ln a, \\; (\\ln|x|)'=\\frac{1}{x}, \\; (\\log_a x)'=\\frac{1}{x\\ln a}$"
+        },
+        {
+          "name": "Trigonometrik Türevler",
+          "formula": "$(\\sin x)'=\\cos x, \\; (\\cos x)'=-\\sin x, \\; (\\tan x)'=\\sec^2 x, \\; (\\sec x)'=\\sec x\\tan x$"
+        },
+        {
+          "name": "Ters Trigonometrik Türevler",
+          "formula": "$(\\arcsin x)' = \\frac{1}{\\sqrt{1-x^2}}, \\quad (\\arctan x)' = \\frac{1}{1+x^2}$"
+        },
+        {
+          "name": "Ters Fonksiyon Türevi",
+          "formula": "$(f^{-1})'(b) = \\frac{1}{f'(a)} \\quad (f(a)=b)$"
+        }
+      ]
+    },
+    {
+      "topic": "W6: Bağlı Oranlar, MVT & Eğri Çizimi",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Bağlı Oranlar (Related Rates):** Geometrik denklemi kur → **$t$'ye göre türev al** → anlık sayıları EN SONDA yerine koy!\n• **Ortalama Değer Teoremi (MVT):** $[a,b]$'de sürekli, $(a,b)$'de türevli ise $f'(c) = \\frac{f(b)-f(a)}{b-a}$ sağlayan $c$ vardır.\n• **Kritik Nokta:** $f'(x) = 0$ veya $f'(x)$ tanımsız olan (ve tanım kümesindeki) noktalar.\n• **Artan/Azalan & Konkavlık:** $f'>0$ artan, $f'<0$ azalan; $f''>0$ yukarı bakan (konveks), $f''<0$ aşağı bakan (konkav).\n• **Büküm (Inflection) Noktası:** $f''$ **işaret değiştirdiği** noktadır (yalnızca $f''=0$ yetmez!).",
+      "detailedSummary": "**1. Bağlı Oranlar (Related Rates) 4 Adımı**\n1) Şekil çiz, değişenleri harflendir. 2) Sabit olmayan hiçbir sayıyı türevden önce yerine KOYMA. 3) Geometrik ilişkiyi (Pisagor, benzer üçgen, hacim $V = \\frac{1}{3}\\pi r^2 h$) $t$'ye göre türevle. 4) Azalan büyüklüklerin hızı **negatiftir** ($dx/dt < 0$).\n\n**2. Rolle ve Ortalama Değer Teoremi (MVT)**\nMVT'nin en güçlü sınav uygulaması: eşitsizlik ispatı ($\\sin x \\le x$) veya bir denklemin *en fazla bir kökü* olduğunu (Rolle ile çelişki kurarak) kanıtlamaktır.\n\n**3. Ekstremum ve Eğri Çizimi**\nKapalı $[a,b]$ aralığında mutlak maks/min bulmak için hem **kritik noktaları** hem **uç noktaları ($a, b$)** $f(x)$'te yerine koy. 2. türev testinde $f'(c)=0$ iken $f''(c)>0$ yerel min, $f''(c)<0$ yerel maks, $f''(c)=0$ sonuçsuzdur (1. türev işaret tablosuna dön).",
+      "formulas": [
+        {
+          "name": "Doğrusal Yaklaşım (Linearization)",
+          "formula": "$L(x) = f(a) + f'(a)(x - a)$"
+        },
+        {
+          "name": "Ortalama Değer Teoremi (MVT)",
+          "formula": "$f'(c) = \\frac{f(b) - f(a)}{b - a}$"
+        },
+        {
+          "name": "Koni & Küre Hacmi (Bağlı Oranlar)",
+          "formula": "$V_{\\text{koni}} = \\frac{1}{3}\\pi r^2 h, \\quad V_{\\text{küre}} = \\frac{4}{3}\\pi r^3$"
+        },
+        {
+          "name": "2. Türev Ekstremum Testi",
+          "formula": "$f'(c)=0 \\land f''(c)>0 \\Rightarrow \\text{Yerel Min}; \\quad f''(c)<0 \\Rightarrow \\text{Yerel Maks}$"
+        }
+      ]
+    },
+    {
+      "topic": "W8: L'Hospital & Optimizasyon",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "3 dk",
+      "shortSummary": "• **L'Hospital Şartı:** Yalnızca **$0/0$** veya **$\\infty/\\infty$** belirsizliğinde uygulanır; pay ve paydanın **ayrı ayrı** türevi alınır (bölüm kuralı DEĞİL!).\n• **Diğer Belirsizlikler:** $0\\cdot\\infty$ → kesre çevir; $\\infty - \\infty$ → payda eşitle; $1^\\infty, 0^0, \\infty^0$ → **$y = f^g$ yazıp $\\ln y$ al**, en sonda $e^L$ yap!\n• **Optimizasyon Adımları:** Amaç fonksiyonunu yaz → kısıt denklemiyle **tek değişkene** indir → $f'(x) = 0$ çöz → uç noktaları veya $f''$ ile maks/min doğrula.",
+      "detailedSummary": "**1. L'Hospital Kuralı ve 7 Belirsizlik Tipi**\nHer L'Hospital adımından önce mutlaka $0/0$ veya $\\infty/\\infty$ şartının hâlâ sağlandığını kontrol et! Şart bozulduğu halde tekrar türev almak en klasik sınav hatasıdır.\n- **Üstel belirsizlik ($1^\\infty, 0^0, \\infty^0$):** $L = \\lim \\ln y = \\lim g(x)\\ln f(x)$ hesapla. Cevap $L$ değil **$e^L$** olur!\n\n**2. Optimizasyon Problemleri**\nKutu hacmi, çit alanı, silindir maliyet minimizasyonu veya bir noktanın eğriye en kısa uzaklığı ($D^2$ minimize etmek kökü yok eder ve aynı $x$'i verir!) sorularında önce kısıt ilişkisini kullanıp amaç fonksiyonunu tek değişkene indirge. Kritik noktanın gerçekten maks/min olduğunu 1. veya 2. türev testiyle göster (klasik sınavda puan verilir!).",
+      "formulas": [
+        {
+          "name": "L'Hospital Kuralı",
+          "formula": "$\\lim_{x\\to a}\\frac{f(x)}{g(x)} = \\lim_{x\\to a}\\frac{f'(x)}{g'(x)} \\quad \\left(\\frac{0}{0},\\;\\frac{\\infty}{\\infty}\\right)$"
+        },
+        {
+          "name": "Üstel Belirsizlik Dönüşümü",
+          "formula": "$\\lim f(x)^{g(x)} = \\exp\\left(\\lim g(x)\\ln f(x)\\right)$"
+        },
+        {
+          "name": "Öklid Uzaklık Karesi (Optimizasyon)",
+          "formula": "$D^2 = (x - x_0)^2 + (f(x) - y_0)^2$"
+        }
+      ]
+    },
+    {
+      "topic": "W9: Riemann Toplamları & FTC",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Riemann Toplamı:** $\\Delta x = (b-a)/n$, $x_i = a + i\\Delta x$ → $\\int_a^b f(x)\\,dx = \\lim_{n\\to\\infty}\\sum_{i=1}^n f(x_i)\\Delta x$.\n• **FTC-1 (İntegralin Türevi):** $\\frac{d}{dx}\\int_a^{g(x)} f(t)\\,dt = f(g(x))\\cdot g'(x)$ (zincir kuralını unutma!).\n• **FTC-2 (Belirli İntegral):** $\\int_a^b f(x)\\,dx = F(b) - F(a)$ (burada $F' = f$).\n• **Simetri Kısayolu ($[-a,a]$):** $f$ **tek** ise $\\int_{-a}^a f(x)\\,dx = 0$; $f$ **çift** ise $2\\int_0^a f(x)\\,dx$.\n• **Ortalama Değer:** $f_{\\text{ort}} = \\frac{1}{b-a}\\int_a^b f(x)\\,dx$.",
+      "detailedSummary": "**1. Riemann Toplamından Belirli İntegrale**\nSınavda $\\lim_{n\\to\\infty}\\frac{1}{n}\\sum_{i=1}^n f(i/n)$ şeklinde bir limit görürsen bu $[0,1]$ üzerinde $\\int_0^1 f(x)\\,dx$ belirli integralidir ($\\Delta x = 1/n$, $x_i = i/n$).\n\n**2. Analizin Temel Teoremi (FTC-1 & FTC-2)**\nHem alt hem üst sınır $x$'e bağlıysa Leibniz kuralını uygula:\n$\\frac{d}{dx}\\int_{h(x)}^{g(x)} f(t)\\,dt = f(g(x))g'(x) - f(h(x))h'(x)$.\nAlt sınır $x$, üst sınır sabitse önce sınırları yer değiştirip önüne eksi koy!\n\n**3. Net Alan vs Toplam Alan**\nBelirli integral $x$-ekseni altındaki alanı **negatif** sayar (net yer değiştirme). Toplam alan veya toplam yol soruluyorsa $\\int_a^b |f(x)|\\,dx$ şeklinde köklerden parçalayıp mutlak değer al.",
+      "formulas": [
+        {
+          "name": "Riemann Toplamı – İntegral Tanımı",
+          "formula": "$\\int_a^b f(x)\\,dx = \\lim_{n\\to\\infty}\\sum_{i=1}^n f(x_i)\\Delta x, \\quad \\Delta x = \\frac{b-a}{n}$"
+        },
+        {
+          "name": "FTC-1 (Leibniz Genelleştirilmiş)",
+          "formula": "$\\frac{d}{dx}\\int_{h(x)}^{g(x)} f(t)\\,dt = f(g(x))g'(x) - f(h(x))h'(x)$"
+        },
+        {
+          "name": "FTC-2 (Değerlendirme Teoremi)",
+          "formula": "$\\int_a^b f(x)\\,dx = F(b) - F(a)$"
+        },
+        {
+          "name": "Fonksiyonun Ortalama Değeri",
+          "formula": "$f_{\\text{ort}} = \\frac{1}{b-a}\\int_a^b f(x)\\,dx$"
+        }
+      ]
+    },
+    {
+      "topic": "W10: u-Dönüşümü, Kısmi & Trig İntegraller",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **$u$-Dönüşümü:** İç fonksiyonu $u$ seç, $du$'yu bul; **belirli integralde sınırları da $u$'ya çevir**!\n• **Kısmi İntegrasyon:** $\\int u\\,dv = uv - \\int v\\,du$. $u$ seçimi için **LIATE** sırası: **L**og > **I**nverse trig > **A**lgebraic > **T**rig > **E**xponential.\n• **Döngüsel Kısmi ($e^x\\sin x$):** İki kez kısmi uygula, baştaki integral $I$ sağda tekrar çıkar → sol tarafa toplayıp katsayıya böl!\n• **Trig İntegraller ($\\sin^m x \\cos^n x$):** Tek kuvvet varsa 1 tanesini $du$ için ayır; ikisi de çiftse **yarım açı** kullan.\n• **$\\tan^m x \\sec^n x$:** $\\sec$ çiftse $\\sec^2 x\\,dx = d(\\tan x)$ ayır; $\\tan$ tekse $\\sec x\\tan x\\,dx = d(\\sec x)$ ayır.",
+      "detailedSummary": "**1. $u$-Dönüşümü Stratejisi**\nİntegrand içinde bir fonksiyon ve onun türevinin sabit katı birlikte görünüyorsa $u$-dönüşümü ilk tercihtir (ör. $\\int \\frac{\\ln x}{x}\\,dx$ → $u = \\ln x$). Belirli integralde $u(a)$ ve $u(b)$ sınırlarını güncellersen tekrar $x$'e dönmen gerekmez.\n\n**2. Kısmi İntegrasyon & Tablo Yöntemi**\n$\\int \\ln x\\,dx$ veya $\\int \\arctan x\\,dx$ gibi tek fonksiyonlu integrallerde $dv = dx$ seçilir! $x^n e^x$ veya $x^n\\sin x$ gibi yüksek dereceli polinomlarda **Tablo (Tabular) Yöntemi** hızla ve hatasız çözer.\n\n**3. Trigonometrik İntegral Çift/Tek Kuralı**\n- $\\sin^3 x \\cos^2 x$: $\\sin$ tek → bir $\\sin x\\,dx$ ayır, kalan $\\sin^2 x = 1 - \\cos^2 x$, sonra $u = \\cos x$.\n- $\\sin^2 x$ veya $\\cos^2 x$: yarım açı formülüyle 1. dereceye indir.",
+      "formulas": [
+        {
+          "name": "Kısmi İntegrasyon",
+          "formula": "$\\int u\\,dv = uv - \\int v\\,du$"
+        },
+        {
+          "name": "Yarım Açı (Derece Düşürme)",
+          "formula": "$\\sin^2 x = \\frac{1 - \\cos 2x}{2}, \\quad \\cos^2 x = \\frac{1 + \\cos 2x}{2}$"
+        },
+        {
+          "name": "Temel Log & Arctan İntegralleri",
+          "formula": "$\\int \\frac{dx}{x} = \\ln|x|+C, \\quad \\int \\frac{dx}{a^2+x^2} = \\frac{1}{a}\\arctan\\left(\\frac{x}{a}\\right)+C$"
+        },
+        {
+          "name": "Secant İntegrali",
+          "formula": "$\\int \\sec x\\,dx = \\ln|\\sec x + \\tan x| + C$"
+        }
+      ]
+    },
+    {
+      "topic": "W12: Trig Dönüşüm & Basit Kesirler",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **3 Trig Dönüşümü:** $\\sqrt{a^2-x^2} \\to x=a\\sin\\theta$; $\\sqrt{a^2+x^2} \\to x=a\\tan\\theta$; $\\sqrt{x^2-a^2} \\to x=a\\sec\\theta$. Sonuçta **dik üçgen çizip** $x$'e geri dön!\n• **Tam Kareye Tamamlama:** $\\sqrt{ax^2+bx+c}$ varsa önce tam kare yap, sonra trig dönüşüm uygula.\n• **Basit Kesirler (Partial Fractions) Ön Şart:** Payın derecesi $\\ge$ paydanın derecesiyse **ÖNCE polinom bölmesi** yap!\n• **Çarpan Şablonları:** Tekil $(x-r) \\to \\frac{A}{x-r}$; tekrarlı $(x-r)^k \\to \\frac{A_1}{x-r} + \\dots + \\frac{A_k}{(x-r)^k}$; indirgenemez kuadratik $(ax^2+bx+c) \\to \\frac{Ax+B}{ax^2+bx+c}$.",
+      "detailedSummary": "**1. Trigonometrik Dönüşüm Akışı**\n1) Kök tipine göre $x$ dönüşümünü seç ve **$dx$'i mutlaka hesapla** (en sık unutulan adım!). 2) Kökü $\\cos\\theta$, $\\sec\\theta$ veya $\\tan\\theta$ cinsinden sadeleştir. 3) $\\theta$ integralini al. 4) $\\sin\\theta = x/a$ vb. ilişkiden dik üçgen çizerek tüm trig ifadeleri $x$'e çevir (belirli integralde sınırları $\\theta$'ya çevirmek daha hızlıdır).\n\n**2. Basit Kesirlere Ayırma**\nPaydayı gerçek sayılarda tamamen çarpanlara ayır. Katsayıları ($A, B, C$) bulmak için önce kritik kökleri yerine koy (Heaviside kapatma yöntemi), kalan katsayıları polinom derecelerini eşitleyerek çöz. İndirgenemez kuadratik payda ($x^2+a^2$) integrali daima $\\ln(x^2+a^2)$ + $\\arctan(x/a)$ kombinasyonu verir.",
+      "formulas": [
+        {
+          "name": "Trig Dönüşüm — Tip 1",
+          "formula": "$\\sqrt{a^2 - x^2} \\implies x = a\\sin\\theta, \\; dx = a\\cos\\theta\\,d\\theta$"
+        },
+        {
+          "name": "Trig Dönüşüm — Tip 2",
+          "formula": "$\\sqrt{a^2 + x^2} \\implies x = a\\tan\\theta, \\; dx = a\\sec^2\\theta\\,d\\theta$"
+        },
+        {
+          "name": "Trig Dönüşüm — Tip 3",
+          "formula": "$\\sqrt{x^2 - a^2} \\implies x = a\\sec\\theta, \\; dx = a\\sec\\theta\\tan\\theta\\,d\\theta$"
+        },
+        {
+          "name": "Basit Kesir Kuadratik Şablonu",
+          "formula": "$\\frac{P(x)}{(x-r)(x^2+a^2)} = \\frac{A}{x-r} + \\frac{Bx+C}{x^2+a^2}$"
+        }
+      ]
+    },
+    {
+      "topic": "W13: Eğriler Arası Alan & Dönel Hacimler",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Eğriler Arası Alan:** $x$'e göre $\\int_a^b (y_{\\text{üst}} - y_{\\text{alt}})\\,dx$; $y$'ye göre $\\int_c^d (x_{\\text{sağ}} - x_{\\text{sol}})\\,dy$. Önce **kesişim noktalarını** bul!\n• **Disk / Pul (Washer) Yöntemi:** Dilim dönme eksenine **dik**; $V = \\pi\\int_a^b (R_{\\text{dış}}^2 - r_{\\text{iç}}^2)\\,dx$. **DİKKAT:** $(R - r)^2$ DEĞİL, $R^2 - r^2$!\n• **Silindirik Kabuk (Shell) Yöntemi:** Dilim dönme eksenine **paralel**; $V = 2\\pi\\int_a^b (\\text{yarıçap})(\\text{yükseklik})\\,dx$.\n• **Ötelenmiş Eksen ($y=k$ veya $x=k$):** Yarıçap her zaman **eksenden eğriye olan mesafedir** ($|f(x) - k|$).",
+      "detailedSummary": "**1. Alan Hesabında $dx$ mi $dy$ mi?**\nBölge boyunca üst ve alt eğri değişmiyorsa $dx$ seç; sağ ve sol eğri tek parça kalıyorsa $dy$ seç. İki eğri aralık içinde kesişiyorsa integrali kesişim noktasında bölüp üst-alt sırasını değiştir.\n\n**2. Disk/Washer vs Kabuk (Shell) Seçimi**\n- $x$-ekseni (veya $y=k$) etrafında dönmede fonksiyon $y=f(x)$ ise **Washer ($dx$)** kolaydır.\n- $y$-ekseni (veya $x=k$) etrafında dönmede fonksiyon $y=f(x)$ ise tersini almadan doğrudan **Shell ($dx$)** kullanmak çok daha temizdir!\n\n**Sınav Tuzağı:** $y = 4$ ekseni etrafında dönmede yarıçap $R = 4 - f(x)$ olur (eğri eksenin altındaysa). $R^2 - r^2$ yerine $(R-r)^2$ yazmak en ağır puan kaybıdır!",
+      "formulas": [
+        {
+          "name": "Eğriler Arası Alan (dx)",
+          "formula": "$A = \\int_a^b \\left[f_{\\text{üst}}(x) - g_{\\text{alt}}(x)\\right]dx$"
+        },
+        {
+          "name": "Eğriler Arası Alan (dy)",
+          "formula": "$A = \\int_c^d \\left[f_{\\text{sağ}}(y) - g_{\\text{sol}}(y)\\right]dy$"
+        },
+        {
+          "name": "Disk / Pul (Washer) Hacmi",
+          "formula": "$V = \\pi \\int_a^b \\left([R_{\\text{dış}}(x)]^2 - [r_{\\text{iç}}(x)]^2\\right)dx$"
+        },
+        {
+          "name": "Silindirik Kabuk (Shell) Hacmi",
+          "formula": "$V = 2\\pi \\int_a^b r(x)\\,h(x)\\,dx$"
+        }
+      ]
+    }
   ]
 }

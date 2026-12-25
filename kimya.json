@@ -1945,5 +1945,427 @@
       ],
       "trap": "Okzalik asidin diprotik olduğunu unutup 1:1 oranla $0.050\\text{ M}$ bulmak!"
     }
+  ],
+  "contentVersion": 2,
+  "studyNotes": [
+    {
+      "topic": "Ch 1: Ölçüm & Anlamlı Rakamlar",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "3 dk",
+      "shortSummary": "• **SI Temel Birimleri:** Kütle `kg`, uzunluk `m`, zaman `s`, sıcaklık `K`, madde miktarı `mol`.\n• **Anlamlı Rakam (Sig. Fig.):** Sıfırdan farklı tüm rakamlar anlamlı; baş sıfırlar (`0.0042`) asla anlamlı değil; son sıfırlar yalnızca ondalık nokta varsa anlamlı (`12.00` → 4, `1200` → belirsiz).\n• **Çarpma / Bölme Kuralı:** Sonuç, en az **anlamlı rakam** sayısına sahip veriye yuvarlanır.\n• **Toplama / Çıkarma Kuralı:** Sonuç, en az **ondalık basamak** sayısına sahip veriye yuvarlanır.\n• **Doğruluk vs Kesinlik:** Doğruluk gerçek değere yakınlık; kesinlik ölçümlerin birbirine yakınlığıdır.\n• **Tam Sayılar (Exact Numbers):** Sayma sayıları ve tanım dönüşümleri (`1 in = 2.54 cm`) sonsuz anlamlı rakamlıdır, yuvarlamayı sınırlamaz.",
+      "detailedSummary": "**1. Maddenin Sınıflandırılması ve Özellikleri**\nMadde saf maddeler (element, bileşik) ve karışımlar (homojen/çözelti, heterojen) olarak ayrılır. **Yoğunluk ($d$), kaynama noktası ve sıcaklık** madde miktarına bağlı olmayan **şiddet (intensive)** özelliklerdir; **kütle ($m$) ve hacim ($V$)** miktarla artan **kapasite (extensive)** özelliklerdir.\n\n**2. Anlamlı Rakamlar ve Hesaplama Kuralları**\nBilimsel gösterim ($a \\times 10^n$) belirsiz son sıfırları netleştirir (`1.20 × 10^3` kesinlikle 3 anlamlı rakamdır). Çok adımlı problemlerde **ara adımlarda yuvarlama yapma**, en az 1–2 ekstra basamak taşı ve yalnızca en sonda yuvarla.\n- **Toplama/Çıkarma:** `12.11 + 18.0 = 30.11 → 30.1` (1 ondalık basamak).\n- **Çarpma/Bölme:** `4.56 × 1.4 = 6.384 → 6.4` (2 anlamlı rakam).\n\n**3. Boyut Analizi (Factor-Label Method)**\nBirimleri kesir gibi sadeleştir. Alan ve hacim dönüşümlerinde katsayının da karesi/küpü alınır: $1\\text{ cm}^3 = 1\\text{ mL}$, $1\\text{ m}^3 = 10^6\\text{ cm}^3 = 1000\\text{ L}$.\n\n**Sınav Tuzağı:** $0\\,^\\circ\\text{C}$'yi Kelvin'e çevirirken `273.15` ekle; sıcaklık farkında $\\Delta T(\\text{K}) = \\Delta T(^\\circ\\text{C})$ eşittir ama Fahrenheit farkı farklıdır.",
+      "formulas": [
+        {
+          "name": "Yoğunluk",
+          "formula": "$d = \\frac{m}{V}$"
+        },
+        {
+          "name": "Celsius – Kelvin Dönüşümü",
+          "formula": "$T(\\text{K}) = T(^\\circ\\text{C}) + 273.15$"
+        },
+        {
+          "name": "Celsius – Fahrenheit Dönüşümü",
+          "formula": "$T(^\\circ\\text{F}) = \\frac{9}{5}T(^\\circ\\text{C}) + 32$"
+        },
+        {
+          "name": "Hacim Eşdeğerliği",
+          "formula": "$1\\text{ cm}^3 = 1\\text{ mL}, \\quad 1\\text{ dm}^3 = 1\\text{ L} = 10^{-3}\\text{ m}^3$"
+        },
+        {
+          "name": "Yüzde Hata",
+          "formula": "$\\%\\text{ Hata} = \\frac{|\\text{Deneysel} - \\text{Gerçek}|}{\\text{Gerçek}} \\times 100$"
+        }
+      ]
+    },
+    {
+      "topic": "Ch 2: Atomlar, İyonlar & Adlandırma",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "3 dk",
+      "shortSummary": "• **Atom Gösterimi ($^A_Z X^q$):** $Z$ = proton sayısı (atom numarası), $A = Z + N$ (kütle numarası), elektron sayısı = $Z - q$.\n• **İzotop:** Aynı $Z$ (proton), farklı $N$ (nötron) → kimyasal özellik benzer, kütle farklı.\n• **Ortalama Atom Kütlesi:** İzotopların doğal bolluk kesri ($f_i$) ile kütlelerinin ağırlıklı ortalamasıdır.\n• **İyonik Bileşik Adlandırma:** Metal + Ametal (geçiş metallerinde yük Romen rakamıyla yazılır: $\\text{FeCl}_3$ → Iron(III) chloride).\n• **Kovalent Bileşik Adlandırma:** Ametal + Ametal → Latince önekler (`mono-, di-, tri-, tetra-...`; ilk elementte `mono-` yazılmaz).\n• **Oksoasit Kuralı:** `-ate` → `-ic acid` ($\\text{SO}_4^{2-} \\to \\text{H}_2\\text{SO}_4$ sulfuric acid), `-ite` → `-ous acid` ($\\text{SO}_3^{2-} \\to \\text{H}_2\\text{SO}_3$ sulfurous acid).",
+      "detailedSummary": "**1. Atomun Yapısı ve Temel Yasalar**\nKütlenin Korunumu, Sabit Oranlar ve Katlı Oranlar (Dalton) yasaları kimyasal bileşiklerin tam sayılı atom oranlarından oluştuğunu gösterir. Rutherford altın levha deneyi çekirdeğin çok küçük, pozitif yüklü ve yoğun olduğunu kanıtladı.\n\n**2. İyonlar ve Çok Atomlu (Polyatomic) İyonlar**\nKatyonlar elektron vererek (+), anyonlar elektron alarak (-) oluşur. Sınavda mutlaka ezberlenmesi gereken çok atomlu iyonlar: $\\text{NH}_4^+$, $\\text{OH}^-$, $\\text{NO}_3^-$, $\\text{NO}_2^-$, $\\text{SO}_4^{2-}$, $\\text{SO}_3^{2-}$, $\\text{CO}_3^{2-}$, $\\text{HCO}_3^-$, $\\text{PO}_4^{3-}$, $\\text{ClO}_4^-, \\text{ClO}_3^-, \\text{ClO}_2^-, \\text{ClO}^-$, $\\text{Cr}_2\\text{O}_7^{2-}$, $\\text{MnO}_4^-$, $\\text{C}_2\\text{H}_3\\text{O}_2^-$.\n\n**3. Sistematik Adlandırma (IUPAC)**\n- **İyonik:** Önek (`di-, tri-`) KULLANILMAZ! Yalnızca değişken değerlikli metallerde (Fe, Cu, Sn, Pb, Cr, Mn) parantez içi Romen rakamı yazılır. `Ag+`, `Zn2+`, `Cd2+`, `Al3+` sabit değerliklidir.\n- **İkili Asitler (oksijensiz):** `hydro- + kök + -ic acid` (ör. $\\text{HCl(aq)}$ hydrochloric acid).\n- **Hidratlar:** Susuz tuz adı + önek + `hydrate` ($\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$: copper(II) sulfate pentahydrate).\n\n**Sınav Tuzağı:** İyonik bileşiklerde $\\text{MgCl}_2$ için *magnesium dichloride* DEME; doğrusu *magnesium chloride*.",
+      "formulas": [
+        {
+          "name": "Kütle Numarası",
+          "formula": "$A = Z + N$"
+        },
+        {
+          "name": "İyon Elektron Sayısı",
+          "formula": "$e^- = Z - q$"
+        },
+        {
+          "name": "Ortalama Atom Kütlesi",
+          "formula": "$\\bar{M} = \\sum_i f_i M_i = \\sum_i \\frac{\\%_i}{100} M_i$"
+        },
+        {
+          "name": "İyonik Yük Dengesi",
+          "formula": "$n_{\\text{katyon}} q_+ + n_{\\text{anyon}} q_- = 0$"
+        }
+      ]
+    },
+    {
+      "topic": "Ch 3: Atomun Elektronik Yapısı",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Işık & Foton:** $c = \\lambda\\nu$ ve $E = h\\nu = hc/\\lambda$ → dalga boyu küçüldükçe frekans ve enerji artar.\n• **Bohr Hidrojen Modeli:** $E_n = -R_H / n^2$; yüksek $n$'den düşük $n$'e geçişte foton **yayılır** (emisyon), tersinde **soğurulur**.\n• **4 Kuantum Sayısı:** $n \\ge 1$ (enerji/boyut), $l = 0..n-1$ (orbital şekli: `s=0, p=1, d=2, f=3`), $m_l = -l..+l$ (yönelim), $m_s = \\pm 1/2$ (spin).\n• **Aufbau, Pauli, Hund:** Önce düşük enerji (`4s` sonra `3d`), bir orbitalde en fazla 2 zıt spinli $e^-$, eş enerjili orbitallere önce tek tek paralel spinle yerleşir.\n• **Kritik İstisnalar:** $\\text{Cr}$ ($[\\text{Ar}]4s^1 3d^5$) ve $\\text{Cu}$ ($[\\text{Ar}]4s^1 3d^{10}$).\n• **Geçiş Metali Katyonları:** Elektronlar önce en büyük $n$ kabuğundan (`4s`'ten) kopar, sonra `3d`'den!",
+      "detailedSummary": "**1. Elektromanyetik Spektrum ve Fotoelektrik Olay**\nPlanck enerjinin $h\\nu$ paketleri (kuanta) halinde aktarıldığını gösterdi. Fotoelektrik olayda metalden elektron koparmak için foton enerjisi iş fonksiyonunu ($\\Phi$) aşmalıdır; artan enerji elektronun kinetik enerjisine ($K = h\\nu - \\Phi$) dönüşür. Işık şiddeti kopan elektron **sayısını**, frekans ise elektron **enerjisini** belirler.\n\n**2. de Broglie ve Heisenberg**\nHer hareketli parçacığın $\\lambda = h/(mv)$ dalga boyu vardır. Heisenberg belirsizlik ilkesi elektronun konumu ve momentumunun aynı anda sonsuz kesinlikle bilinemeyeceğini söyler → yörünge yerine **orbital** (olasılık bulutu) kullanılır.\n\n**3. Kuantum Sayıları ve Dizilim**\nBir $n$ kabuğunda toplam $n^2$ orbital ve en fazla $2n^2$ elektron bulunur. Alt kabuk başına orbital sayısı $2l+1$'dir (`s:1, p:3, d:5, f:7`).\n- **Paramanyetik:** En az 1 eşleşmemiş elektron var (mıknatıs çeker).\n- **Diyamanyetik:** Tüm elektronlar eşleşmiş (mıknatıs hafifçe iter).\n\n**Sınav Tuzağı:** $\\text{Fe}^{2+}$ yazarken $[\\text{Ar}]4s^2 3d^4$ yazmak klasik hatadır! Doğrusu önce `4s` gider: $[\\text{Ar}]3d^6$.",
+      "formulas": [
+        {
+          "name": "Dalga Hızı İlişkisi",
+          "formula": "$c = \\lambda \\nu$"
+        },
+        {
+          "name": "Foton Enerjisi (Planck)",
+          "formula": "$E = h\\nu = \\frac{hc}{\\lambda}$"
+        },
+        {
+          "name": "Fotoelektrik Kinetik Enerji",
+          "formula": "$E_k = h\\nu - \\Phi = \\frac{1}{2}mv^2$"
+        },
+        {
+          "name": "Bohr Enerji Düzeyi (H)",
+          "formula": "$E_n = -R_H\\left(\\frac{1}{n^2}\\right), \\quad R_H = 2.18 \\times 10^{-18}\\text{ J}$"
+        },
+        {
+          "name": "Bohr Geçiş Enerjisi",
+          "formula": "$\\Delta E = R_H\\left(\\frac{1}{n_i^2} - \\frac{1}{n_f^2}\\right)$"
+        },
+        {
+          "name": "de Broglie Dalga Boyu",
+          "formula": "$\\lambda = \\frac{h}{mv}$"
+        },
+        {
+          "name": "Heisenberg Belirsizlik İlkesi",
+          "formula": "$\\Delta x \\cdot \\Delta p \\ge \\frac{h}{4\\pi}$"
+        }
+      ]
+    },
+    {
+      "topic": "Ch 3P: Periyodik Özellikler",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "3 dk",
+      "shortSummary": "• **Etkin Çekirdek Yükü ($Z_{\\text{eff}}$):** Soldan sağa artar (iç kabuk perdeler, aynı kabuk az perdeler) → periyodik trendlerin ana motorudur.\n• **Atom Yarıçapı:** Soldan sağa **küçülür**, yukarıdan aşağı **büyür**.\n• **İyon Yarıçapı:** Katyon nötr atomdan küçük, anyon büyüktür; **izoelektronik seride** proton sayısı ($Z$) büyük olanın yarıçapı en küçüktür ($\\text{Al}^{3+} < \\text{Mg}^{2+} < \\text{Na}^+ < \\text{F}^- < \\text{O}^{2-}$).\n• **İyonlaşma Enerjisi ($IE_1$):** Soldan sağa artar, aşağı inildikçe azalır. **İstisnalar:** `2A > 3A` (Be > B, Mg > Al) ve `5A > 6A` (N > O, P > S).\n• **Elektron İlgisi ($EA$):** Halojenlerde en ekzotermiktir (`Cl > F` istisnası: F çok küçük olduğu için $e^-$ itmesi fazladır).",
+      "detailedSummary": "**1. Etkin Çekirdek Yükü ($Z_{\\text{eff}} = Z - S$)**\nDeğerlik elektronunun çekirdekten hissettiği net çekimdir. Aynı periyotta sağa gidildikçe $Z$ birer artarken iç kabuk (core) elektron sayısı sabit kalır → $Z_{\\text{eff}}$ artar, bulut çekirdeğe yaklaşır.\n\n**2. İyonlaşma Enerjisi ve Ardışık Sıçramalar**\n$IE_1 < IE_2 < IE_3 ...$ her zaman artar; ancak **değerlik elektronları bitip iç kabuktan (soy gaz çekirdeğinden) elektron koparıldığında devasa bir sıçrama** görülür. Bu sıçramanın yeri elementin grup numarasını verir (ör. $IE_2 \\to IE_3$ sıçraması = 2A grubu).\n- **Neden Be > B?** B'de elektron daha yüksek enerjili `2p`'den kopar.\n- **Neden N > O?** O'da `2p` orbitalinde çiftlenmiş elektronlar arası itme koparmayı kolaylaştırır.\n\n**3. Metalik Karakter ve Oksitler**\nMetalik karakter sola ve aşağı artar. Metal oksitler suda **bazik** ($\\text{Na}_2\\text{O} + \\text{H}_2\\text{O} \\to 2\\text{NaOH}$), ametal oksitler **asidik** ($\\text{SO}_3 + \\text{H}_2\\text{O} \\to \\text{H}_2\\text{SO}_4$), $\\text{Al}_2\\text{O}_3$ gibi oksitler **amfoterdir**.",
+      "formulas": [
+        {
+          "name": "Etkin Çekirdek Yükü",
+          "formula": "$Z_{\\text{eff}} = Z - S$"
+        },
+        {
+          "name": "1. İyonlaşma Enerjisi Tepkimesi",
+          "formula": "$X(g) \\longrightarrow X^+(g) + e^- \\quad (\\Delta H = IE_1 > 0)$"
+        },
+        {
+          "name": "Elektron İlgisi Tepkimesi",
+          "formula": "$X(g) + e^- \\longrightarrow X^-(g) \\quad (\\Delta H = EA)$"
+        }
+      ]
+    },
+    {
+      "topic": "Ch 4: Kimyasal Bağlar & Lewis Yapıları",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **İyonik Bağ & Örgü Enerjisi ($E_{\\text{el}}$):** Yük çarpımı ($|Q_1 Q_2|$) büyüdükçe ve iyon mesafesi ($d$) küçüldükçe örgü enerjisi hızla artar (yük mesafeden daha baskındır).\n• **Elektronegatiflik (EN):** F en yüksek (4.0). $\\Delta EN$ büyüdükçe bağ polarlığı ve iyonik karakter artar.\n• **Formal Yük (FC):** En iyi Lewis yapısında FC'ler sıfıra en yakın ve negatif FC en elektronegatif atomda olmalıdır.\n• **Rezonans:** Gerçek molekül tüm rezonans yapılarının hibritidir; tüm eşdeğer bağlar aynı uzunluk ve mertebededir.\n• **Oktet İstisnaları:** Eksik oktet (Be, B, Al), tek sayılı elektron (radikaller: $\\text{NO}$), genişlemiş oktet (3. periyot ve altı: P, S, Cl, Xe).\n• **Bağ Enerjisi ile $\\Delta H$:** $\\Delta H_{\\text{rxn}} \\approx \\sum D(\\text{kırılan}) - \\sum D(\\text{oluşan})$ (DİKKAT: Giren - Ürün!).",
+      "detailedSummary": "**1. Örgü Enerjisi ve Born-Haber Çevrimi**\nÖrgü enerjisi, 1 mol iyonik katıyı gaz halindeki iyonlarına ayırmak için gereken enerjidir. Coulomb yasasına göre $\\text{MgO}$ ($+2/-2$) örgü enerjisi $\\text{NaF}$'nin ($+1/-1$) yaklaşık 4 katıdır.\n\n**2. Lewis Yapısı Çizme Algoritması**\n1) Toplam değerlik elektronunu say (anyon için ekle, katyon için çıkar). 2) En az elektronegatif atomu (H hariç) merkeze koy. 3) Tekli bağlarla bağla, dış atomların oktetini tamamla. 4) Artan elektronları merkeze koy; merkezde oktet eksikse çoklu bağ yap. 5) **Formal yük** ile en kararlı yapıyı seç.\n\n**3. Bağ Uzunluğu, Bağ Mertebesi ve Bağ Entalpisi**\nTekli < İkili < Üçlü bağ sırasıyla bağ enerjisi **artar**, bağ uzunluğu **kısalır**. Rezonansta (ör. $\\text{CO}_3^{2-}$, $\\text{O}_3$) bağ mertebesi kesirli çıkar ($4/3$, $1.5$).\n\n**Sınav Tuzağı:** Oluşum entalpisinde **Ürün - Giren**, bağ enerjilerinde ise **Kırılan (Giren) - Oluşan (Ürün)** alınır! İşareti ters çevirmemek için bunu mutlaka kontrol et.",
+      "formulas": [
+        {
+          "name": "Coulomb Örgü Enerjisi İlişkisi",
+          "formula": "$E_{\\text{el}} = \\frac{\\kappa Q_1 Q_2}{d}$"
+        },
+        {
+          "name": "Dipol Momenti",
+          "formula": "$\\mu = Q \\cdot r$"
+        },
+        {
+          "name": "Formal Yük",
+          "formula": "$FC = V - \\left(N_{\\text{ortaklanmamış}} + \\frac{1}{2}N_{\\text{bağ}}\\right)$"
+        },
+        {
+          "name": "Bağ Mertebesi (Rezonans)",
+          "formula": "$\\text{BO} = \\frac{\\text{Toplam Bağ Sayısı}}{\\text{Bağ Konumu Sayısı}}$"
+        },
+        {
+          "name": "Bağ Entalpileriyle Tepkime Entalpisi",
+          "formula": "$\\Delta H_{\\text{rxn}} \\approx \\sum D(\\text{kırılan}) - \\sum D(\\text{oluşan})$"
+        }
+      ]
+    },
+    {
+      "topic": "Ch 5: Moleküler Geometri & Bağ Teorileri",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **VSEPR Temeli:** Elektron çifti (ED) sayısı geometriyi belirler (`2: doğrusal, 3: üçgen düzlem, 4: tetrahedral, 5: üçgen bipiramit, 6: oktahedral`).\n• **İtme Sırası:** $\\text{LP–LP} > \\text{LP–BP} > \\text{BP–BP}$ → ortaklanmamış çift (LP) bağ açısını daraltır ($\\text{CH}_4\\,109.5^\\circ > \\text{NH}_3\\,107^\\circ > \\text{H}_2\\text{O}\\,104.5^\\circ$).\n• **5 ED Kuralı:** Üçgen bipiramitte LP her zaman **ekvatoryal** konumlara yerleşir (tahterevalli, T-şekli, doğrusal).\n• **Hibritleşme:** ED sayısına göre: `2 → sp`, `3 → sp2`, `4 → sp3`, `5 → sp3d`, `6 → sp3d2`.\n• **Sigma ($\\sigma$) & Pi ($\\pi$):** Tekli = $1\\sigma$, İkili = $1\\sigma+1\\pi$, Üçlü = $1\\sigma+2\\pi$. $\\pi$ bağı dönmeyi engeller.\n• **MO Teorisi:** Bağ derecesi $\\text{BO} = \\frac{1}{2}(n_b - n_a)$. $\\text{O}_2$'nin paramanyetik olduğunu yalnızca MO teorisi açıklar!",
+      "detailedSummary": "**1. Elektron Geometrisi vs Molekül Geometrisi**\nÇoklu bağlar (ikili, üçlü) VSEPR'de **tek bir elektron grubu** sayılır. Merkez atomda LP yoksa elektron geometrisi = molekül geometrisidir. LP varsa moleküler şekil değişir: `AX3E` (üçgen piramit), `AX2E2` (kırık doğru), `AX4E` (tahterevalli), `AX3E2` (T-şekli), `AX2E3` (doğrusal), `AX5E` (kare piramit), `AX4E2` (kare düzlem).\n\n**2. Molekül Polarlığı**\nPolar bağlar simetrik dizilirse dipoller birbirini götürür ve molekül **apolar** olur ($\\text{CO}_2$, $\\text{BF}_3$, $\\text{CCl}_4$, $\\text{XeF}_4$, $\\text{SF}_6$, $\\text{XeF}_2$). Simetri bozulursa (farklı uç atom veya merkezde dengelenmemiş LP) molekül **polardır** ($\\text{NH}_3$, $\\text{H}_2\\text{O}$, $\\text{SF}_4$, $\\text{ClF}_3$).\n\n**3. Moleküler Orbital (MO) Sıralaması**\n- $Z \\le 7$ ($\\text{B}_2, \\text{C}_2, \\text{N}_2$): $\\pi_{2p} < \\sigma_{2p}$ ($s$-$p$ karışması yüzünden).\n- $Z \\ge 8$ ($\\text{O}_2, \\text{F}_2, \\text{Ne}_2$): $\\sigma_{2p} < \\pi_{2p}$.\n$\\text{BO} = 0$ olan tür ($\\text{He}_2, \\text{Be}_2$) kararlı değildir; $\\text{BO}$ arttıkça bağ güçlenir ve kısalır.",
+      "formulas": [
+        {
+          "name": "Sterik Sayı (Elektron Grubu)",
+          "formula": "$SN = \\text{Bağlı Atom Sayısı} + \\text{Ortaklanmamış Çift (LP)}$"
+        },
+        {
+          "name": "MO Bağ Derecesi (Bond Order)",
+          "formula": "$\\text{BO} = \\frac{1}{2}\\left(n_{\\text{bağlayıcı}} - n_{\\text{karşıt bağlayıcı}}\\right)$"
+        }
+      ]
+    },
+    {
+      "topic": "Ch 6: Stokiyometri",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "3 dk",
+      "shortSummary": "• **Mol Köprüsü:** $\\text{Kütle} \\xrightarrow{\\div M_A} \\text{Mol} \\xrightarrow{\\times N_A} \\text{Tanecik}$.\n• **Basit & Molekül Formülü:** Yüzdeleri 100 g varsayıp mole çevir → en küçük mole böl → tam sayıya genişlet. $n = M_{\\text{molekül}} / M_{\\text{basit}}$.\n• **Sınırlayıcı Bileşen (Limiting Reactant):** Her girenin molünü kendi katsayısına böl; **en küçük oranı** veren sınırlayıcıdır! Ürün miktarı YALNIZCA sınırlayıcıdan hesaplanır.\n• **Yüzde Verim:** $(\\text{Gerçek Verim} / \\text{Teorik Verim}) \\times 100$ — asla %100'ü geçemez (safsızlık/nem yoksa).\n• **Yanma Analizi:** $\\text{CO}_2$'den C molü, $\\text{H}_2\\text{O}$'dan H molü ($\\times 2$ unutma!), O kütlesi ise farktan ($m_{\\text{örnek}} - m_C - m_H$) bulunur.",
+      "detailedSummary": "**1. Denklem Denkleştirme ve Mol Oranları**\nStokiyometri problemlerinde ilk adım daima denkleştirilmiş tepkimedir. Katsayılar kütle değil, **mol** oranıdır. İki girenin de miktarı verilmişse soru mutlaka **sınırlayıcı bileşen** sorusudur.\n\n**2. Sınırlayıcı Bileşen ve Artan Madde Hesabı**\n1) Tüm girenleri mole çevir. 2) $n_i / \\nu_i$ değerlerini karşılaştır; küçük olan sınırlayıcıdır. 3) Teorik ürünü sınırlayıcıdan bul. 4) Artan giren = Başlangıç molü $-$ (sınırlayıcının tükettiği mol).\n\n**3. Yanma Analizi (Combustion Analysis)**\n$\\text{C}_x\\text{H}_y\\text{O}_z$ bileşiği yakıldığında tüm C $\\text{CO}_2$'ye, tüm H $\\text{H}_2\\text{O}$'ya gider. Ancak O hem bileşikten hem $\\text{O}_2$ gazından geldiği için O kütlesi mutlaka toplam örnek kütlesinden C ve H kütleleri çıkarılarak bulunur.\n\n**Sınav Tuzağı:** $1\\text{ mol H}_2\\text{O}$ içinde **2 mol H atomu** vardır! 2 ile çarpmayı unutmak yanma analizinde en sık yapılan hatadır.",
+      "formulas": [
+        {
+          "name": "Mol Sayısı (Kütle)",
+          "formula": "$n = \\frac{m}{M_A}$"
+        },
+        {
+          "name": "Mol Sayısı (Tanecik)",
+          "formula": "$n = \\frac{N}{N_A}, \\quad N_A = 6.022 \\times 10^{23}\\text{ mol}^{-1}$"
+        },
+        {
+          "name": "Kütlece Yüzde Bileşim",
+          "formula": "$\\%X = \\frac{n_X \\cdot M_X}{M_{\\text{bileşik}}} \\times 100$"
+        },
+        {
+          "name": "Molekül Formülü Çarpanı",
+          "formula": "$k = \\frac{M_{\\text{molekül}}}{M_{\\text{basit}}}$"
+        },
+        {
+          "name": "Yüzde Verim",
+          "formula": "$\\%\\text{ Verim} = \\frac{\\text{Gerçek Verim}}{\\text{Teorik Verim}} \\times 100$"
+        }
+      ]
+    },
+    {
+      "topic": "Ch 7: Gazlar",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **İdeal Gaz Yasası:** $PV = nRT$ ($P$ atm, $V$ L, $T$ **Kelvin**, $R = 0.08206$). STP ($0\\,^\\circ\\text{C}, 1\\text{ atm}$)'de $1\\text{ mol} = 22.41\\text{ L}$.\n• **Yoğunluk & Mol Kütlesi:** $M = dRT/P$ — molar kütlesi büyük gaz daha yoğundur.\n• **Dalton Kısmi Basınç:** $P_{\\text{top}} = \\sum P_i$ ve $P_i = X_i P_{\\text{top}}$. Su üzerinde toplanan gazda $P_{\\text{gaz}} = P_{\\text{top}} - P_{\\text{H}_2\\text{O}}$.\n• **Kinetik Moleküler Teori (KMT):** Ortalama kinetik enerji **yalnızca $T$'ye** bağlıdır; aynı $T$'de hafif gaz daha hızlı hareket eder ($u_{\\text{rms}} = \\sqrt{3RT/M}$, $M$ **kg/mol**!).\n• **Graham Efüzyon:** $r_1/r_2 = \\sqrt{M_2/M_1} = t_2/t_1$.\n• **Gerçek Gazlar:** Yüksek $T$ ve düşük $P$'de ideale yaklaşır. Van der Waals'ta $a$ çekimi, $b$ molekül hacmini düzeltir.",
+      "detailedSummary": "**1. Gaz Yasaları ve Birleşik Denklem**\nBoyle ($P_1V_1 = P_2V_2$), Charles ($V_1/T_1 = V_2/T_2$) ve Avogadro ($V \\propto n$) yasalarının tamamı $PV = nRT$'nin özel halleridir. İki durum arasında gaz miktarı sabitse $P_1V_1/T_1 = P_2V_2/T_2$ kullan.\n\n**2. Kinetik Teori ve Birim Tuzağı**\n$u_{\\text{rms}} = \\sqrt{3RT/M}$ formülünde $R = 8.314\\text{ J/(mol}\\cdot\\text{K)}$ ve mol kütlesi $M$ mutlaka **kg/mol** cinsinden yazılmalıdır (ör. $\\text{O}_2$ için $0.032\\text{ kg/mol}$). Aynı sıcaklıkta tüm gazların $E_{k,\\text{ort}} = \\frac{3}{2}RT$ değeri aynıdır.\n\n**3. Gerçek Gazlar (van der Waals)**\nYüksek basınçta molekül hacmi ($b$) ihmal edilemez ($Z = PV/nRT > 1$); düşük sıcaklıkta moleküller arası çekim ($a$) basıncı düşürür ($Z < 1$).\n\n**Sınav Tuzağı:** Su üstünde toplanan gaz sorularında suyun buhar basıncını ($P_{\\text{H}_2\\text{O}}$) toplam basınçtan çıkarmayı unutma!",
+      "formulas": [
+        {
+          "name": "İdeal Gaz Denklemi",
+          "formula": "$PV = nRT$"
+        },
+        {
+          "name": "Birleşik Gaz Yasası",
+          "formula": "$\\frac{P_1 V_1}{T_1} = \\frac{P_2 V_2}{T_2}$"
+        },
+        {
+          "name": "Gaz Yoğunluğu & Mol Kütlesi",
+          "formula": "$d = \\frac{PM}{RT} \\iff M = \\frac{dRT}{P}$"
+        },
+        {
+          "name": "Dalton Kısmi Basınç Yasası",
+          "formula": "$P_i = X_i P_{\\text{top}}, \\quad P_{\\text{top}} = \\sum P_i$"
+        },
+        {
+          "name": "Ortalama Kinetik Enerji",
+          "formula": "$E_{k,\\text{ort}} = \\frac{3}{2}RT$"
+        },
+        {
+          "name": "Karekök Ortalama Hız (rms)",
+          "formula": "$u_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}} \\quad (M:\\text{ kg/mol})$"
+        },
+        {
+          "name": "Graham Efüzyon Yasası",
+          "formula": "$\\frac{r_1}{r_2} = \\frac{t_2}{t_1} = \\sqrt{\\frac{M_2}{M_1}}$"
+        },
+        {
+          "name": "van der Waals Denklemi",
+          "formula": "$\\left(P + \\frac{an^2}{V^2}\\right)(V - nb) = nRT$"
+        }
+      ]
+    },
+    {
+      "topic": "Ch 8: Moleküller Arası Kuvvetler & Fazlar",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **IMF Güç Sırası:** İyon-Dipol > Hidrojen Bağı (`H` bağlı `F, O, N`) > Dipol-Dipol > London Dağılım (her molekülde var, $M_A$ ve yüzey alanıyla artar).\n• **Fiziksel Özellik Etkisi:** IMF arttıkça kaynama noktası, viskozite, yüzey gerilimi ve $\\Delta H_{\\text{vap}}$ **artar**; buhar basıncı **azalır**.\n• **Clausius-Clapeyron:** Buhar basıncı sıcaklıkla üstel artar; $\\ln(P_2/P_1) = -(\\Delta H_{\\text{vap}}/R)(1/T_2 - 1/T_1)$ ($R = 8.314$, $\\Delta H$ **J/mol**!).\n• **Isınma Eğrisi:** Eğimli bölgelerde $q = mc\\Delta T$, yatay faz değişiminde $q = n\\Delta H_{\\text{fus}}$ veya $n\\Delta H_{\\text{vap}}$ (sıcaklık sabit!).\n• **Faz Diyagramı:** Su için katı-sıvı eğrisi **negatif eğimlidir** (buz sudan az yoğun → basınç artınca buz erir!).",
+      "detailedSummary": "**1. Moleküller Arası Kuvvetleri Karşılaştırma**\nBenzer mol kütlelerinde H-bağı belirleyicidir ($\\text{H}_2\\text{O} \\gg \\text{H}_2\\text{S}$). Ancak çok büyük apolar moleküllerde London kuvvetleri küçük polar moleküllerin dipol-dipol etkileşimini geçebilir ($\\text{I}_2$ katıdır, $\\text{HCl}$ gazdır). Dallanma arttıkça temas yüzeyi azalır → kaynama noktası düşer.\n\n**2. Buhar Basıncı ve Kaynama**\nBuhar basıncı yalnızca madde türüne ve **sıcaklığa** bağlıdır (kap hacmine veya sıvı miktarına bağlı DEĞİLDİR, sıvı olduğu sürece!). Sıvının buhar basıncı dış basınca eşit olduğunda kaynama başlar.\n\n**3. Faz Diyagramı ve Kritik Nokta**\n- **Üçlü Nokta (Triple Point):** Katı, sıvı, gaz dengede.\n- **Kritik Nokta ($T_c, P_c$):** Üzerinde sıvı-gaz ayrımı yok (süperkritik akışkan); ne kadar basınç uygulanırsa uygulansın sıvılaştırılamaz.\n\n**Sınav Tuzağı:** Clausius-Clapeyron'da $\\Delta H_{\\text{vap}}$ genelde **kJ/mol** verilir, $R = 8.314\\text{ J/(mol}\\cdot\\text{K)}$ ile kullanmadan önce $1000$ ile çarp!",
+      "formulas": [
+        {
+          "name": "Clausius-Clapeyron (İki Nokta)",
+          "formula": "$\\ln\\left(\\frac{P_2}{P_1}\\right) = -\\frac{\\Delta H_{\\text{vap}}}{R}\\left(\\frac{1}{T_2} - \\frac{1}{T_1}\\right)$"
+        },
+        {
+          "name": "Sıcaklık Değişimi Isısı",
+          "formula": "$q = m c \\Delta T$"
+        },
+        {
+          "name": "Faz Değişimi Isısı",
+          "formula": "$q = n \\Delta H_{\\text{faz}}$"
+        },
+        {
+          "name": "Süblimleşme Entalpisi",
+          "formula": "$\\Delta H_{\\text{sub}} = \\Delta H_{\\text{fus}} + \\Delta H_{\\text{vap}}$"
+        }
+      ]
+    },
+    {
+      "topic": "Ch 9: Sulu Çözelti Tepkimeleri",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Elektrolitler:** Kuvvetli asitler (`HCl, HBr, HI, HNO3, HClO4, HClO3, H2SO4`), kuvvetli bazlar (`1A OH-, Ca/Sr/Ba(OH)2`) ve suda çözünen tuzlar **%100 iyonlaşır**.\n• **Net İyonik Denklem:** Yalnızca suda çözünen kuvvetli elektrolitler iyonlarına ayrılır; çökelek (s), sıvı (l), gaz (g) ve zayıf asit/bazlar **ayrılmaz**. Seyirci iyonlar elenir.\n• **Çözünürlük Kuralları:** $\\text{Na}^+, \\text{K}^+, \\text{NH}_4^+, \\text{NO}_3^-$ daima çözünür; $\\text{AgCl}, \\text{PbCl}_2, \\text{BaSO}_4$ çöker.\n• **Molarite & Seyreltme:** $M = n/V(\\text{L})$ ve $M_1 V_1 = M_2 V_2$.\n• **Redoks:** Yükseltgenme = $e^-$ kaybı (sayı artar, **indirgen**), İndirgenme = $e^-$ kazancı (sayı azalır, **yükseltgen**).",
+      "detailedSummary": "**1. Çökelme ve Asit-Baz (Nötralleşme) Tepkimeleri**\nİki sulu tuz karıştırıldığında çözünmeyen bir ürün oluşuyorsa çökelme tepkimesidir. Kuvvetli asit + kuvvetli bazın net iyonik denklemi her zaman $\\text{H}^+(aq) + \\text{OH}^-(aq) \\to \\text{H}_2\\text{O}(l)$ şeklindedir. Zayıf asit (ör. $\\text{HF}, \\text{CH}_3\\text{COOH}$) moleküler halde yazılır!\n\n**2. Titrasyon Stokiyometrisi**\nEşdeğerlik noktasında $n_{\\text{asit}}$ ve $n_{\\text{baz}}$ tepkime katsayılarına göre tam tükenir. $\\text{H}_2\\text{SO}_4 + 2\\text{NaOH}$ gibi 1:2 tepkimelerde $M_1V_1 = M_2V_2$ doğrudan KULLANILMAZ; katsayı oranını ($2 n_{\\text{asit}} = n_{\\text{baz}}$) uygula!\n\n**3. Yükseltgenme Basamağı Kuralları**\nSerbest element `0`; F her zaman `-1`; O genelde `-2` (peroksitte `-1`, $\\text{OF}_2$'de `+2`); H ametalle `+1`, metal hidrürde `-1`. Toplam = türün net yükü.\n\n**Sınav Tuzağı:** Yükseltgenen madde = **indirgen (reducing agent)**, indirgenen madde = **yükseltgen (oxidizing agent)** — isimleri karıştırma!",
+      "formulas": [
+        {
+          "name": "Molarite",
+          "formula": "$M = \\frac{n_{\\text{çözünen}}}{V_{\\text{çözelti}}(\\text{L})}$"
+        },
+        {
+          "name": "Seyreltme Formülü",
+          "formula": "$M_1 V_1 = M_2 V_2$"
+        },
+        {
+          "name": "Titrasyon Eşdeğerlik Bağıntısı",
+          "formula": "$a \\cdot M_a V_a = b \\cdot M_b V_b$"
+        }
+      ]
+    },
+    {
+      "topic": "Ch 10: Çözeltilerin Özellikleri",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Benzer Benzeri Çözer:** Polar/iyonik maddeler polar çözücülerde (su), apolar maddeler apolar çözücülerde çözünür.\n• **Gaz Çözünürlüğü (Henry):** Basınç arttıkça artar ($S_g = kP_g$), sıcaklık arttıkça **azalır** (sıcak kola gaz kaçırır).\n• **Derişim Birimleri:** Molalite $m = n_{\\text{çözünen}} / \\text{kg çözücü}$ sıcaklıktan **bağımsızdır** (molarite hacim genleşmesiyle değişir).\n• **Koligatif Özellikler:** Yalnızca çözünen tanecik **sayısına** bağlıdır → elektrolitlerde van't Hoff faktörü **$i$** ile çarp!\n• **4 Koligatif Etki:** Buhar basıncı düşmesi (Raoult), kaynama noktası yükselmesi ($\\Delta T_b$), donma noktası alçalması ($\\Delta T_f$), ozmotik basınç ($\\Pi$).",
+      "detailedSummary": "**1. Çözünme Enerjisi ve Derişim Dönüşümleri**\n$\\Delta H_{\\text{soln}} = \\Delta H_{\\text{solute}} + \\Delta H_{\\text{solvent}} + \\Delta H_{\\text{mix}}$. Kütlece yüzde, mol kesri ($X$), molarite ($M$) ve molalite ($m$) arası geçişte yoğunluk ($d$) köprü görevi görür (ör. 100 g çözelti veya 1 L çözelti varsayarak çöz).\n\n**2. Raoult Yasası ve İdeal Çözeltiler**\nUçucu olmayan çözünen eklendiğinde $P_{\\text{çöz}} = X_{\\text{çözücü}} P^\\circ_{\\text{çözücü}}$ olur (ve $\\Delta P = X_{\\text{çözünen}} P^\\circ$). İki uçucu sıvıda toplam basınç $P_{\\text{top}} = X_A P_A^\\circ + X_B P_B^\\circ$.\n\n**3. van't Hoff Faktörü ($i$) ve Mol Kütlesi Tayini**\nİdeal durumda glikoz $i=1$, $\\text{NaCl}$ $i=2$, $\\text{CaCl}_2$ $i=3$, $\\text{Al}_2(\\text{SO}_4)_3$ $i=5$. İyon çiftleşmesi nedeniyle gerçek $i$ idealden hafif küçüktür. Protein/polimer gibi dev moleküllerin $M_A$'sı en hassas biçimde **ozmotik basınç ($\\Pi$)** ile bulunur.\n\n**Sınav Tuzağı:** Donma noktası hesaplanırken $T_f = T_f^\\circ - \\Delta T_f$ (**çıkarılır!**), kaynama noktasında **eklenir**!",
+      "formulas": [
+        {
+          "name": "Molalite",
+          "formula": "$m = \\frac{n_{\\text{çözünen}}}{m_{\\text{çözücü}}(\\text{kg})}$"
+        },
+        {
+          "name": "Mol Kesri",
+          "formula": "$X_A = \\frac{n_A}{n_{\\text{top}}}$"
+        },
+        {
+          "name": "Henry Yasası",
+          "formula": "$S_g = k P_g$"
+        },
+        {
+          "name": "Raoult Yasası",
+          "formula": "$P_{\\text{çöz}} = X_{\\text{çözücü}} P^\\circ_{\\text{çözücü}}, \\quad \\Delta P = X_{\\text{çözünen}} P^\\circ$"
+        },
+        {
+          "name": "Kaynama Noktası Yükselmesi",
+          "formula": "$\\Delta T_b = i K_b m$"
+        },
+        {
+          "name": "Donma Noktası Alçalması",
+          "formula": "$\\Delta T_f = i K_f m$"
+        },
+        {
+          "name": "Ozmotik Basınç",
+          "formula": "$\\Pi = i M R T$"
+        }
+      ]
+    },
+    {
+      "topic": "Ch 11: Termokimya",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **1. Yasa & İşaret Kuralı:** $\\Delta E = q + w$. Sisteme giren ısı/iş **(+) **, sistemden çıkan **(-)**. Gaz genleşmesinde $w = -P\\Delta V < 0$ (sistem iş yapar).\n• **Entalpi ($\\Delta H$):** Sabit basınçta aktarılan ısıdır ($q_P = \\Delta H$). $\\Delta H < 0$ ekzotermik (ortam ısınır), $\\Delta H > 0$ endotermik.\n• **Kalorimetri:** $q_{\\text{rxn}} = -(q_{\\text{çöz}} + q_{\\text{kal}})$. Kahve fincanı sabit $P$ ($\\Delta H$), bomba kalorimetre sabit $V$ ($\\Delta E$) ölçer!\n• **Hess Yasası:** Tepkime ters çevrilirse $\\Delta H$ işaret değiştirir; $k$ ile çarpılırsa $\\Delta H$ de $k$ ile çarpılır; toplanırsa $\\Delta H$'ler toplanır.\n• **Standart Oluşum Entalpisi:** $\\Delta H^\\circ_{\\text{rxn}} = \\sum n\\Delta H_f^\\circ(\\text{ürün}) - \\sum m\\Delta H_f^\\circ(\\text{giren})$. Kararlı haldeki saf elementlerin $\\Delta H_f^\\circ = 0$.",
+      "detailedSummary": "**1. Durum Fonksiyonları ve İş-Isı Dönüşümü**\n$\\Delta E$ ve $\\Delta H$ yalnızca ilk ve son duruma bağlı durum fonksiyonlarıdır; $q$ ve $w$ yola bağlıdır. $P\\Delta V$ işi $\\text{L}\\cdot\\text{atm}$ çıkarsa **101.325 J** ile çarpıp Joule'e çevir!\n\n**2. Sabit Basınç vs Sabit Hacim Kalorimetrisi**\n- **Kahve Fincanı Kalorimetresi:** $q_{\\text{soln}} = m c \\Delta T$, tepkime ısısı $q_{\\text{rxn}} = -q_{\\text{soln}}$. Molar $\\Delta H$ için sınırlayıcı bileşenin molüne böl.\n- **Bomba Kalorimetresi:** $\\Delta V = 0 \\implies w = 0 \\implies q_V = \\Delta E = -C_{\\text{kal}}\\Delta T$.\n\n**3. Hess Yasası Stratejisi**\nHedef tepkimede yalnızca **tek bir ara denklemde** geçen maddeden başla; o denklemi doğru tarafa ve doğru katsayıya getir. Birden fazla denklemde geçen maddeler ($\\text{O}_2, \\text{H}_2\\text{O}$) en sonda kendiliğinden dengelenir.\n\n**Sınav Tuzağı:** $\\text{O}_2(g)$, $\\text{C}(\\text{grafit})$, $\\text{Br}_2(l)$ için $\\Delta H_f^\\circ = 0$'dır ama $\\text{C}(\\text{elmas})$, $\\text{O}_3(g)$ veya $\\text{H}_2\\text{O}(l)$ için SIFIR DEĞİLDİR!",
+      "formulas": [
+        {
+          "name": "İç Enerji Değişimi (1. Yasa)",
+          "formula": "$\\Delta E = q + w$"
+        },
+        {
+          "name": "Basınç-Hacim İşi",
+          "formula": "$w = -P\\Delta V \\quad (1\\text{ L}\\cdot\\text{atm} = 101.325\\text{ J})$"
+        },
+        {
+          "name": "Isı & Özgül Isı",
+          "formula": "$q = m c \\Delta T = C \\Delta T$"
+        },
+        {
+          "name": "Kalorimetri Enerji Dengesi",
+          "formula": "$q_{\\text{rxn}} = -\\left(q_{\\text{çözelti}} + q_{\\text{kalorimetre}}\\right)$"
+        },
+        {
+          "name": "Standart Tepkime Entalpisi",
+          "formula": "$\\Delta H^\\circ_{\\text{rxn}} = \\sum n\\Delta H_f^\\circ(\\text{ürün}) - \\sum m\\Delta H_f^\\circ(\\text{giren})$"
+        },
+        {
+          "name": "Entalpi – İç Enerji İlişkisi",
+          "formula": "$\\Delta H = \\Delta E + \\Delta n_{\\text{gaz}} R T$"
+        }
+      ]
+    },
+    {
+      "topic": "Ch 12: Elektrokimya",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Anot & Katot (AN-OX / RED-CAT):** Anotta her zaman **yükseltgenme**, katotta **indirgenme** olur. Elektronlar dış devrede daima **anottan katoda** akar.\n• **Standart Pil Potansiyeli:** $E^\\circ_{\\text{cell}} = E^\\circ_{\\text{red}}(\\text{katot}) - E^\\circ_{\\text{red}}(\\text{anot})$. **DİKKAT:** Tepkime katsayısıyla çarpılsa bile $E^\\circ$ ASLA çarpılmaz (şiddet özelliğidir)!\n• **İstemlilik:** Galvanik pilde $E_{\\text{cell}} > 0 \\iff \\Delta G < 0 \\iff K > 1$.\n• **Nernst Denklemi (298 K):** $E = E^\\circ - (0.0592/n)\\log Q$. Derişim pilinde $E^\\circ = 0$, düşük derişimli taraf anottur.\n• **Faraday Elektroliz:** $Q = I\\cdot t$ ($t$ **saniye**!), $n_{e^-} = Q/F$ ($F = 96485\\text{ C/mol}$), biriken kütle $m = (I\\cdot t\\cdot M)/(n\\cdot F)$.",
+      "detailedSummary": "**1. Galvanik Hücre ve Hücre Gösterimi**\nStandart gösterimde sol taraf anot, çift çizgi (`||`) tuz köprüsü, sağ taraf katottur: `Zn(s) | Zn²⁺(aq) || Cu²⁺(aq) | Cu(s)`. Tuz köprüsünde anyonlar anoda, katyonlar katoda göçerek yük dengesini korur.\n\n**2. $\\Delta G^\\circ$, $E^\\circ$ ve Denge Sabiti ($K$) Üçgeni**\n$\\Delta G^\\circ = -n F E^\\circ_{\\text{cell}} = -RT\\ln K$. Buradan $25\\,^\\circ\\text{C}$'de $E^\\circ = \\frac{0.0592}{n}\\log K$ elde edilir. $n$, dengelenmiş net redoks tepkimesinde aktarılan toplam elektron mol sayısıdır.\n\n**3. Nernst ve Elektroliz (Faraday)**\nÜrün derişimi artarsa $Q$ artar ve $E_{\\text{cell}}$ **azalır**; pil bittiğinde $Q = K$ ve $E_{\\text{cell}} = 0$ olur. Elektrolizde istemsiz tepkime dış kaynakla yürütülür ($E_{\\text{cell}} < 0$); katotta indirgenme potansiyeli en yüksek tür önce indirgenir.\n\n**Sınav Tuzağı:** Yarı tepkimeyi 2 ile çarparken $E^\\circ$'yu 2 ile ÇARPMA ve elektrolizde dakikayı/saati mutlaka saniyeye çevir!",
+      "formulas": [
+        {
+          "name": "Standart Hücre Potansiyeli",
+          "formula": "$E^\\circ_{\\text{cell}} = E^\\circ_{\\text{red}}(\\text{katot}) - E^\\circ_{\\text{red}}(\\text{anot})$"
+        },
+        {
+          "name": "Gibbs Serbest Enerji – Pil Potansiyeli",
+          "formula": "$\\Delta G^\\circ = -n F E^\\circ_{\\text{cell}}$"
+        },
+        {
+          "name": "Nernst Denklemi (Genel)",
+          "formula": "$E_{\\text{cell}} = E^\\circ_{\\text{cell}} - \\frac{RT}{nF}\\ln Q$"
+        },
+        {
+          "name": "Nernst Denklemi (298 K)",
+          "formula": "$E_{\\text{cell}} = E^\\circ_{\\text{cell}} - \\frac{0.0592}{n}\\log Q$"
+        },
+        {
+          "name": "Denge Sabiti – Pil Potansiyeli (298 K)",
+          "formula": "$E^\\circ_{\\text{cell}} = \\frac{0.0592}{n}\\log K$"
+        },
+        {
+          "name": "Faraday Elektroliz Yükü & Kütlesi",
+          "formula": "$Q = I\\cdot t, \\quad m = \\frac{I \\cdot t \\cdot M_A}{n \\cdot F} \\quad (F = 96485\\text{ C/mol})$"
+        }
+      ]
+    },
+    {
+      "topic": "Lab: Deney 1–4 (Temel & Fiziksel)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "3 dk",
+      "shortSummary": "• **Deney 1 (Ölçüm & Yoğunluk):** Düzensiz katının hacmi su taşırma (Archimedes) ile bulunur: $V_{\\text{katı}} = V_{\\text{son}} - V_{\\text{ilk}}$; hava kabarcığı kalırsa $V$ büyük, $d$ **küçük** çıkar.\n• **Deney 2 (Karışım Ayırma):** $\\text{NH}_4\\text{Cl}$ süblimleşme ile, $\\text{NaCl}$ suda çözme + süzme + buharlaştırma ile, $\\text{SiO}_2$ (kum) süzgeçte kalarak ayrılır.\n• **Deney 3 (Sınırlayıcı Bileşen / Stokiyometri):** Süzgeç kâğıdı kurutulup tartılır; çökelek tam kurutulmazsa (nem kalırsa) ölçülen verim **%100'den büyük** çıkabilir.\n• **Deney 4 (Gaz Yasaları / Molar Kütle):** $\\text{H}_2$ gazı su üstünde toplanırken $P_{\\text{H}_2} = P_{\\text{atm}} - P_{\\text{H}_2\\text{O}}$ düzeltmesi şarttır.",
+      "detailedSummary": "**1. Laboratuvar Hata Analizi Mantığı**\nLab sınavlarında en sık çıkan soru tipi: *'Şu deneysel hata yapılırsa sonuç büyük mü küçük mü çıkar?'*\n- **Yoğunluk ($d = m/V$):** Mezürde katıya yapışan hava kabarcığı $V$'yi yapay büyütür → $d$ düşük çıkar. Sıçrayan su $V_{\\text{son}}$'u düşürür → $d$ büyük çıkar.\n- **Karışım Ayırma (Deney 2):** $\\text{NH}_4\\text{Cl}$ tam süblimleşmezse kalan kütle yüksek görünür → $\\text{NaCl}$ veya kum yüzdesi şişer.\n- **Çökelme / Verim (Deney 3):** Süzme sırasında çökelek kaybı verimi düşürür; çökelek ıslak tartılırsa kütle şişer ve verim olduğundan yüksek çıkar.\n- **Gaz Toplama (Deney 4):** Su buhar basıncı çıkarılmazsa $P_{\\text{gaz}}$ büyük alınır → $n = PV/RT$ büyük çıkar → $M_A = m/n$ **küçük** hesaplanır.",
+      "formulas": [
+        {
+          "name": "Taşırma ile Katı Yoğunluğu",
+          "formula": "$d = \\frac{m}{V_{\\text{son}} - V_{\\text{ilk}}}$"
+        },
+        {
+          "name": "Bileşen Kütle Yüzdesi",
+          "formula": "$\\%\\text{ Bileşen} = \\frac{m_{\\text{bileşen}}}{m_{\\text{karışım}}} \\times 100$"
+        },
+        {
+          "name": "Su Üzerinde Kuru Gaz Basıncı",
+          "formula": "$P_{\\text{gaz}} = P_{\\text{atm}} - P_{\\text{H}_2\\text{O}}$"
+        }
+      ]
+    },
+    {
+      "topic": "Lab: Deney 5–8 (Denge, Titrasyon, Kalorimetri, Elektroliz)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "3 dk",
+      "shortSummary": "• **Deney 5 (Le Chatelier & Denge):** Sisteme eklenen madde tüketilecek yöne kayar; ekzotermikte ısıtma girenler yönüne, endotermikte ürünler yönüne kaydırır.\n• **Deney 6 (Asit-Baz Titrasyonu):** Fenolftalein asitte **renksiz**, bazda **açık pembe**; koyu pembe = dönüm noktası aşılmış (aşırı baz eklenmiş) → hesaplanan asit molaritesi **yüksek** çıkar.\n• **Deney 7 (Kalorimetri):** $q_{\\text{rxn}} = -(m c \\Delta T + C_{\\text{kal}}\\Delta T)$. Isı kaçağı olursa $\\Delta T$ küçük ölçülür → $|\\Delta H|$ olduğundan **küçük** çıkar.\n• **Deney 8 (Elektroliz & Faraday):** Katotta metal birikir ($m = ItM/nF$), anotta kütle azalır; ölçülen akım ve süreyle Avogadro veya Faraday sabiti doğrulanır.",
+      "detailedSummary": "**1. Titrasyon (Deney 6) Hata Analizi**\nBüret ucu hava kabarcığı içeriyorsa ve titrasyon sırasında kabarcık çıkarsa okunan $V_{\\text{baz}}$ gerçekte eklenenden **büyük** görünür → analit (asit) derişimi olduğundan **yüksek** hesaplanır. Erlene saf su eklemek ise asidin **mol sayısını değiştirmediği** için sonucu ETKİLEMEZ!\n\n**2. Kalorimetri (Deney 7)**\nÖnce sıcak-soğuk su karıştırılarak kalorimetrenin ısı sığası ($C_{\\text{kal}}$) bulunur: $q_{\\text{sıcak}} + q_{\\text{soğuk}} + q_{\\text{kal}} = 0$. Ardından nötralleşme veya çözünme ısısı ölçülür.\n\n**3. Elektroliz (Deney 8)**\nBakır(II) sülfat elektrolizinde katotta $\\text{Cu}^{2+} + 2e^- \\to \\text{Cu}(s)$ ($n=2$). Elektrotlar tartılmadan önce aseton/su ile yıkanıp tam kurutulmalıdır.",
+      "formulas": [
+        {
+          "name": "Titrasyon Derişim Hesabı (1:1)",
+          "formula": "$M_{\\text{asit}} = \\frac{M_{\\text{baz}} \\cdot V_{\\text{baz}}}{V_{\\text{asit}}}$"
+        },
+        {
+          "name": "Kalorimetre Isı Sığası",
+          "formula": "$C_{\\text{kal}} = \\frac{-(q_{\\text{sıcak}} + q_{\\text{soğuk}})}{\\Delta T_{\\text{soğuk}}}$"
+        },
+        {
+          "name": "Elektrolizle Biriken Kütle",
+          "formula": "$m = \\frac{I \\cdot t \\cdot M_A}{n \\cdot F}$"
+        }
+      ]
+    }
   ]
 }

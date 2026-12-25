@@ -1658,5 +1658,242 @@
       ],
       "trap": "`lines.Length - 1`'den (999'dan) başlamak! O zaman yüzlerce boş `null` satır yazılır — `count - 1`'den başlanmalıdır!"
     }
+  ],
+  "contentVersion": 2,
+  "studyNotes": [
+    {
+      "topic": "W1–W2: Algoritma, Flowchart, Değişkenler & Operatörler",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "3 dk",
+      "shortSummary": "• **Flowchart Şekilleri:** Oval = Start/Stop, Paralelkenar = Input/Output, Dikdörtgen = İşlem, Baklava = Karar (Yes/No).\n• **Veri Tipleri:** `int` (tam sayı), `double` (ondalıklı), `char` (tek tırnak `'A'`), `string` (çift tırnak `\"Hi\"`), `bool` (`true`/`false`).\n• **Tam Sayı Bölmesi Tuzağı:** `7 / 2 == 3` (`int/int` ondalığı atar!). Ondalıklı sonuç için `7.0 / 2` veya `(double)a / b` kullan.\n• **Mod (`%`) ve Basamak Ayırma:** `n % 10` son basamağı verir, `n / 10` son basamağı atar.\n• **Prefix vs Postfix:** `++x` önce artırır sonra kullanır; `x++` önce kullanır sonra artırır.\n• **Random & Math:** `rnd.Next(min, max)` → `min` dahil, `max` **hariç** (`1..49` için `rnd.Next(1, 50)`).",
+      "detailedSummary": "**1. Algoritma, Flowchart ve Girdi/Çıktı**\n`Console.ReadLine()` her zaman `string` döndürür; sayısal işlem için `Convert.ToInt32(...)` veya `Convert.ToDouble(...)` ile dönüştürülür. `Console.Write` aynı satırda kalır, `Console.WriteLine` alt satıra geçer.\n\n**2. Operatör Önceliği ve Tip Dönüşümü**\nÖncelik: Parantez `()` > `* / %` > `+ -` > karşılaştırma (`<, ==`) > `&&` > `||` > atama (`=`).\nİki `int` bölünürken sonuç `double` değişkene atansa bile bölme önce tam sayı yapılır: `double r = 5 / 2;` → `r = 2.0`! Doğrusu `double r = (double)5 / 2;`.\n\n**3. Lab 2 Klasikleri**\nİki nokta arası uzaklık (`Math.Sqrt(Math.Pow(x2-x1, 2) + Math.Pow(y2-y1, 2))`), 3 basamaklı sayının rakamları toplamı (`n%10`, `(n/10)%10`, `n/100`) ve `Random` aralık soruları sınavda doğrudan boşluk doldurma olarak gelir.",
+      "formulas": [
+        {
+          "name": "Ondalıklı Bölme (Type Casting)",
+          "formula": "`double oran = (double)a / b;`"
+        },
+        {
+          "name": "Rastgele Tam Sayı [min, max]",
+          "formula": "`rnd.Next(min, max + 1)`"
+        },
+        {
+          "name": "Son Basamak & Basamak Atma",
+          "formula": "`son = n % 10;   kalan = n / 10;`"
+        },
+        {
+          "name": "İki Nokta Arası Öklid Uzaklığı",
+          "formula": "$d = \\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}$ → `Math.Sqrt(Math.Pow(x2-x1,2)+Math.Pow(y2-y1,2))`"
+        }
+      ]
+    },
+    {
+      "topic": "W3: Koşullu İfadeler (if-else & switch-case)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "3 dk",
+      "shortSummary": "• **Karşılaştırma & Mantık:** Eşitlik `==` (`=` atamadır!), farklı `!=`, VE `&&`, VEYA `||`, DEĞİL `!`.\n• **De Morgan Kuralları:** `!(A && B) == (!A || !B)` ve `!(A || B) == (!A && !B)`.\n• **Zincirli `if - else if - else`:** İlk doğru blok çalışır, diğerleri atlanır; birbirini dışlayan aralıklar (BMI, harf notu) için kullanılır.\n• **`switch-case` Kuralları:** Her `case` sonunda **`break;`** zorunludur (C#'ta fall-through yasaktır, boş case hariç). `double` ile `switch` kullanılmaz.\n• **Kısa Devre (Short-Circuit):** `a != 0 && b / a > 2` ifadesinde sol taraf `false` ise sağ taraf çalıştırılmaz (sıfıra bölme hatasını önler).",
+      "detailedSummary": "**1. `if / else` Blokları ve Dangling Else Tuzağı**\nSüslü parantez `{}` yoksa `if` yalnızca hemen altındaki **tek satırı** kapsar. Birden fazla satır varsa mutlaka `{}` kullan. Ayrıca `if (x > 5);` şeklinde koşul sonuna konulan `;` boş gövde oluşturur ve altındaki kod koşulsuz çalışır!\n\n**2. `switch-case` vs `if-else`**\nTek bir `int`, `char` veya `string` değişkeninin sabit değerlerle eşitlik kontrolünde `switch-case` idealdir (ör. Lab 4 çokgen kenar sayısı → şekil adı, menü seçimi). Aralık kontrolünde (`bmi < 18.5`) `if-else if` kullanılır.\n\n**3. Lab 3 Klasikleri**\n24 saat → 12 saat AM/PM dönüşümü (`00:xx → 12:xx AM`, `12:xx → 12:xx PM`, `13..23 → saat-12 PM`) ve BMI sınıflandırması.",
+      "formulas": [
+        {
+          "name": "De Morgan Yasaları",
+          "formula": "`!(A && B) == (!A || !B)` , `!(A || B) == (!A && !B)`"
+        },
+        {
+          "name": "Ternary (Üçlü) Koşul Operatörü",
+          "formula": "`sonuc = (kosul) ? dogruDeger : yanlisDeger;`"
+        },
+        {
+          "name": "Vücut Kitle İndeksi (Lab 3)",
+          "formula": "$\\text{BMI} = \\frac{\\text{kg}}{\\text{m}^2}$ → `bmi = weight / (height * height);`"
+        }
+      ]
+    },
+    {
+      "topic": "W4: Döngüler (for, while, do-while & Seriler)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **`for` Döngüsü:** Tekrar sayısı belliyse (`for (int i = 1; i <= n; i++)`).\n• **`while` Döngüsü:** Koşul başta kontrol edilir (0 kez çalışabilir); bilinmeyen tekrar (zar 6 gelene kadar, basamak sayma).\n• **`do-while` Döngüsü:** Önce gövde çalışır, koşul sonda kontrol edilir (en az **1 kez** çalışır). Sonunda **`;`** ZORUNLUDUR!\n• **`break` vs `continue`:** `break` döngüyü tamamen bitirir; `continue` yalnızca o turu atlayıp sonraki tura geçer.\n• **Toplam / Çarpım Başlatma:** Toplam `sum = 0`, çarpım/faktöriyel `prod = 1` (0 ile başlatırsan sonuç hep 0 kalır!).",
+      "detailedSummary": "**1. Seri ve Akümülatör Kalıpları (Vize / Lab 4)**\n- **Harmonik seri:** $\\sum_{i=1}^n \\frac{1}{i}$ → `sum += 1.0 / i;` (`1 / i` yazarsan $i>1$ için hep 0 ekler!).\n- **İşaret değiştiren seri:** `int sign = 1;` başlat, her turda `sum += sign * term; sign = -sign;`.\n- **Tribonacci / Fibonacci:** Son 2 veya 3 terimi tutan değişkenleri sırayla kaydır (`t1 = t2; t2 = t3; t3 = next;`).\n\n**2. Bayrak (Flag) ve Sentinel Kontrollü Döngüler**\nKullanıcı `0` veya negatif girene kadar okuma yaparken `while` kullanılır. Asal sayı kontrolünde `bool isPrime = true;` başlatılır; bölen bulununca `isPrime = false; break;` yapılır (`else isPrime = true;` ASLA yazılmaz!).\n\n**Sınav Tuzağı:** `for (int i = 0; i < 10; i++);` satırındaki `;` yüzünden döngü boş döner, alt blok yalnızca 1 kez çalışır.",
+      "formulas": [
+        {
+          "name": "Harmonik Seri (C# Ondalıklı)",
+          "formula": "$H_n = \\sum_{i=1}^n \\frac{1}{i}$ → `sum += 1.0 / i;`"
+        },
+        {
+          "name": "İşaret Değiştiren Seri Kalıbı",
+          "formula": "`sum += sign * terim;  sign = -sign;`"
+        },
+        {
+          "name": "do-while Sözdizimi",
+          "formula": "`do { /* en az 1 kez */ } while (kosul);`"
+        }
+      ]
+    },
+    {
+      "topic": "W5: İç İçe Döngüler (Nested Loops & Desenler)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "3 dk",
+      "shortSummary": "• **Çalışma Mantığı:** Dış döngü **satırları (`i`)**, iç döngü **sütunları (`j`)** kontrol eder. Toplam tur sayısı = dış tur $\\times$ iç tur.\n• **Satır Sonu Kuralı:** İç döngüde `Console.Write(...)`, iç döngü bittikten hemen sonra dış döngüde `Console.WriteLine();`.\n• **Üçgen & Piramitler:** İç döngü sınırı dış sayaca (`i`) bağlıdır (`j <= i` artan üçgen, `j <= n - i` boşluk).\n• **Üs & Faktöriyel (Math.Pow olmadan):** Dış döngü seri terimlerini, iç döngü o terimin üssünü (`pow *= x`) veya faktöriyelini hesaplar.",
+      "detailedSummary": "**1. Şekil / Desen Çıktısı Çözme Tekniği**\nSınavda şekil sorulduğunda her satır `i` için 2 şeyin formülünü çıkar:\n1) Satır başında kaç boşluk var? (ör. `n - i`)\n2) Kaç yıldız/rakam basılacak? (ör. `2 * i - 1` veya `i`)\nİki ayrı iç döngü (önce boşluk, sonra karakter) yazıp dış döngü sonunda `Console.WriteLine();` ekle.\n\n**2. `break` İç Döngüde Ne Yapar?**\nİç döngüdeki `break` **yalnızca iç döngüyü** kırar; dış döngü bir sonraki `i` ile devam eder.\n\n**3. Lab 5 Klasikleri**\nÇarpım tablosu, skaler matris baskısı (`i == j ? k : 0`), sayı piramidi ve `Math.Pow` kullanmadan Taylor/üs serisi hesaplama.",
+      "formulas": [
+        {
+          "name": "İç İçe Döngü Toplam İterasyon",
+          "formula": "$\\text{Toplam Adım} = N_{\\text{dış}} \\times N_{\\text{iç}}$"
+        },
+        {
+          "name": "Piramit Satır Genişliği",
+          "formula": "`bosluk = n - i;   yildiz = 2 * i - 1;`"
+        },
+        {
+          "name": "Math.Pow Olmadan $x^k$ Hesabı",
+          "formula": "`double p = 1; for (int j = 0; j < k; j++) p *= x;`"
+        }
+      ]
+    },
+    {
+      "topic": "W6: Tek Boyutlu Diziler (1D Arrays)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Tanımlama:** `int[] a = new int[n];` veya `int[] a = { 3, 5, 7 };`. Varsayılan değer: sayısal `0`, `bool` `false`, `string` `null`.\n• **İndeksleme (0-Tabanlı):** İlk eleman `a[0]`, son eleman `a[a.Length - 1]`. `a[a.Length]` → `IndexOutOfRangeException`!\n• **`foreach` Kısıtı:** Diziyi sırayla okur ama eleman değerini değiştiremez ve indeks vermez.\n• **Maks / Min Başlatma:** `max = a[0]` ile başlat (`max = 0` negatif dizilerde YANLIŞ sonuç verir!).\n• **Paralel Diziler:** Aynı indeks `i`, iki dizide ilişkili veriyi tutar (Lab 6: `eng[i]` ↔ `tr[i]`).",
+      "detailedSummary": "**1. Temel Dizi Algoritmaları (Lab 6 & Final)**\n- **Ortalama üstü yüzde:** Önce 1. döngüde ortalamayı bul, sonra 2. döngüde `a[i] > avg` olanları say (`(double)count / n * 100`).\n- **Frekans sayma:** `0..9` gibi dar aralıktaysa sayaç dizisi kullan: `freq[x]++`.\n- **Harmonik & Winsorized Ortalama (Final):** `Array.Sort(a)` ile sırala; Winsorized'da uç değerleri komşu değerlerle değiştirip ortalamasını al; medyan için tekse `a[n/2]`, çiftse `(a[n/2 - 1] + a[n/2]) / 2.0`.\n\n**2. Referans Tipi Davranışı**\n`int[] b = a;` diziyi kopyalamaz, aynı bellek adresini paylaşır (`b[0] = 99` yapınca `a[0]` da değişir!). Gerçek kopya için döngüyle eleman eleman kopyala.",
+      "formulas": [
+        {
+          "name": "1D Dizi Tanımı & Boyutu",
+          "formula": "`int[] a = new int[n];` | Boyut: `a.Length` | Son: `a[a.Length - 1]`"
+        },
+        {
+          "name": "Harmonik Ortalama (Final)",
+          "formula": "$H = \\frac{n}{\\sum_{i=0}^{n-1} \\frac{1}{a_i}}$"
+        },
+        {
+          "name": "Medyan (Sıralı Dizi)",
+          "formula": "Tek $n$: `a[n/2]` | Çift $n$: `(a[n/2 - 1] + a[n/2]) / 2.0`"
+        },
+        {
+          "name": "Ortalama Üstü Yüzde",
+          "formula": "`double pct = 100.0 * count / a.Length;`"
+        }
+      ]
+    },
+    {
+      "topic": "W7: İki Boyutlu Diziler & Matrisler (2D Arrays)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Tanımlama:** `int[,] m = new int[satir, sutun];` (tek köşeli parantez içinde virgül!).\n• **Boyut Metotları:** Satır sayısı `m.GetLength(0)`, sütun sayısı `m.GetLength(1)`, toplam eleman sayısı `m.Length` (`satir * sutun`).\n• **Köşegen Şartları ($n \\times n$):** Ana köşegen `i == j`, ters (anti) köşegen `i + j == n - 1`, üst üçgen `i < j`, alt üçgen `i > j`.\n• **Özel Matrisler (Lab 7 & Final):** Skaler (`i==j` sabit $k$, diğer 0), Anti-identity (`i+j==n-1` ise 1), Bidiagonal (`i==j || j==i+1`), Conference (`i==j` 0, diğer $\\pm 1$), Redheffer (`j==0 || (j+1)%(i+1)==0`).\n• **Matris Kontrolü Flag Kuralı:** `bool ok = true;` başlat; kural bozulursa `ok = false;` yap (`else ok = true;` ASLA yazma!).",
+      "detailedSummary": "**1. Satır ve Sütun Toplamları**\n- **Satır toplamı:** Dış döngü `i` (satır), her `i` başında `int rowSum = 0;`, iç döngü `j` (sütun) boyunca `rowSum += m[i, j];`.\n- **Sütun toplamı:** Dış döngü `j` (sütun), her `j` başında `int colSum = 0;`, iç döngü `i` (satır) boyunca `colSum += m[i, j];`.\n\n**2. Özel Matris Doğrulama (Final Sınavının Gözdesi!)**\nFinalde mutlaka bir matrisin *Signature*, *Conference*, *Redheffer*, *Bidiagonal* veya *Unique* (tüm elemanları farklı) olup olmadığını kontrol eden kod yazma/boşluk doldurma sorusu gelir. Her zaman:\n1) `bool isValid = true;` ile başla.\n2) İç içe döngüde **kurala uymayan** tek bir hücre bulduğunda `isValid = false;` yap.\n3) Döngü sonunda `isValid` değerini kontrol et / döndür.",
+      "formulas": [
+        {
+          "name": "2D Matris Boyutları",
+          "formula": "Satır: `m.GetLength(0)` | Sütun: `m.GetLength(1)` | Toplam: `m.Length`"
+        },
+        {
+          "name": "Ana & Ters Köşegen Şartı",
+          "formula": "Ana: `i == j` | Ters (Anti): `i + j == n - 1`"
+        },
+        {
+          "name": "Üst Bidiagonal Matris Şartı",
+          "formula": "`i == j || j == i + 1` (diğer tüm hücreler `0`)"
+        },
+        {
+          "name": "Matris Transpozu",
+          "formula": "`T[j, i] = M[i, j]`"
+        }
+      ]
+    },
+    {
+      "topic": "W8: Prosedürler & Fonksiyonlar (void vs return)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Prosedür (`void`):** Değer döndürmez, ekrana yazdırır veya işlem yapar (`static void PrintArr(int[] a)`).\n• **Fonksiyon (`int`, `double`, `bool`, `string`):** Mutlaka her kod yolunda uygun tipte **`return`** etmelidir.\n• **Pass-by-Value vs Reference:** `int, double, bool, char, struct` kopyalanır (metot içi değişiklik `Main`'i etkilemez). **`array`** referanstır (eleman değişikliği `Main`'e yansır!).\n• **`ref` / `out`:** Değer tipini kalıcı değiştirmek için `ref` kullanılır (hem tanımda hem çağrıda yazılır).\n• **Scope (Kapsam):** Metot içinde tanımlanan yerel değişken dışarıdan görünmez.",
+      "detailedSummary": "**1. Metot İmzası ve Çağrımı**\n`Main` `static` olduğu için aynı sınıfta çağrılan tüm yardımcı metotlar da `static` olmalıdır. Çağrılırken argüman sayısı, sırası ve tipleri parametre listesiyle eşleşmelidir.\n\n**2. Değer Aktarımı Tuzağı (Sınav Çıktı Sorusu!)**\nBir `int x` metoda gönderilip metot içinde `x = x + 10;` yapılsa bile `Main`'deki `x` DEĞİŞMEZ. Ama `int[] arr` gönderilip `arr[0] = 99;` yapılırsa `Main`'deki `arr[0]` de `99` olur!\n\n**3. Lab 8 Klasikleri**\n- **DNA Tamamlayıcı:** `A ↔ T`, `G ↔ C` döndüren fonksiyon.\n- **Magic Number / Equal Halves:** Bir sayının veya dizinin özelliklerini `bool` döndüren fonksiyonla test etme.",
+      "formulas": [
+        {
+          "name": "Prosedür (void) Şablonu",
+          "formula": "`static void Isim(Tip p1, Tip p2) { /* işlem */ }`"
+        },
+        {
+          "name": "Fonksiyon (return) Şablonu",
+          "formula": "`static DonusTipi Isim(Tip p1) { return sonuc; }`"
+        },
+        {
+          "name": "Referansla Aktarım (ref)",
+          "formula": "`static void Swap(ref int a, ref int b)` → çağrı: `Swap(ref x, ref y);`"
+        }
+      ]
+    },
+    {
+      "topic": "W9: Karakterler & String İşlemleri",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Immutable (Değiştirilemez):** `s[0] = 'A';` DERLEME HATASI verir! Değişiklik için yeni string üretilir (`Substring`, `Replace`, `ToUpper`).\n• **`Substring(start, length)` Tuzağı:** 2. parametre bitiş indeksi DEĞİL, **karakter uzunluğudur**!\n• **Temel Metotlar:** `s.Length`, `s.Split(' ')` (`string[]` döner), `s.IndexOf(\"x\")` (yoksa `-1`), `s.Contains`, `s.StartsWith`, `s.EndsWith`, `s.Trim()`, `s.ToUpper()`.\n• **`char` & ASCII:** `'A' = 65`, `'a' = 97`, `'0' = 48`. Rakam karakterinden sayıya: `c - '0'`; büyük/küçük farkı `32`.\n• **`char` Yardımcıları:** `char.IsDigit(c)`, `char.IsLetter(c)`, `char.IsUpper(c)`.",
+      "detailedSummary": "**1. String Metotları İmzası ve Dönüşü**\n`s.ToUpper()` veya `s.Replace('a', 'e')` orijinal `s`'i değiştirmez; yeni bir `string` döndürür → `s = s.ToUpper();` şeklinde geri atama yapılmalıdır.\n- `\"program\".Substring(2, 3)` → 2. indeksten (`'o'`) başlayıp 3 karakter alır → `\"ogr\"`.\n- `\"program\".Substring(3)` → 3. indeksten sona kadar alır → `\"gram\"`.\n\n**2. Lab 9 Klasikleri**\n- **Kelime bölme & en uzun kelime:** `string[] words = line.Split(' ');` üzerinde `words[i].Length` karşılaştır.\n- **Her kelimeyi ters çevirme:** Her `w` kelimesi için `for (int j = w.Length - 1; j >= 0; j--) rev += w[j];`.\n- **Kimyasal formül kontrolü:** `s.EndsWith(\"OH\")` ile baz kontrolü.",
+      "formulas": [
+        {
+          "name": "Substring (Başlangıç + Uzunluk)",
+          "formula": "`s.Substring(startIndex, length)`"
+        },
+        {
+          "name": "Cümleyi Kelimelere Ayırma",
+          "formula": "`string[] kelimeler = cumle.Split(' ');`"
+        },
+        {
+          "name": "Karakter Rakam → Sayı (ASCII)",
+          "formula": "`int rakam = ch - '0';` (`'0'=48, 'A'=65, 'a'=97`)"
+        },
+        {
+          "name": "String Ters Çevirme Döngüsü",
+          "formula": "`for (int i = s.Length - 1; i >= 0; i--) rev += s[i];`"
+        }
+      ]
+    },
+    {
+      "topic": "W10: Yapılar (Structs & Nested Structs)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "3 dk",
+      "shortSummary": "• **Tanımlama Yeri:** `struct` mutlaka `Main` dışında (genellikle `class Program` içinde veya namespace düzeyinde) tanımlanır.\n• **Erişim Belirleyici:** Alanların dışarıdan okunabilmesi için **`public`** yazılmalıdır (`public double x, y;`).\n• **Değer Tipi (Value Type):** `p2 = p1;` tüm alanları kopyalar; `p2.x` değişince `p1.x` DEĞİŞMEZ.\n• **İç İçe Struct (Nested):** Bir struct içinde başka bir struct alanı olabilir (`Doctor` içinde `Address` ve `Date`: `doc.addr.city`).\n• **Struct Dizisi:** `Point[] pts = new Point[n];` → erişim `pts[i].x`.",
+      "detailedSummary": "**1. Neden Struct Kullanırız?**\nBir nesneye ait farklı tipteki verileri (ör. `Time`: `hour, min, sec` veya `Particle`: `mass, vx, vy, vz`) tek bir özel veri tipinde toplamak için kullanılır.\n\n**2. Lab 10 Sınav Klasikleri**\n- **`Time` farkı:** İki zamanı saniyeye çevirip farkını al (`total = h*3600 + m*60 + s`), sonra tekrar saat/dk/sn'ye böl.\n- **`Point` doğrusu ($y = mx + c$):** Eğim `m = (p2.y - p1.y) / (p2.x - p1.x)` ve `c = p1.y - m * p1.x`.\n- **`Vector3` vektörel çarpım:** `(a.y*b.z - a.z*b.y, a.z*b.x - a.x*b.z, a.x*b.y - a.y*b.x)`.\n- **`Particle` kinetik enerji:** $E_k = \\frac{1}{2}m(v_x^2 + v_y^2 + v_z^2)$.",
+      "formulas": [
+        {
+          "name": "Struct Tanımlama Kalıbı",
+          "formula": "`struct Point { public double x; public double y; }`"
+        },
+        {
+          "name": "Doğru Denklemi (Point Struct)",
+          "formula": "$m = \\frac{y_2-y_1}{x_2-x_1}, \\quad c = y_1 - m x_1$"
+        },
+        {
+          "name": "3B Vektörel Çarpım (Lab 10)",
+          "formula": "$\\vec{a}\\times\\vec{b} = (a_yb_z-a_zb_y,\\; a_zb_x-a_xb_z,\\; a_xb_y-a_yb_x)$"
+        },
+        {
+          "name": "Parçacık Kinetik Enerjisi (Lab 10)",
+          "formula": "$E_k = \\frac{1}{2}m(v_x^2 + v_y^2 + v_z^2)$"
+        }
+      ]
+    },
+    {
+      "topic": "W11–W12: Özyineleme (Recursion) & Dosya İşlemleri (System.IO)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Recursion 2 Altın Kuralı:** (1) Durma koşulu (**base case**) ve (2) Base case'e doğru küçülen **recursive adım**. Base case yoksa **`StackOverflowException`**!\n• **Klasik Rekürsifler (Lab 11):** Faktöriyel `n * Fact(n-1)`, Üs `x * Power(x, n-1)`, EBOB/GCD (Öklid): `GCD(b, a % b)` (`b == 0` ise `a`).\n• **Dosya Kütüphanesi:** En üste **`using System.IO;`** eklenmelidir.\n• **Okuma (`StreamReader`):** `File.OpenText(\"a.txt\")` → `while (!sr.EndOfStream) { string s = sr.ReadLine(); }` → **`sr.Close();`**.\n• **Yazma vs Ekleme (`StreamWriter`):** `File.CreateText` (varsa **sıfırlar!**) vs `File.AppendText` (sona ekler). `sw.Close()` unutulursa dosya boş kalabilir!",
+      "detailedSummary": "**1. Özyinelemeli Fonksiyon İzleme (Tracing)**\nSınavda çıktı tahmini sorulursa çağrı ağacını (call stack) aşağı doğru aç, base case'e ulaşınca değerleri yukarı doğru geri döndür:\n- `Power(2, 3) → 2 * Power(2, 2) → 2 * 2 * Power(2, 1) → 2 * 2 * 2 * 1 = 8`.\n- Öklid EBOB: `GCD(48, 18) → GCD(18, 12) → GCD(12, 6) → GCD(6, 0) → 6`.\n\n**2. Metin Dosyası Okuma ve Yazma (Lab 12)**\n- Okuma döngüsü koşulu `!sr.EndOfStream` (veya `(line = sr.ReadLine()) != null`).\n- Bir dosyayı ters sırada başka dosyaya yazmak için satırları önce diziye/listeye oku, sonra sondan başa `sw.WriteLine(...)` ile yaz ve her iki akışı da `Close()` et.\n\n**Sınav Tuzağı:** `File.CreateText` mevcut dosyanın içeriğini **siler**; üstüne eklemek için `File.AppendText` gerekir. `sw.Close()` çağrılmazsa tampon (buffer) diske yazılmayabilir!",
+      "formulas": [
+        {
+          "name": "Öklid EBOB / GCD (Rekürsif)",
+          "formula": "`GCD(a, 0) = a`, `GCD(a, b) = GCD(b, a % b)`"
+        },
+        {
+          "name": "Rekürsif Üs Alma",
+          "formula": "`Power(x, 0) = 1`, `Power(x, n) = x * Power(x, n - 1)`"
+        },
+        {
+          "name": "Dosya Okuma Kalıbı (System.IO)",
+          "formula": "`StreamReader sr = File.OpenText(\"f.txt\"); while (!sr.EndOfStream) { string s = sr.ReadLine(); } sr.Close();`"
+        },
+        {
+          "name": "Dosya Yazma / Ekleme Kalıbı",
+          "formula": "`StreamWriter sw = File.CreateText(\"f.txt\");` / `File.AppendText(\"f.txt\");` + `sw.Close();`"
+        }
+      ]
+    }
   ]
 }

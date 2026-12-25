@@ -544,6 +544,164 @@
       .modal { max-height: none; margin-bottom: 24px; }
     }
     .katex-display { overflow-x: auto; overflow-y: hidden; padding: 4px 0; }
+    .study-wrap { max-width: 1080px; margin: 0 auto; }
+    .study-wrap.commute-mode { max-width: 700px; }
+    .study-topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .seg-group {
+      display: inline-flex;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 3px;
+    }
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .seg-btn:hover { color: var(--text); border-color: transparent; }
+    .seg-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+    .study-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+      padding: 12px 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .study-controls select { flex: 1; min-width: 210px; }
+    .study-layout {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+    @media (max-width: 860px) { .study-layout { grid-template-columns: 1fr; } }
+    .study-wrap.commute-mode .study-layout { grid-template-columns: 1fr; }
+    .study-wrap.commute-mode .study-sidebar { display: none; }
+
+    .study-topic-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      max-height: 70vh;
+      overflow-y: auto;
+    }
+    .study-topic-item {
+      padding: 9px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      cursor: pointer;
+      font-size: 0.84rem;
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .study-topic-item:hover { border-color: var(--accent); }
+    .study-topic-item.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .study-body {
+      font-size: 0.98rem;
+      line-height: 1.75;
+    }
+    .study-body p, .study-body li { margin-bottom: 10px; }
+    .study-wrap.commute-mode .study-card {
+      padding: 24px 22px;
+      border-width: 1px;
+    }
+    .study-wrap.commute-mode .study-body {
+      font-size: 1.12rem;
+      line-height: 1.92;
+      letter-spacing: 0.01em;
+    }
+    .study-wrap.commute-mode .study-topic-title {
+      font-size: 1.35rem;
+    }
+    .formula-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    .formula-card {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 13px 16px;
+      border-radius: 10px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+    }
+    .formula-name {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--accent);
+      min-width: 170px;
+    }
+    .formula-expr {
+      font-size: 1.04rem;
+      color: var(--text);
+      overflow-x: auto;
+      max-width: 100%;
+    }
+    .study-wrap.commute-mode .formula-card {
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 18px 20px;
+      gap: 10px;
+    }
+    .study-wrap.commute-mode .formula-name { font-size: 1.02rem; }
+    .study-wrap.commute-mode .formula-expr { font-size: 1.22rem; width: 100%; }
+    .study-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .study-wrap.commute-mode .study-footer button {
+      padding: 12px 16px;
+      font-size: 0.96rem;
+      flex: 1;
+      justify-content: center;
+      min-width: 130px;
+    }
+    .commute-badge-on {
+      background: var(--green-soft) !important;
+      border-color: var(--green) !important;
+      color: var(--green) !important;
+    }
+
   </style>
 </head>
 <body>
@@ -553,6 +711,7 @@
       <span class="brand-badge">Klasik + Test</span>
     </div>
     <div class="topbar-actions">
+      <button id="btnTopStudy" class="btn-sm btn-green hidden" title="Konu Anlatımı ve Formüller">📖 Ders Anlatım</button>
       <button id="btnRefSheet" class="btn-sm hidden" title="Sabitler & Formül Kartı">📐 Sabitler &amp; Formüller</button>
       <button id="btnSchema" class="btn-sm" title="Yeni ders için JSON şeması">📋 JSON Şeması</button>
       <button id="btnExportBackup" class="btn-sm" title="Tüm dersleri ve ilerlemeyi yedekle">💾 Yedekle</button>
@@ -572,7 +731,7 @@
           <div class="card">
             <div class="card-title">
               <span>📚 Ders Paketleri</span>
-              <span id="courseCountBadge" class="badge">0</span>
+              <div style="display:flex;align-items:center;gap:6px;"><button type="button" id="btnSyncManifest" class="btn-sm hidden" title="GitHub'dan güncel dersleri çek">🔄</button><span id="courseCountBadge" class="badge">0</span></div>
             </div>
             <div id="courseList"></div>
             <label for="courseFileInput" class="dropzone" id="dropzone">
@@ -679,6 +838,7 @@
 
               <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
                 <button id="btnStartFiltered" class="btn-primary">▶ Seçili Sorularla Başla (<span id="filteredCount">0</span>)</button>
+                <button id="btnOpenStudy" class="btn-green hidden">📖 Ders Anlatım &amp; Formüller (<span id="studyTopicCount">0</span>)</button>
                 <button id="btnStartReview" class="btn-amber">🔁 Sadece Tekrar Havuzu (<span id="reviewBtnCount">0</span>)</button>
                 <button id="btnResetProgress" class="btn-sm" style="margin-left:auto;">Sıfırla</button>
               </div>
@@ -760,6 +920,59 @@
         </div>
       </div>
     </section>
+  
+    <section id="studyView" class="study-wrap hidden">
+      <div class="study-topbar">
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+          <button type="button" id="btnStudyBack">← Panele Dön</button>
+          <span id="studyCourseBadge" class="badge" style="border-color:var(--accent);color:var(--accent);"></span>
+          <span id="studyProgressBadge" class="badge">1 / 1</span>
+        </div>
+        <div class="seg-group" role="tablist">
+          <button type="button" class="seg-btn active" id="tabStudyNotes" data-studytab="notes">📖 Konu Anlatımı</button>
+          <button type="button" class="seg-btn" id="tabStudyFormulas" data-studytab="formulas">📐 Formüller (<span id="studyFormulaCount">0</span>)</button>
+        </div>
+      </div>
+
+      <div class="progress-bar"><div class="progress-fill" id="studyProgressFill"></div></div>
+
+      <div class="study-controls">
+        <select id="studyTopicSelect" aria-label="Konu Seç"></select>
+        <div class="seg-group" id="studyDepthGroup">
+          <button type="button" class="seg-btn active" id="btnDepthShort" data-depth="short">⚡ Çok Özet</button>
+          <button type="button" class="seg-btn" id="btnDepthDetailed" data-depth="detailed">📚 Az Özet</button>
+        </div>
+        <button type="button" id="btnCommuteToggle" class="btn-sm">🚌 Yolda Okuma: Kapalı</button>
+      </div>
+
+      <div class="study-layout">
+        <aside class="card study-sidebar">
+          <div class="card-title">📑 Konular</div>
+          <div id="studyTopicList" class="study-topic-list"></div>
+        </aside>
+
+        <div class="card study-card">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;margin-bottom:14px;">
+            <h2 id="studyTopicTitle" class="study-topic-title" style="margin:0;font-size:1.18rem;"></h2>
+            <span id="studyReadTime" class="badge"></span>
+          </div>
+
+          <div id="studyNotesPanel" class="study-body"></div>
+
+          <div id="studyFormulasPanel" class="hidden">
+            <div class="muted" style="margin-bottom:12px;font-size:0.82rem;">Sadece seçili dersin seçili konusuna ait formüller (<strong>İsim + Formül</strong>):</div>
+            <div id="studyFormulaList" class="formula-grid"></div>
+          </div>
+
+          <div class="study-footer">
+            <button type="button" id="btnStudyPrev">← Önceki Konu</button>
+            <button type="button" id="btnStudySolveTopic" class="btn-primary">🎯 Bu Konudan Soru Çöz</button>
+            <button type="button" id="btnStudyNext">Sonraki Konu →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <footer class="site-footer">
@@ -894,8 +1107,21 @@
       id: "ornek-ders",
       title: "Ders Adı (Örn: CHE 1115 Genel Kimya)",
       description: "Kapsam ve sınav formatı açıklaması",
+      contentVersion: 2,
       referenceSheet: [
         { title: "Sabitler", items: ["$R = 0.08206\\text{ L}\\cdot\\text{atm/mol}\\cdot\\text{K} = 8.314\\text{ J/mol}\\cdot\\text{K}$"] }
+      ],
+      studyNotes: [
+        {
+          topic: "Ch 11: Termokimya",
+          readTimeShort: "1 dk",
+          readTimeFull: "4 dk",
+          shortSummary: "• Çok özet madde 1...\n• Çok özet madde 2...",
+          detailedSummary: "**1. Kavram**\nDetaylı konu anlatımı...",
+          formulas: [
+            { name: "İç Enerji", formula: "$\\Delta E = q + w$" }
+          ]
+        }
       ],
       questions: [
         {
@@ -947,13 +1173,14 @@
             courses: parsed.courses || {},
             activeCourseId: parsed.activeCourseId || null,
             progress: parsed.progress || {},
-            selectedTopics: parsed.selectedTopics || {}
+            selectedTopics: parsed.selectedTopics || {},
+            studyPrefs: parsed.studyPrefs || { depth: "short", commute: false, tab: "notes", topicIdxByCourse: {} }
           };
         }
       } catch (e) {
         console.warn("localStorage okunamadı:", e);
       }
-      return { theme: "dark", courses: {}, activeCourseId: null, progress: {}, selectedTopics: {} };
+      return { theme: "dark", courses: {}, activeCourseId: null, progress: {}, selectedTopics: {}, studyPrefs: { depth: "short", commute: false, tab: "notes", topicIdxByCourse: {} } };
     }
 
     function saveState() {
@@ -1018,14 +1245,36 @@
       }
       const slugBase = String(jsonObj.title || "ders").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
       const id = jsonObj.id || (slugBase ? slugBase : ("ders-" + Date.now()));
-      if (opts.skipIfExists && state.courses[id]) {
+      const existing = state.courses[id];
+      if (opts.skipIfExists && existing) {
         return;
+      }
+      if (opts.syncFromManifest && existing) {
+        const remoteVer = Number(jsonObj.contentVersion || 1);
+        const localVer = Number(existing.contentVersion || 1);
+        const remoteNotesLen = Array.isArray(jsonObj.studyNotes) ? jsonObj.studyNotes.length : 0;
+        const localNotesLen = Array.isArray(existing.studyNotes) ? existing.studyNotes.length : 0;
+        if (remoteVer <= localVer && remoteNotesLen <= localNotesLen && jsonObj.questions.length === existing.questions.length) {
+          return;
+        }
       }
       const normalized = {
         id,
+        contentVersion: Number(jsonObj.contentVersion || 1),
         title: jsonObj.title || id,
         description: jsonObj.description || "",
         referenceSheet: Array.isArray(jsonObj.referenceSheet) ? jsonObj.referenceSheet : [],
+        studyNotes: Array.isArray(jsonObj.studyNotes) ? jsonObj.studyNotes.map(n => ({
+          topic: n.topic || "Genel",
+          readTimeShort: n.readTimeShort || "1 dk",
+          readTimeFull: n.readTimeFull || "3 dk",
+          shortSummary: n.shortSummary || "",
+          detailedSummary: n.detailedSummary || "",
+          formulas: Array.isArray(n.formulas) ? n.formulas.map(f => ({
+            name: f.name || "",
+            formula: f.formula || ""
+          })) : []
+        })) : [],
         questions: jsonObj.questions.map((q, idx) => ({
           id: q.id || `q${idx + 1}`,
           type: q.type === "classic" ? "classic" : "mcq",
@@ -1098,6 +1347,7 @@
       document.getElementById("dashboardView").classList.remove("hidden");
       document.getElementById("quizView").classList.add("hidden");
       document.getElementById("summaryView").classList.add("hidden");
+      document.getElementById("studyView").classList.add("hidden");
       clearInterval(timerInterval);
 
       const courseIds = Object.keys(state.courses);
@@ -1129,10 +1379,14 @@
 
       const active = state.activeCourseId ? state.courses[state.activeCourseId] : null;
       const btnRef = document.getElementById("btnRefSheet");
+      const btnTopStudy = document.getElementById("btnTopStudy");
+      const btnOpenStudy = document.getElementById("btnOpenStudy");
       if (!active) {
         document.getElementById("emptyState").classList.remove("hidden");
         document.getElementById("activeCoursePanel").classList.add("hidden");
         btnRef.classList.add("hidden");
+        btnTopStudy.classList.add("hidden");
+        btnOpenStudy.classList.add("hidden");
         return;
       }
 
@@ -1140,6 +1394,13 @@
       document.getElementById("activeCoursePanel").classList.remove("hidden");
       if (active.referenceSheet && active.referenceSheet.length > 0) btnRef.classList.remove("hidden");
       else btnRef.classList.add("hidden");
+
+      const hasStudy = Array.isArray(active.studyNotes) && active.studyNotes.length > 0;
+      btnTopStudy.classList.toggle("hidden", !hasStudy);
+      btnOpenStudy.classList.toggle("hidden", !hasStudy);
+      if (hasStudy) {
+        document.getElementById("studyTopicCount").textContent = active.studyNotes.length + " konu";
+      }
 
       document.getElementById("activeCourseTitle").textContent = active.title;
       document.getElementById("activeCourseDesc").textContent = active.description;
@@ -1223,6 +1484,7 @@
       };
       document.getElementById("dashboardView").classList.add("hidden");
       document.getElementById("summaryView").classList.add("hidden");
+      document.getElementById("studyView").classList.add("hidden");
       document.getElementById("quizView").classList.remove("hidden");
 
       clearInterval(timerInterval);
@@ -1887,33 +2149,237 @@
       launchSession(pool, mode, pool[0] ? pool[0]._courseId : state.activeCourseId, true);
     };
 
-    async function autoLoadCourseManifest() {
+    function ensureStudyPrefs() {
+      if (!state.studyPrefs) {
+        state.studyPrefs = { depth: "short", commute: false, tab: "notes", topicIdxByCourse: {} };
+      }
+      if (!state.studyPrefs.topicIdxByCourse) state.studyPrefs.topicIdxByCourse = {};
+      return state.studyPrefs;
+    }
+
+    function openStudyView() {
+      const course = state.activeCourseId ? state.courses[state.activeCourseId] : null;
+      if (!course || !Array.isArray(course.studyNotes) || course.studyNotes.length === 0) {
+        showToast("Bu ders paketinde henüz ders anlatımı bulunmuyor.");
+        return;
+      }
+      clearInterval(timerInterval);
+      document.getElementById("dashboardView").classList.add("hidden");
+      document.getElementById("quizView").classList.add("hidden");
+      document.getElementById("summaryView").classList.add("hidden");
+      document.getElementById("studyView").classList.remove("hidden");
+      renderStudyView();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function renderStudyView() {
+      const course = state.activeCourseId ? state.courses[state.activeCourseId] : null;
+      if (!course || !Array.isArray(course.studyNotes) || !course.studyNotes.length) {
+        renderDashboard();
+        return;
+      }
+      const prefs = ensureStudyPrefs();
+      const notes = course.studyNotes;
+      let idx = Number(prefs.topicIdxByCourse[course.id] || 0);
+      if (idx < 0 || idx >= notes.length) idx = 0;
+      prefs.topicIdxByCourse[course.id] = idx;
+      const item = notes[idx];
+
+      const wrap = document.getElementById("studyView");
+      wrap.classList.toggle("commute-mode", Boolean(prefs.commute));
+
+      document.getElementById("studyCourseBadge").textContent = course.title.split("(")[0].trim();
+      document.getElementById("studyProgressBadge").textContent = `${idx + 1} / ${notes.length}`;
+      document.getElementById("studyProgressFill").style.width = `${((idx + 1) / notes.length) * 100}%`;
+
+      const formulaCount = Array.isArray(item.formulas) ? item.formulas.length : 0;
+      document.getElementById("studyFormulaCount").textContent = formulaCount;
+
+      document.getElementById("tabStudyNotes").classList.toggle("active", prefs.tab === "notes");
+      document.getElementById("tabStudyFormulas").classList.toggle("active", prefs.tab === "formulas");
+      document.getElementById("studyDepthGroup").classList.toggle("hidden", prefs.tab !== "notes");
+      document.getElementById("btnDepthShort").classList.toggle("active", prefs.depth === "short");
+      document.getElementById("btnDepthDetailed").classList.toggle("active", prefs.depth === "detailed");
+
+      const commBtn = document.getElementById("btnCommuteToggle");
+      commBtn.textContent = prefs.commute ? "🚌 Yolda Okuma: AÇIK" : "🚌 Yolda Okuma: Kapalı";
+      commBtn.classList.toggle("commute-badge-on", Boolean(prefs.commute));
+
+      const sel = document.getElementById("studyTopicSelect");
+      sel.innerHTML = notes.map((n, i) => `<option value="${i}" ${i === idx ? "selected" : ""}>${i + 1}. ${escapeHtml(n.topic)}</option>`).join("");
+
+      const listEl = document.getElementById("studyTopicList");
+      listEl.innerHTML = "";
+      notes.forEach((n, i) => {
+        const div = document.createElement("div");
+        div.className = "study-topic-item" + (i === idx ? " active" : "");
+        const fLen = Array.isArray(n.formulas) ? n.formulas.length : 0;
+        div.innerHTML = `<span>${escapeHtml(n.topic)}</span><span class="badge">${fLen} 📐</span>`;
+        div.onclick = () => {
+          prefs.topicIdxByCourse[course.id] = i;
+          saveState();
+          renderStudyView();
+        };
+        listEl.appendChild(div);
+      });
+
+      document.getElementById("studyTopicTitle").textContent = item.topic;
+      const readTime = prefs.tab === "formulas"
+        ? `${formulaCount} formül`
+        : (prefs.depth === "short" ? `⚡ Çok Özet • ~${item.readTimeShort || "1 dk"}` : `📚 Az Özet • ~${item.readTimeFull || "3 dk"}`);
+      document.getElementById("studyReadTime").textContent = readTime;
+
+      const notesPanel = document.getElementById("studyNotesPanel");
+      const formulasPanel = document.getElementById("studyFormulasPanel");
+
+      if (prefs.tab === "notes") {
+        notesPanel.classList.remove("hidden");
+        formulasPanel.classList.add("hidden");
+        const content = prefs.depth === "short" ? item.shortSummary : item.detailedSummary;
+        notesPanel.innerHTML = formatRichText(content || "Bu konu için özet henüz eklenmemiş.");
+      } else {
+        notesPanel.classList.add("hidden");
+        formulasPanel.classList.remove("hidden");
+        const fList = document.getElementById("studyFormulaList");
+        if (!formulaCount) {
+          fList.innerHTML = `<div class="muted">Bu konu için kayıtlı formül yok.</div>`;
+        } else {
+          fList.innerHTML = item.formulas.map(f => `
+            <div class="formula-card">
+              <div class="formula-name">${escapeHtml(f.name)}</div>
+              <div class="formula-expr">${formatRichText(f.formula)}</div>
+            </div>
+          `).join("");
+        }
+      }
+
+      document.getElementById("btnStudyPrev").disabled = idx === 0;
+      document.getElementById("btnStudyNext").disabled = idx === notes.length - 1;
+      const topicQCount = course.questions.filter(q => q.topic === item.topic).length;
+      const solveBtn = document.getElementById("btnStudySolveTopic");
+      solveBtn.textContent = `🎯 Bu Konudan Soru Çöz (${topicQCount})`;
+      solveBtn.disabled = topicQCount === 0;
+
+      renderMath(wrap);
+    }
+
+    document.getElementById("btnTopStudy").onclick = openStudyView;
+    document.getElementById("btnOpenStudy").onclick = openStudyView;
+    document.getElementById("btnStudyBack").onclick = renderDashboard;
+
+    document.getElementById("studyTopicSelect").onchange = e => {
+      const prefs = ensureStudyPrefs();
+      prefs.topicIdxByCourse[state.activeCourseId] = parseInt(e.target.value, 10) || 0;
+      saveState();
+      renderStudyView();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+
+    document.querySelectorAll("[data-studytab]").forEach(btn => {
+      btn.onclick = () => {
+        const prefs = ensureStudyPrefs();
+        prefs.tab = btn.dataset.studytab;
+        saveState();
+        renderStudyView();
+      };
+    });
+
+    document.querySelectorAll("[data-depth]").forEach(btn => {
+      btn.onclick = () => {
+        const prefs = ensureStudyPrefs();
+        prefs.depth = btn.dataset.depth;
+        saveState();
+        renderStudyView();
+      };
+    });
+
+    document.getElementById("btnCommuteToggle").onclick = () => {
+      const prefs = ensureStudyPrefs();
+      prefs.commute = !prefs.commute;
+      saveState();
+      renderStudyView();
+      showToast(prefs.commute ? "Yolda Okuma Modu açıldı." : "Standart okuma görünümüne geçildi.");
+    };
+
+    document.getElementById("btnStudyPrev").onclick = () => {
+      const prefs = ensureStudyPrefs();
+      const cur = Number(prefs.topicIdxByCourse[state.activeCourseId] || 0);
+      if (cur > 0) {
+        prefs.topicIdxByCourse[state.activeCourseId] = cur - 1;
+        saveState();
+        renderStudyView();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    };
+
+    document.getElementById("btnStudyNext").onclick = () => {
+      const course = state.courses[state.activeCourseId];
+      if (!course || !course.studyNotes) return;
+      const prefs = ensureStudyPrefs();
+      const cur = Number(prefs.topicIdxByCourse[state.activeCourseId] || 0);
+      if (cur < course.studyNotes.length - 1) {
+        prefs.topicIdxByCourse[state.activeCourseId] = cur + 1;
+        saveState();
+        renderStudyView();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    };
+
+    document.getElementById("btnStudySolveTopic").onclick = () => {
+      const course = state.courses[state.activeCourseId];
+      if (!course || !course.studyNotes) return;
+      const prefs = ensureStudyPrefs();
+      const cur = Number(prefs.topicIdxByCourse[course.id] || 0);
+      const item = course.studyNotes[cur];
+      if (!item) return;
+      const qs = course.questions
+        .filter(q => q.topic === item.topic)
+        .map(q => Object.assign({}, q, { _courseId: course.id, _courseTitle: course.title }));
+      launchSession(qs, document.getElementById("studyMode").value, course.id, false);
+    };
+
+    async function autoLoadCourseManifest(manual) {
       if (!location.protocol.startsWith("http")) return;
+      const syncBtn = document.getElementById("btnSyncManifest");
+      if (syncBtn) syncBtn.classList.remove("hidden");
       try {
-        const res = await fetch("./dersler.json", { cache: "no-cache" });
+        const bust = "?t=" + Date.now();
+        const res = await fetch("./dersler.json" + bust, { cache: "no-cache" });
         if (!res.ok) return;
         const files = await res.json();
         if (!Array.isArray(files)) return;
-        let loaded = 0;
+        let changed = 0;
         for (const fname of files) {
           try {
-            const r = await fetch("./" + fname, { cache: "no-cache" });
+            const r = await fetch("./" + fname + bust, { cache: "no-cache" });
             if (!r.ok) continue;
             const data = await r.json();
-            const before = Object.keys(state.courses).length;
-            validateAndImportCourse(data, { silent: true, skipIfExists: true, keepActive: true });
-            if (Object.keys(state.courses).length > before) loaded++;
+            const prev = state.courses[data.id];
+            const prevVer = prev ? Number(prev.contentVersion || 1) : 0;
+            const prevNotes = prev && Array.isArray(prev.studyNotes) ? prev.studyNotes.length : 0;
+            const prevQ = prev ? prev.questions.length : 0;
+            validateAndImportCourse(data, { silent: true, syncFromManifest: true, keepActive: true });
+            const after = state.courses[data.id];
+            if (!prev || (after && (Number(after.contentVersion || 1) > prevVer || (after.studyNotes || []).length > prevNotes || after.questions.length !== prevQ))) {
+              changed++;
+            }
           } catch (_) {}
         }
-        if (loaded > 0) {
-          showToast(`${loaded} ders paketi otomatik yüklendi.`);
+        if (changed > 0) {
+          showToast(`${changed} ders paketi güncellendi / yüklendi.`);
+        } else if (manual) {
+          showToast("Tüm ders paketleri zaten güncel.");
         }
-      } catch (_) {}
+      } catch (_) {
+        if (manual) showToast("Güncelleme kontrol edilemedi.");
+      }
     }
+
+    document.getElementById("btnSyncManifest").onclick = () => autoLoadCourseManifest(true);
 
     document.body.classList.toggle("light", state.theme === "light");
     renderDashboard();
-    autoLoadCourseManifest();
+    autoLoadCourseManifest(false);
   </script>
 </body>
 </html>
