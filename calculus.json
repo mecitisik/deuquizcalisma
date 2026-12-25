@@ -1,0 +1,1490 @@
+{
+  "id": "mat1001-calculus-1",
+  "title": "MAT 1001 — Calculus I (W1–W13 | Klasik Sınav Paketi)",
+  "description": "Calculus klasöründeki 11 haftalık PDF sunumundan üretilmiş 70 soruluk kapsamlı Calculus I havuzu. Türev kuralları, bağlı oranlar, L'Hospital, optimizasyon, FTC, tüm integral teknikleri ve alan/hacim uygulamalarını puanlama rubrikleri ve 3 SVG diyagramla kapsar.",
+  "referenceSheet": [
+    {
+      "title": "Temel Türev Kuralları (W5)",
+      "items": [
+        "Çarpım / Bölüm: $(fg)' = f'g + fg'$, $\\left(\\frac{f}{g}\\right)' = \\frac{f'g - fg'}{g^2}$, Zincir: $(f(g(x)))' = f'(g(x))g'(x)$",
+        "Üstel & Log: $(e^x)' = e^x$, $(a^x)' = a^x \\ln a$, $(\\ln|x|)' = \\frac{1}{x}$, $(\\log_a x)' = \\frac{1}{x \\ln a}$",
+        "Trigonometrik: $(\\sin x)'=\\cos x$, $(\\cos x)'=-\\sin x$, $(\\tan x)'=\\sec^2 x$, $(\\sec x)'=\\sec x\\tan x$",
+        "Ters Trig: $(\\arcsin x)' = \\frac{1}{\\sqrt{1-x^2}}$, $(\\arctan x)' = \\frac{1}{1+x^2}$"
+      ]
+    },
+    {
+      "title": "L'Hospital & Kritik Limitler (W3, W4, W8)",
+      "items": [
+        "$\\lim_{x\\to 0}\\frac{\\sin x}{x} = 1$, $\\lim_{x\\to 0}\\frac{1-\\cos x}{x} = 0$, $\\lim_{x\\to 0}(1+x)^{1/x} = \\lim_{n\\to\\infty}\\left(1+\\frac{1}{n}\\right)^n = e$",
+        "L'Hospital doğrudan yalnızca $\\frac{0}{0}$ ve $\\frac{\\infty}{\\infty}$ için uygulanır! ($0\\cdot\\infty, \\infty-\\infty, 1^\\infty, 0^0, \\infty^0$ önce bu forma dönüştürülür.)"
+      ]
+    },
+    {
+      "title": "İntegral Teknikleri & Uygulamaları (W9–W13)",
+      "items": [
+        "FTC-1: $\\frac{d}{dx}\\int_a^{g(x)} f(t)\\,dt = f(g(x))\\cdot g'(x)$ | FTC-2: $\\int_a^b f(x)\\,dx = F(b)-F(a)$",
+        "Kısmi İntegrasyon: $\\int u\\,dv = uv - \\int v\\,du$ (LIATE: Log, Inverse trig, Algebraic, Trig, Exponential)",
+        "Yarım Açı: $\\sin^2 x = \\frac{1-\\cos 2x}{2}$, $\\cos^2 x = \\frac{1+\\cos 2x}{2}$",
+        "Trig Dönüşüm: $\\sqrt{a^2-x^2} \\to x=a\\sin\\theta$; $\\sqrt{a^2+x^2} \\to x=a\\tan\\theta$; $\\sqrt{x^2-a^2} \\to x=a\\sec\\theta$",
+        "Hacim (Disk / Washer): $V = \\pi \\int_a^b \\left([R_{\\text{dış}}(x)]^2 - [r_{\\text{iç}}(x)]^2\\right)\\,dx$"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "w1_q1",
+      "type": "classic",
+      "topic": "W1–W2: Fonksiyonlar, Ters & Logaritma",
+      "tags": [
+        "W1",
+        "Tanım Kümesi",
+        "Bileşke"
+      ],
+      "difficulty": "orta",
+      "prompt": "$f(x) = \\sqrt{4 - x^2}$ ve $g(x) = \\ln(x - 1)$ fonksiyonları veriliyor.\na) $(f + g)(x)$ fonksiyonunun en geniş **tanım kümesini** bulun.\nb) $(g \\circ f)(x)$ bileşke fonksiyonunu yazın ve tanım kümesini belirleyin.",
+      "hint": "a) İki tanım kümesinin kesişimi ($D_f \\cap D_g$). b) Hem $x \\in D_f$ hem de $f(x) > 1$ şartı sağlanmalıdır!",
+      "solution": "**a)** $D_f$: $4 - x^2 \\ge 0 \\implies [-2, 2]$. $D_g$: $x - 1 > 0 \\implies (1, \\infty)$.\nKesişim: $D_{f+g} = \\mathbf{(1, 2]}$.\n\n**b)** $(g \\circ f)(x) = \\ln(\\sqrt{4 - x^2} - 1)$.\nŞart: $\\sqrt{4 - x^2} - 1 > 0 \\implies \\sqrt{4 - x^2} > 1 \\implies 4 - x^2 > 1 \\implies x^2 < 3 \\implies \\mathbf{(-\\sqrt{3}, \\sqrt{3})}$.",
+      "rubric": [
+        "D_f=[-2,2], D_g=(1,∞) ve kesişim (1,2] (+5 puan)",
+        "√(4-x²)>1 eşitsizliği ile (-√3, √3) (+5 puan)"
+      ],
+      "trap": "$\\ln(u)$ için $u \\ge 0$ yazmak hatadır — logaritmanın içi **kesin pozitif ($u > 0$)** olmalıdır!"
+    },
+    {
+      "id": "w2_q1",
+      "type": "classic",
+      "topic": "W1–W2: Fonksiyonlar, Ters & Logaritma",
+      "tags": [
+        "W2",
+        "Ters Fonksiyon",
+        "Birebir"
+      ],
+      "difficulty": "orta",
+      "prompt": "$f(x) = \\frac{2x + 1}{x - 3}$ ($x \\neq 3$) fonksiyonunun tersini ($f^{-1}(x)$) bulun ve $f^{-1}$'in tanım kümesi ile değer kümesini belirtin.",
+      "hint": "$y = \\frac{2x+1}{x-3}$ denkleminde $x$'i yalnız bırak, sonra $x$ ile $y$'yi yer değiştir.",
+      "solution": "$y(x - 3) = 2x + 1 \\implies xy - 2x = 3y + 1 \\implies x(y - 2) = 3y + 1 \\implies x = \\frac{3y + 1}{y - 2}$.\n- **$f^{-1}(x) = \\frac{3x + 1}{x - 2}$**\n- $D_{f^{-1}} = \\mathbb{R} \\setminus \\{2\\}$ (eski $f$'nin görüntü kümesi)\n- $R_{f^{-1}} = \\mathbb{R} \\setminus \\{3\\}$ (eski $f$'nin tanım kümesi).",
+      "rubric": [
+        "Doğru ters fonksiyon (3x+1)/(x-2) (+6 puan)",
+        "Tanım ve değer kümeleri (+4 puan)"
+      ],
+      "trap": "Ters fonksiyonun tanım kümesini $x \\neq 3$ yazmak!"
+    },
+    {
+      "id": "w2_q2",
+      "type": "classic",
+      "topic": "W1–W2: Fonksiyonlar, Ters & Logaritma",
+      "tags": [
+        "W2",
+        "Üstel & Logaritmik Denklem"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki iki denklemi gerçek sayılarda çözün:\na) $e^{2x} - 3e^x + 2 = 0$\nb) $\\ln(x + 2) + \\ln(x - 1) = \\ln 4$",
+      "hint": "a) $u = e^x$ dönüşümü yap. b) Bulduğun kökleri mutlaka orijinal logaritmanın tanım kümesinde ($x > 1$) kontrol et!",
+      "solution": "**a)** $u = e^x$: $u^2 - 3u + 2 = (u - 1)(u - 2) = 0 \\implies e^x = 1$ veya $e^x = 2 \\implies \\mathbf{x = 0}$ veya $\\mathbf{x = \\ln 2}$.\n**b)** $(x + 2)(x - 1) = 4 \\implies x^2 + x - 6 = (x + 3)(x - 2) = 0 \\implies x = -3$ veya $x = 2$.\nTanım kümesi $x > 1$ olduğundan $x = -3$ **yalancı köktür (elenir)**! Tek çözüm: **$\\mathbf{x = 2}$**.",
+      "rubric": [
+        "x=0 ve x=ln2 (+5 puan)",
+        "x=-3 kökünü eleyip yalnızca x=2 alma (+5 puan)"
+      ],
+      "trap": "Logaritma denkleminde $x = -3$ kökünü tanım kümesine koymadan çözüm kümesine dahil etmek!"
+    },
+    {
+      "id": "w2_q3",
+      "type": "mcq",
+      "topic": "W1–W2: Fonksiyonlar, Ters & Logaritma",
+      "tags": [
+        "W2",
+        "Ters Trigonometrik"
+      ],
+      "difficulty": "orta",
+      "prompt": "$\\cos(\\arcsin(3/5))$ ifadesinin tam değeri nedir?",
+      "options": [
+        "$3/4$",
+        "$4/5$",
+        "$-4/5$",
+        "$5/4$"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Bu $\\tan\\theta$ değeridir.",
+        "$\\theta = \\arcsin(3/5) \\in [-\\pi/2, \\pi/2]$ (1. bölge); $3-4-5$ dik üçgeninde $\\cos\\theta = 4/5$.",
+        "$\\arcsin$'in değer kümesi $[-\\pi/2, \\pi/2]$ olduğundan $\\cos\\theta \\ge 0$ olmak zorundadır.",
+        "Kosinüs $1$'den büyük olamaz."
+      ],
+      "solution": "$\\theta = \\arcsin(3/5)$ için $\\sin\\theta = 3/5$ ve $\\theta \\in (0, \\pi/2) \\implies \\cos\\theta = \\sqrt{1 - (3/5)^2} = \\mathbf{4/5}$.",
+      "trap": "$\\pm 4/5$ yazmak — $\\arcsin$ daima $[-\\pi/2, \\pi/2]$ aralığında olduğu için kosinüs asla negatif olamaz."
+    },
+    {
+      "id": "w1_q2",
+      "type": "mcq",
+      "topic": "W1–W2: Fonksiyonlar, Ters & Logaritma",
+      "tags": [
+        "W1",
+        "Mutlak Değer",
+        "Eşitsizlik"
+      ],
+      "difficulty": "temel",
+      "prompt": "$|2x - 5| < 3$ eşitsizliğinin çözüm aralığı hangisidir?",
+      "options": [
+        "$(1, 4)$",
+        "$[-1, 4]$",
+        "$(-\\infty, 1) \\cup (4, \\infty)$",
+        "$(1, 8)$"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "$-3 < 2x - 5 < 3 \\implies 2 < 2x < 8 \\implies 1 < x < 4$.",
+        "Kesin eşitsizlikte ($<$) uç noktalar dahil değildir ve alt sınır $1$'dir.",
+        "Bu $|2x-5| > 3$ eşitsizliğinin çözümüdür.",
+        "2'ye bölme unutulmuş."
+      ],
+      "solution": "$-3 < 2x - 5 < 3 \\implies 1 < x < 4$, yani $(1, 4)$.",
+      "trap": "Uç noktaları köşeli parantezle dahil etmek."
+    },
+    {
+      "id": "w3_q1",
+      "type": "classic",
+      "topic": "W3–W4: Limit, Süreklilik & Türev Tanımı",
+      "tags": [
+        "W3",
+        "Limit",
+        "Eşlenik"
+      ],
+      "difficulty": "orta",
+      "prompt": "L'Hospital kuralını **kullanmadan** aşağıdaki limitleri cebirsel olarak hesaplayın:\na) $\\lim_{x \\to 4} \\frac{\\sqrt{x} - 2}{x - 4}$\nb) $\\lim_{x \\to 0} \\frac{\\sin(5x)}{\\tan(3x)}$",
+      "hint": "a) Pay ve paydayı $(\\sqrt{x}+2)$ ile çarp. b) $\\tan(3x) = \\frac{\\sin(3x)}{\\cos(3x)}$ yaz ve $\\lim_{u\\to 0}\\frac{\\sin u}{u} = 1$ kullan.",
+      "solution": "**a)** $\\lim_{x\\to 4}\\frac{(\\sqrt{x}-2)(\\sqrt{x}+2)}{(x-4)(\\sqrt{x}+2)} = \\lim_{x\\to 4}\\frac{1}{\\sqrt{x}+2} = \\mathbf{\\frac{1}{4}}$.\n**b)** $\\lim_{x\\to 0} \\frac{\\sin(5x)}{5x} \\cdot \\frac{3x}{\\sin(3x)} \\cdot \\frac{5}{3}\\cos(3x) = 1 \\cdot 1 \\cdot \\frac{5}{3} \\cdot 1 = \\mathbf{\\frac{5}{3}}$.",
+      "rubric": [
+        "Eşlenik çarpanla 1/4 (+5 puan)",
+        "Temel trig limiti ile 5/3 (+5 puan)"
+      ],
+      "trap": "$0/0$ belirsizliğini görünce 'limit yoktur' demek."
+    },
+    {
+      "id": "w3_q2",
+      "type": "classic",
+      "topic": "W3–W4: Limit, Süreklilik & Türev Tanımı",
+      "tags": [
+        "W3",
+        "Süreklilik",
+        "Parçalı Fonksiyon"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki parçalı fonksiyonun tüm $\\mathbb{R}$'de **sürekli** olması için $a$ ve $b$ sabitlerini bulun:\n$$f(x) = \\begin{cases} x^2 + 1, & x < 1 \\\\ ax + b, & 1 \\le x \\le 3 \\\\ 2x - 1, & x > 3 \\end{cases}$$",
+      "hint": "$x=1$ ve $x=3$ kritik noktalarında sağ limit = sol limit = fonksiyon değeri şartlarını yaz!",
+      "solution": "- **$x = 1$:** $\\lim_{x\\to 1^-} f(x) = 1^2 + 1 = 2$, $f(1) = a + b \\implies a + b = 2$.\n- **$x = 3$:** $\\lim_{x\\to 3^+} f(x) = 2(3) - 1 = 5$, $f(3) = 3a + b \\implies 3a + b = 5$.\n- İkinci denklemden birinciyi çıkar: $2a = 3 \\implies \\mathbf{a = \\frac{3}{2}}$, $\\mathbf{b = \\frac{1}{2}}$.",
+      "rubric": [
+        "x=1 için a+b=2 (+3 puan)",
+        "x=3 için 3a+b=5 (+3 puan)",
+        "a=3/2 ve b=1/2 (+4 puan)"
+      ],
+      "trap": "Sadece bir noktada sürekliliği kontrol etmek."
+    },
+    {
+      "id": "w3_q3",
+      "type": "classic",
+      "topic": "W3–W4: Limit, Süreklilik & Türev Tanımı",
+      "tags": [
+        "W3",
+        "Ara Değer Teoremi (IVT)",
+        "İspat"
+      ],
+      "difficulty": "orta",
+      "prompt": "**Ara Değer Teoremi (Intermediate Value Theorem — IVT)** kullanarak $4x^3 - 6x^2 + 3x - 2 = 0$ denkleminin $(1, 2)$ aralığında en az bir gerçek kökü olduğunu gösterin.",
+      "hint": "Slayttaki birebir örnek! Önce $f(x)$'in $[1,2]$'de **sürekli** olduğunu belirt (polinom), sonra $f(1)$ ve $f(2)$ işaretlerini karşılaştır!",
+      "solution": "1. $f(x) = 4x^3 - 6x^2 + 3x - 2$ bir polinom olduğundan $[1, 2]$ kapalı aralığında **süreklidir**.\n2. Uç nokta değerleri:\n- $f(1) = 4 - 6 + 3 - 2 = -1 < 0$\n- $f(2) = 32 - 24 + 6 - 2 = 12 > 0$\n3. $f(1) < 0 < f(2)$ olduğundan **Ara Değer Teoremi** gereği $f(c) = 0$ sağlayan en az bir $c \\in (1, 2)$ vardır.",
+      "rubric": [
+        "f(x)'in [1,2]'de sürekli olduğunu açıkça yazma (+4 puan)",
+        "f(1)=-1<0 ve f(2)=12>0 hesabı (+3 puan)",
+        "IVT sonucu (+3 puan)"
+      ],
+      "trap": "Süreklilik hipotezini yazmadan doğrudan $f(1)<0<f(2)$ deyip geçmek klasik sınavda puan kırdırır!"
+    },
+    {
+      "id": "w3_q4",
+      "type": "classic",
+      "topic": "W3–W4: Limit, Süreklilik & Türev Tanımı",
+      "tags": [
+        "W3",
+        "Sıkıştırma Teoremi"
+      ],
+      "difficulty": "orta",
+      "prompt": "**Sıkıştırma Teoremi (Squeeze Theorem)** kullanarak $\\lim_{x \\to 0} x^2 \\sin\\left(\\frac{1}{x}\\right) = 0$ olduğunu kanıtlayın.",
+      "hint": "$-1 \\le \\sin(1/x) \\le 1$ eşitsizliğini $x^2 \\ge 0$ ile çarp!",
+      "solution": "$x \\neq 0$ için $-1 \\le \\sin(1/x) \\le 1$. Her tarafı $x^2 > 0$ ile çarpalım:\n$$-x^2 \\le x^2 \\sin\\left(\\frac{1}{x}\\right) \\le x^2$$\n$\\lim_{x\\to 0}(-x^2) = 0$ ve $\\lim_{x\\to 0}(x^2) = 0$ olduğundan **Sıkıştırma Teoremi** gereği $\\lim_{x\\to 0} x^2 \\sin(1/x) = \\mathbf{0}$.",
+      "rubric": [
+        "-1 ≤ sin(1/x) ≤ 1 (+3 puan)",
+        "x² ≥ 0 ile çarpma (+4 puan)",
+        "Her iki sınırın limiti 0 -> sonuç 0 (+3 puan)"
+      ],
+      "trap": "$\\lim_{x\\to 0}\\sin(1/x)$ mevcut olmadığı için limit çarpım kuralı $\\lim x^2 \\cdot \\lim \\sin(1/x)$ UYGULANAMAZ!"
+    },
+    {
+      "id": "w4_q1",
+      "type": "classic",
+      "topic": "W3–W4: Limit, Süreklilik & Türev Tanımı",
+      "tags": [
+        "W4",
+        "Sonsuzda Limit",
+        "Yatay Asimptot"
+      ],
+      "difficulty": "zor",
+      "prompt": "Aşağıdaki iki limiti hesaplayarak $f(x) = \\frac{\\sqrt{9x^2 + 2x}}{4x - 5}$ fonksiyonunun tüm **yatay asimptotlarını** bulun:\na) $\\lim_{x \\to +\\infty} f(x)$   b) $\\lim_{x \\to -\\infty} f(x)$",
+      "hint": "DİKKAT! $\\sqrt{x^2} = |x|$'tir! $x \\to +\\infty$ iken $|x| = x$, ama $x \\to -\\infty$ iken $|x| = -x$!",
+      "solution": "Pay ve paydayı $x$'e bölelim ($\\sqrt{x^2} = |x|$):\n- **$x \\to +\\infty$ ($x > 0 \\implies |x| = x$):**\n$$\\lim_{x\\to +\\infty} \\frac{\\sqrt{9 + 2/x}}{4 - 5/x} = \\mathbf{\\frac{3}{4}}$$\n- **$x \\to -\\infty$ ($x < 0 \\implies \\sqrt{x^2} = -x$):**\n$$\\lim_{x\\to -\\infty} \\frac{-\\sqrt{9 + 2/x}}{4 - 5/x} = \\mathbf{-\\frac{3}{4}}$$\n**Yatay asimptotlar:** $y = \\frac{3}{4}$ ve $y = -\\frac{3}{4}$.",
+      "rubric": [
+        "x -> +∞ için +3/4 (+4 puan)",
+        "x -> -∞ için √x² = -x kuralıyla -3/4 (+6 puan)"
+      ],
+      "trap": "Her iki yönde de $+3/4$ bulmak Calculus I sınavlarının 1 numaralı yatay asimptot tuzağıdır!"
+    },
+    {
+      "id": "w4_q2",
+      "type": "classic",
+      "topic": "W3–W4: Limit, Süreklilik & Türev Tanımı",
+      "tags": [
+        "W4",
+        "Sonsuzda Limit",
+        "Eşlenik"
+      ],
+      "difficulty": "zor",
+      "prompt": "$\\lim_{x \\to +\\infty} \\left(\\sqrt{x^2 + 6x} - x\\right)$ limitini hesaplayın.",
+      "hint": "$\\infty - \\infty$ belirsizliği! Eşleniği olan $\\frac{\\sqrt{x^2+6x} + x}{\\sqrt{x^2+6x} + x}$ ile çarp.",
+      "solution": "$$\\lim_{x\\to\\infty} \\frac{(x^2 + 6x) - x^2}{\\sqrt{x^2 + 6x} + x} = \\lim_{x\\to\\infty} \\frac{6x}{x\\left(\\sqrt{1 + 6/x} + 1\\right)} = \\frac{6}{1 + 1} = \\mathbf{3}$$",
+      "rubric": [
+        "Eşlenik ile çarpıp 6x / (√(x²+6x) + x) elde etme (+5 puan)",
+        "x'e bölerek 3 bulma (+5 puan)"
+      ],
+      "trap": "Kök içindeki $6x$'i ihmal edip $\\sqrt{x^2} - x = 0$ yazmak tamamen yanlıştır!"
+    },
+    {
+      "id": "w4_q3",
+      "type": "classic",
+      "topic": "W3–W4: Limit, Süreklilik & Türev Tanımı",
+      "tags": [
+        "W4",
+        "Türev Tanımı"
+      ],
+      "difficulty": "orta",
+      "prompt": "Türev kurallarını **kullanmadan**, yalnızca **türevin limit tanımıyla** $f(x) = \\frac{1}{x + 2}$ fonksiyonunun türevini ($f'(x)$) hesaplayın.",
+      "hint": "$f'(x) = \\lim_{h\\to 0}\\frac{f(x+h) - f(x)}{h}$; payda eşitle!",
+      "solution": "$$f'(x) = \\lim_{h\\to 0} \\frac{\\frac{1}{x+h+2} - \\frac{1}{x+2}}{h} = \\lim_{h\\to 0} \\frac{(x+2) - (x+h+2)}{h(x+h+2)(x+2)}$$\n$$= \\lim_{h\\to 0} \\frac{-h}{h(x+h+2)(x+2)} = \\lim_{h\\to 0} \\frac{-1}{(x+h+2)(x+2)} = \\mathbf{-\\frac{1}{(x+2)^2}}$$",
+      "rubric": [
+        "Limit tanımını doğru kurma (+3 puan)",
+        "Payda eşitleme ve h sadeleştirme (+4 puan)",
+        "-1/(x+2)² (+3 puan)"
+      ],
+      "trap": "Soru 'limit tanımıyla' dediğinde bölüm kuralıyla çözmek sıfır puan getirir."
+    },
+    {
+      "id": "w4_q4",
+      "type": "mcq",
+      "topic": "W3–W4: Limit, Süreklilik & Türev Tanımı",
+      "tags": [
+        "W4",
+        "Türevlenebilirlik",
+        "Süreklilik"
+      ],
+      "difficulty": "temel",
+      "prompt": "Türevlenebilirlik ve süreklilik ilişkisi için aşağıdakilerden hangisi **kesinlikle doğrudur**?",
+      "options": [
+        "$f$ bir noktada sürekli ise o noktada mutlaka türevlenebilirdir.",
+        "$f$ bir noktada türevlenebilir ise o noktada mutlaka süreklidir; ancak tersi her zaman doğru değildir (örn. $f(x)=|x|$).",
+        "$f(x) = |x|$ fonksiyonu $x = 0$'da süreksizdir.",
+        "Bir fonksiyonun dikey teğeti varsa o noktada türevlenebilirdir."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Yanlış — $|x|$ sürekli ama $x=0$'da kırılma (corner) nedeniyle türevlenemez.",
+        "Doğru — Türevlenebilirlik $\\implies$ Süreklilik, ama Süreklilik $\\not\\implies$ Türevlenebilirlik.",
+        "$|x|$ her yerde süreklidir.",
+        "Dikey teğette eğim $\\pm\\infty$ olur, türev mevcut değildir."
+      ],
+      "solution": "Türevlenebilirlik sürekliliği gerektirir; ancak köşe (corner), sivri uç (cusp) veya dikey teğet noktalarında fonksiyon sürekli olduğu halde türevlenemez.",
+      "trap": "Süreklilik ile türevlenebilirliği eşdeğer sanmak."
+    },
+    {
+      "id": "w5_q1",
+      "type": "classic",
+      "topic": "W5: Türev Kuralları (Kapalı & Logaritmik)",
+      "tags": [
+        "W5",
+        "Kapalı Türev",
+        "Teğet Doğrusu"
+      ],
+      "difficulty": "zor",
+      "prompt": "$x^3 + y^3 = 6xy$ (Descartes yaprağı) eğrisinin $(3, 3)$ noktasındaki **teğet doğrusunun denklemini** kapalı türev (implicit differentiation) kullanarak bulun.",
+      "hint": "$y$'nin $x$'e göre türevini alırken zincir kuralından her $y$ terimine $y'$ çarpanı gelir; $6xy$'ye çarpım kuralı uygula!",
+      "solution": "1. İki tarafın $x$'e göre türevi:\n$$3x^2 + 3y^2 y' = 6y + 6xy'$$\n2. $y'$ terimlerini topla:\n$$(3y^2 - 6x)y' = 6y - 3x^2 \\implies y' = \\frac{2y - x^2}{y^2 - 2x}$$\n3. $(3, 3)$ noktasında eğim:\n$$m = \\frac{2(3) - 9}{9 - 2(3)} = \\frac{-3}{3} = -1$$\n4. Teğet denklemi: $y - 3 = -1(x - 3) \\implies \\mathbf{y = -x + 6}$.",
+      "rubric": [
+        "Kapalı türev ve çarpım kuralı (+4 puan)",
+        "y' = (2y-x²)/(y²-2x) ve m = -1 (+3 puan)",
+        "Teğet denklemi y = -x + 6 (+3 puan)"
+      ],
+      "trap": "$6xy$'nin türevini $6y'$ sanmak (çarpım kuralındaki $6y$ terimini unutmak!)."
+    },
+    {
+      "id": "w5_q2",
+      "type": "classic",
+      "topic": "W5: Türev Kuralları (Kapalı & Logaritmik)",
+      "tags": [
+        "W5",
+        "Logaritmik Türev"
+      ],
+      "difficulty": "zor",
+      "prompt": "**Logaritmik türev (logarithmic differentiation)** kullanarak $y = x^{\\sin x}$ ($x > 0$) fonksiyonunun türevini ($\\frac{dy}{dx}$) bulun.",
+      "hint": "İki tarafın $\\ln$'ini al: $\\ln y = \\sin x \\cdot \\ln x$. Sonra iki tarafın $x$'e göre türevini al ve $y = x^{\\sin x}$ ile çarp!",
+      "solution": "1. $\\ln y = \\sin x \\cdot \\ln x$\n2. İki tarafın türevi (sağda çarpım kuralı):\n$$\\frac{y'}{y} = \\cos x \\cdot \\ln x + \\sin x \\cdot \\frac{1}{x}$$\n3. $y$'yi karşıya çarpım olarak geçir:\n$$y' = \\mathbf{x^{\\sin x}\\left(\\cos x \\cdot \\ln x + \\frac{\\sin x}{x}\\right)}$$",
+      "rubric": [
+        "ln y = sin x ln x (+3 puan)",
+        "Çarpım kuralı ile y'/y (+4 puan)",
+        "Sonuçta y yerine x^(sin x) yazma (+3 puan)"
+      ],
+      "trap": "Hem taban hem üs $x$'e bağlıyken güç kuralı ($\\sin x \\cdot x^{\\sin x - 1}$) uygulamak kesinlikle yanlıştır!"
+    },
+    {
+      "id": "w5_q3",
+      "type": "classic",
+      "topic": "W5: Türev Kuralları (Kapalı & Logaritmik)",
+      "tags": [
+        "W5",
+        "Zincir Kuralı",
+        "Ters Trig"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki fonksiyonların türevlerini bulun:\na) $f(x) = \\arctan(e^{2x})$\nb) $g(x) = \\ln\\left(\\frac{\\sqrt{x^2 + 1}}{x^3}\\right)$",
+      "hint": "b) Türev almadan önce logaritma özellikleriyle parçala: $\\frac{1}{2}\\ln(x^2+1) - 3\\ln x$ — işlem 10 kat kolaylaşır!",
+      "solution": "**a)** $f'(x) = \\frac{1}{1 + (e^{2x})^2} \\cdot (2e^{2x}) = \\mathbf{\\frac{2e^{2x}}{1 + e^{4x}}}$.\n**b)** Önce $g(x) = \\frac{1}{2}\\ln(x^2 + 1) - 3\\ln x$ yazalım:\n$$g'(x) = \\frac{1}{2} \\cdot \\frac{2x}{x^2 + 1} - \\frac{3}{x} = \\mathbf{\\frac{x}{x^2 + 1} - \\frac{3}{x}}$$",
+      "rubric": [
+        "2e^(2x)/(1+e^(4x)) (+5 puan)",
+        "Logaritma parçalama ile x/(x²+1) - 3/x (+5 puan)"
+      ],
+      "trap": "$(e^{2x})^2$'yi $e^{4x^2}$ yazmak (doğrusu $e^{4x}$)."
+    },
+    {
+      "id": "w5_q4",
+      "type": "classic",
+      "topic": "W5: Türev Kuralları (Kapalı & Logaritmik)",
+      "tags": [
+        "W5",
+        "Bölüm Kuralı",
+        "Yatay Teğet"
+      ],
+      "difficulty": "orta",
+      "prompt": "$f(x) = \\frac{e^x}{x^2 + 1}$ fonksiyonunun **yatay teğete** sahip olduğu noktaların $x$ koordinatlarını bulun.",
+      "hint": "Yatay teğet $\\iff f'(x) = 0$. Bölüm kuralında $e^x > 0$ parantezine al!",
+      "solution": "$$f'(x) = \\frac{e^x(x^2 + 1) - e^x(2x)}{(x^2 + 1)^2} = \\frac{e^x(x^2 - 2x + 1)}{(x^2 + 1)^2} = \\frac{e^x(x - 1)^2}{(x^2 + 1)^2}$$\n$e^x > 0$ olduğundan $f'(x) = 0 \\iff (x - 1)^2 = 0 \\implies \\mathbf{x = 1}$ (nokta $(1, e/2)$).",
+      "rubric": [
+        "Bölüm kuralı ile doğru f'(x) (+6 puan)",
+        "x = 1 bulma (+4 puan)"
+      ],
+      "trap": "Slayttaki meşhur örnek: $f'(1)=0$ olmasına rağmen $(x-1)^2 \\ge 0$ olduğundan $x=1$ bir yerel ekstremum DEĞİLDİR (sadece yatay teğet/dönüm)."
+    },
+    {
+      "id": "w5_q5",
+      "type": "classic",
+      "topic": "W5: Türev Kuralları (Kapalı & Logaritmik)",
+      "tags": [
+        "W5",
+        "Yüksek Mertebe Türev"
+      ],
+      "difficulty": "orta",
+      "prompt": "$y = x e^{-x}$ fonksiyonunun 1. ve 2. türevlerini ($y', y''$) bulun ve $y'' + 2y' + y = 0$ diferansiyel denklemini sağladığını gösterin.",
+      "hint": "Çarpım kuralını dikkatle uygula, her adımda $e^{-x}$ parantezine al.",
+      "solution": "- $y' = e^{-x} - x e^{-x} = e^{-x}(1 - x)$\n- $y'' = -e^{-x}(1 - x) + e^{-x}(-1) = e^{-x}(x - 2)$\n- Yerine koy: $e^{-x}[(x - 2) + 2(1 - x) + x] = e^{-x}[0] = \\mathbf{0}$ (sağlanır).",
+      "rubric": [
+        "y' = e^(-x)(1-x) (+3 puan)",
+        "y'' = e^(-x)(x-2) (+4 puan)",
+        "Denklemi sağladığını gösterme (+3 puan)"
+      ],
+      "trap": "$(e^{-x})'$ türevindeki eksi işaretini unutmak."
+    },
+    {
+      "id": "w5_q6",
+      "type": "mcq",
+      "topic": "W5: Türev Kuralları (Kapalı & Logaritmik)",
+      "tags": [
+        "W5",
+        "Zincir Kuralı"
+      ],
+      "difficulty": "temel",
+      "prompt": "$f(x) = \\sin^3(2x)$ fonksiyonunun türevi hangisidir?",
+      "options": [
+        "$3\\sin^2(2x)\\cos(2x)$",
+        "$6\\sin^2(2x)\\cos(2x)$",
+        "$3\\cos^2(2x)$",
+        "$6\\sin^2(2x)$"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "En içteki $(2x)' = 2$ çarpanı unutulmuş.",
+        "Doğru: $3\\sin^2(2x) \\cdot \\cos(2x) \\cdot 2 = 6\\sin^2(2x)\\cos(2x)$.",
+        "Güç kuralı yanlış uygulanmış.",
+        "$\\cos(2x)$ çarpanı eksik."
+      ],
+      "solution": "Üç katlı zincir kuralı: dış ($u^3$), orta ($\\sin v$), iç ($2x$) $\\implies 6\\sin^2(2x)\\cos(2x)$.",
+      "trap": "İçteki $2x$'in türevi olan $2$'yi unutmak."
+    },
+    {
+      "id": "w5_q7",
+      "type": "mcq",
+      "topic": "W5: Türev Kuralları (Kapalı & Logaritmik)",
+      "tags": [
+        "W5",
+        "Üstel Türev"
+      ],
+      "difficulty": "temel",
+      "prompt": "$\\frac{d}{dx}(3^x + x^3 + e^3)$ ifadesinin sonucu nedir?",
+      "options": [
+        "$3^x \\ln 3 + 3x^2 + 3e^2$",
+        "$x \\cdot 3^{x-1} + 3x^2$",
+        "$3^x \\ln 3 + 3x^2$",
+        "$3^x + 3x^2 + e^3$"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "$e^3$ bir **sabittir**, türevi $0$'dır ($3e^2$ değil!).",
+        "$3^x$ üstel fonksiyondur, güç kuralı uygulanmaz.",
+        "Doğru: $(3^x)' = 3^x\\ln 3$, $(x^3)' = 3x^2$, $(e^3)' = 0$.",
+        "$\\ln 3$ eksik ve $(e^3)' = 0$ olmalı."
+      ],
+      "solution": "$(3^x)' = 3^x\\ln 3$, $(x^3)' = 3x^2$, $(e^3)' = 0$ (sabit!).",
+      "trap": "$e^3$ sabitinin türevini $3e^2$ veya $e^3$ yazmak klasik sınav tuzağıdır!"
+    },
+    {
+      "id": "w5_q8",
+      "type": "classic",
+      "topic": "W5: Türev Kuralları (Kapalı & Logaritmik)",
+      "tags": [
+        "W5",
+        "Ters Fonksiyon Türevi"
+      ],
+      "difficulty": "zor",
+      "prompt": "$f(x) = x^3 + 2x + 1$ birebir fonksiyonunun tersi $f^{-1}$'dir. $f^{-1}$'i açıkça bulmadan **$(f^{-1})'(4)$** değerini hesaplayın.",
+      "hint": "$(f^{-1})'(b) = \\frac{1}{f'(a)}$, burada $f(a) = b = 4$!",
+      "solution": "1. $f(a) = a^3 + 2a + 1 = 4 \\implies a = 1$ ($1 + 2 + 1 = 4$, artan olduğu için tek kök).\n2. $f'(x) = 3x^2 + 2 \\implies f'(1) = 5$.\n3. $(f^{-1})'(4) = \\frac{1}{f'(1)} = \\mathbf{\\frac{1}{5}}$.",
+      "rubric": [
+        "f(1)=4 bulma (+4 puan)",
+        "f'(1)=5 ve 1/f'(1)=1/5 (+6 puan)"
+      ],
+      "trap": "Paydada $f'(4)$ yazmak ($f'(1)$ yerine) bu soru tipinin klasik tuzağıdır!"
+    },
+    {
+      "id": "w6_q1",
+      "type": "classic",
+      "topic": "W6: Bağlı Oranlar, MVT & Eğri Çizimi",
+      "tags": [
+        "W6",
+        "Related Rates",
+        "Bağlı Oranlar"
+      ],
+      "difficulty": "zor",
+      "prompt": "**[Bağlı Oranlar — Kayarak İnen Merdiven]**\nŞekildeki $10\\text{ m}$ uzunluğundaki merdiven dikey bir duvara yaslıdır. Merdivenin alt ucu duvardan $1\\text{ m/s}$ hızla ($\\frac{dx}{dt} = +1\\text{ m/s}$) uzaklaşmaktadır. Alt uç duvardan $x = 6\\text{ m}$ uzaklıkta olduğu anda merdivenin üst ucu duvar boyunca hangi hızla ($\frac{dy}{dt}$) aşağı kaymaktadır?",
+      "visualSvg": "<svg viewBox=\"0 0 380 220\" width=\"360\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\">\n  <rect width=\"380\" height=\"220\" fill=\"#ffffff\" rx=\"8\"/>\n  <!-- Wall & Ground -->\n  <line x1=\"70\" y1=\"25\" x2=\"70\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"3\"/>\n  <line x1=\"70\" y1=\"185\" x2=\"340\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"3\"/>\n  <rect x=\"70\" y=\"170\" width=\"15\" height=\"15\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n  <!-- Ladder -->\n  <line x1=\"70\" y1=\"50\" x2=\"250\" y2=\"185\" stroke=\"#dc2626\" stroke-width=\"4\"/>\n  <text x=\"175\" y=\"108\" fill=\"#dc2626\" font-weight=\"bold\" transform=\"rotate(36 175 108)\">L = 10 m</text>\n  <!-- Labels -->\n  <text x=\"42\" y=\"122\" font-weight=\"bold\" fill=\"#1e3a8a\">y(t)</text>\n  <text x=\"155\" y=\"205\" font-weight=\"bold\" fill=\"#1e3a8a\">x(t) = 6 m</text>\n  <!-- Arrows -->\n  <line x1=\"260\" y1=\"175\" x2=\"310\" y2=\"175\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <polygon points=\"306,170 306,180 316,175\" fill=\"#2563eb\"/>\n  <text x=\"255\" y=\"165\" fill=\"#2563eb\" font-weight=\"bold\">dx/dt = +1 m/s</text>\n  <line x1=\"84\" y1=\"62\" x2=\"84\" y2=\"102\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n  <polygon points=\"79,98 89,98 84,108\" fill=\"#7c3aed\"/>\n  <text x=\"92\" y=\"88\" fill=\"#7c3aed\" font-weight=\"bold\">dy/dt = ?</text>\n</svg>",
+      "visualCaption": "L = 10 m merdiven, x = 6 m anında dy/dt = ?",
+      "hint": "$x^2 + y^2 = 100$ denkleminin $t$'ye göre türevini al; $x=6$ değerini ANCAK türev aldıktan sonra yerine koy!",
+      "solution": "1. Pisagor: $x^2 + y^2 = 10^2 = 100$.\n2. $x = 6$ anında $y = \\sqrt{100 - 36} = 8\\text{ m}$.\n3. $t$'ye göre türev: $2x\\frac{dx}{dt} + 2y\\frac{dy}{dt} = 0 \\implies \\frac{dy}{dt} = -\\frac{x}{y}\\frac{dx}{dt}$.\n4. Yerine koy: $\\frac{dy}{dt} = -\\frac{6}{8}(1) = \\mathbf{-0.75\\text{ m/s}}$ (yani $0.75\\text{ m/s}$ hızla aşağı iner).",
+      "rubric": [
+        "x²+y²=100 ve y=8 m (+3 puan)",
+        "t'ye göre kapalı türev (+4 puan)",
+        "-0.75 m/s (+3 puan)"
+      ],
+      "trap": "$x=6$'yı türev almadan önce yerine koyarsan $y$ sabit çıkar ve $dy/dt = 0$ bulursun!"
+    },
+    {
+      "id": "w6_q2",
+      "type": "classic",
+      "topic": "W6: Bağlı Oranlar, MVT & Eğri Çizimi",
+      "tags": [
+        "W6",
+        "Related Rates",
+        "Küre Hacmi"
+      ],
+      "difficulty": "orta",
+      "prompt": "Küresel bir balona $100\\text{ cm}^3/\\text{s}$ sabit hızla hava pompalanıyor. Balonun **çapı $50\\text{ cm}$** olduğu anda yarıçapı hangi hızla ($\\frac{dr}{dt}$) artmaktadır? ($V = \\frac{4}{3}\\pi r^3$)",
+      "hint": "DİKKAT: Çap $= 50\\text{ cm} \\implies r = 25\\text{ cm}$! (W6 slayt Örnek 1!)",
+      "solution": "$\\frac{dV}{dt} = 4\\pi r^2 \\frac{dr}{dt} \\implies 100 = 4\\pi (25)^2 \\frac{dr}{dt} = 2500\\pi \\frac{dr}{dt}$\n$$\\frac{dr}{dt} = \\frac{100}{2500\\pi} = \\mathbf{\\frac{1}{25\\pi}\\text{ cm/s}} \\approx 0.0127\\text{ cm/s}$$",
+      "rubric": [
+        "dV/dt = 4πr² dr/dt (+4 puan)",
+        "r = 25 cm (çap/2!) (+3 puan)",
+        "1/(25π) cm/s (+3 puan)"
+      ],
+      "trap": "Çap $50$'yi doğrudan $r = 50$ almak sonucu 4 kat küçük çıkarır!"
+    },
+    {
+      "id": "w6_q3",
+      "type": "classic",
+      "topic": "W6: Bağlı Oranlar, MVT & Eğri Çizimi",
+      "tags": [
+        "W6",
+        "Mutlak Ekstremum",
+        "Kapalı Aralık"
+      ],
+      "difficulty": "orta",
+      "prompt": "$f(x) = x^3 - 3x^2 + 1$ fonksiyonunun **$[-1/2, 4]$** kapalı aralığındaki **mutlak maksimum ve mutlak minimum** değerlerini bulun.",
+      "hint": "Kapalı Aralık Yöntemi: kritik noktaları ($f'=0$) bul, aralık içinde olanları ve **uç noktaları** ($-1/2$ ve $4$) $f(x)$'te karşılaştır!",
+      "solution": "1. $f'(x) = 3x^2 - 6x = 3x(x - 2) = 0 \\implies x = 0, 2$ (ikisi de $[-1/2, 4]$ içinde).\n2. Değerler:\n- $f(-1/2) = -1/8 - 3/4 + 1 = 1/8 = 0.125$\n- $f(0) = 1$\n- $f(2) = 8 - 12 + 1 = -3$\n- $f(4) = 64 - 48 + 1 = 17$\n**Mutlak maksimum:** $17$ ($x=4$'te); **Mutlak minimum:** $-3$ ($x=2$'de).",
+      "rubric": [
+        "Kritik noktalar x=0, 2 (+3 puan)",
+        "Uç noktalar dahil 4 değerin hesabı (+4 puan)",
+        "Mutlak maks=17, min=-3 (+3 puan)"
+      ],
+      "trap": "Uç noktaları ($x=-1/2$ ve $x=4$) kontrol etmeyi unutmak!"
+    },
+    {
+      "id": "w6_q4",
+      "type": "classic",
+      "topic": "W6: Bağlı Oranlar, MVT & Eğri Çizimi",
+      "tags": [
+        "W6",
+        "Ortalama Değer Teoremi (MVT)"
+      ],
+      "difficulty": "orta",
+      "prompt": "$f(x) = x^3 - x$ fonksiyonunun $[0, 2]$ aralığında **Ortalama Değer Teoremi (Mean Value Theorem)** koşullarını sağladığını gösterin ve teoremin garanti ettiği $c \\in (0, 2)$ sayısını bulun.",
+      "hint": "$f'(c) = \\frac{f(2) - f(0)}{2 - 0}$.",
+      "solution": "1. Polinom olduğu için $[0, 2]$'de sürekli ve $(0, 2)$'de türevlenebilirdir (MVT geçerlidir).\n2. $\\frac{f(2) - f(0)}{2 - 0} = \\frac{6 - 0}{2} = 3$.\n3. $f'(c) = 3c^2 - 1 = 3 \\implies 3c^2 = 4 \\implies c = \\pm\\frac{2}{\\sqrt{3}}$.\n$(0, 2)$ aralığında olan tek değer: **$\\mathbf{c = \\frac{2}{\\sqrt{3}} \\approx 1.155}$**.",
+      "rubric": [
+        "Süreklilik ve türevlenebilirlik şartları (+3 puan)",
+        "Ortalama eğim = 3 (+3 puan)",
+        "c = 2/√3 (negatif kökü eleyerek!) (+4 puan)"
+      ],
+      "trap": "$-2/\\sqrt{3}$ kökünü de aralığa dahil etmek."
+    },
+    {
+      "id": "w6_q5",
+      "type": "classic",
+      "topic": "W6: Bağlı Oranlar, MVT & Eğri Çizimi",
+      "tags": [
+        "W6",
+        "Eğri Çizimi",
+        "Bükeylik",
+        "Dönüm Noktası"
+      ],
+      "difficulty": "zor",
+      "prompt": "$f(x) = x^4 - 4x^3$ fonksiyonu için:\na) Artan/azalan aralıkları ve yerel ekstremum noktalarını bulun.\nb) Yukarı/aşağı bükey (konkav/konveks) aralıkları ve **dönüm (inflection) noktalarını** belirleyin.",
+      "hint": "$f'(x) = 4x^2(x-3)$ ($x=0$'da işaret değişmez!), $f''(x) = 12x(x-2)$.",
+      "solution": "**a)** $f'(x) = 4x^2(x - 3) = 0 \\implies x = 0, 3$.\n- $(-\\infty, 3)$ üzerinde $f' \\le 0$ (**azalan**); $(3, \\infty)$ üzerinde $f' > 0$ (**artan**).\n- $x = 0$'da işaret değişmediği için ekstremum **YOK**; **$x = 3$'te yerel minimum** $(3, -27)$.\n\n**b)** $f''(x) = 12x^2 - 24x = 12x(x - 2) = 0 \\implies x = 0, 2$.\n- Yukarı bükey ($f'' > 0$): $(-\\infty, 0) \\cup (2, \\infty)$\n- Aşağı bükey ($f'' < 0$): $(0, 2)$\n- **Dönüm noktaları:** **$(0, 0)$** ve **$(2, -16)$**.",
+      "rubric": [
+        "Artan/azalan ve yerel min (3,-27) (x=0'ın ekstremum olmadığını belirterek!) (+5 puan)",
+        "Bükeylik aralıkları ve dönüm noktaları (0,0), (2,-16) (+5 puan)"
+      ],
+      "trap": "$f'(0)=0$ olduğu için $(0,0)$'ı yerel ekstremum sanmak!"
+    },
+    {
+      "id": "w6_q6",
+      "type": "mcq",
+      "topic": "W6: Bağlı Oranlar, MVT & Eğri Çizimi",
+      "tags": [
+        "W6",
+        "Kritik Nokta",
+        "Fermat"
+      ],
+      "difficulty": "orta",
+      "prompt": "Bir $f$ fonksiyonunun $c$ noktasında **kritik sayı (critical number)** olması için gerek ve yeter koşul nedir?",
+      "options": [
+        "Yalnızca $f'(c) = 0$ olması",
+        "$c$'nin $f$'nin tanım kümesinde olması ve $f'(c) = 0$ veya $f'(c)$'nin tanımsız olması",
+        "$f''(c) = 0$ olması",
+        "$f(c) = 0$ olması"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "$f'(c)$'nin tanımsız olduğu noktalar (örn. $x^{2/3}$ için $x=0$) da kritik sayıdır!",
+        "Doğru tanım: $c \\in D_f$ ve ($f'(c)=0$ veya $f'(c)$ yok).",
+        "Bu dönüm noktası adayıdır.",
+        "Bu $x$-kesim noktasıdır."
+      ],
+      "solution": "Kritik sayı tanımı: $c \\in D_f$ olmak üzere $f'(c) = 0$ veya $f'(c)$ mevcut değildir.",
+      "trap": "Türevin tanımsız olduğu (ancak fonksiyonun tanımlı olduğu) noktaları kritik sayı olarak unutmak!"
+    },
+    {
+      "id": "w6_q7",
+      "type": "mcq",
+      "topic": "W6: Bağlı Oranlar, MVT & Eğri Çizimi",
+      "tags": [
+        "W6",
+        "İkinci Türev Testi"
+      ],
+      "difficulty": "temel",
+      "prompt": "$f'(c) = 0$ ve $f''(c) = 0$ ise **İkinci Türev Testi** ne söyler?",
+      "options": [
+        "$c$'de kesinlikle yerel minimum vardır.",
+        "$c$'de kesinlikle dönüm noktası vardır.",
+        "Test sonuçsuzdur (inconclusive); 1. türev testi kullanılmalıdır.",
+        "$c$'de kesinlikle yerel maksimum vardır."
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "$x^4$ için min ama $x^3$ için değildir.",
+        "$x^4$ için $f''(0)=0$ ama dönüm noktası DEĞİLDİR!",
+        "Doğru — $f''(c)=0$ olduğunda ekstremum da olabilir ($x^4$) olmayabilir de ($x^3$).",
+        "$-x^4$ için maks ama $x^4$ için min."
+      ],
+      "solution": "$f''(c) = 0$ durumunda İkinci Türev Testi karar veremez; işaret tablosu (1. türev testi) şarttır.",
+      "trap": "$f''(c)=0$ görünce otomatik 'dönüm noktası' demek ($y=x^4$ karşı örneğidir!)."
+    },
+    {
+      "id": "w6_q8",
+      "type": "classic",
+      "topic": "W6: Bağlı Oranlar, MVT & Eğri Çizimi",
+      "tags": [
+        "W6",
+        "Lineer Yaklaşım"
+      ],
+      "difficulty": "temel",
+      "prompt": "Doğrusal yaklaşım (linearization / teğet doğrusu) kullanarak $\\sqrt{101}$ değerini yaklaşık olarak hesaplayın.",
+      "hint": "$f(x) = \\sqrt{x}$, $a = 100$: $L(x) = f(100) + f'(100)(x - 100)$.",
+      "solution": "$f(100) = 10$, $f'(x) = \\frac{1}{2\\sqrt{x}} \\implies f'(100) = \\frac{1}{20} = 0.05$.\n$$\\sqrt{101} \\approx 10 + 0.05(101 - 100) = \\mathbf{10.05}$$\n(Gerçek değer: $10.049875\\dots$)",
+      "rubric": [
+        "a=100 seçimi ve f'(100)=0.05 (+5 puan)",
+        "10.05 (+5 puan)"
+      ],
+      "trap": "$(x-a)$ farkını unutmak."
+    },
+    {
+      "id": "w8_q1",
+      "type": "classic",
+      "topic": "W8: L'Hospital & Optimizasyon",
+      "tags": [
+        "W8",
+        "L'Hospital",
+        "1^∞ Belirsizliği"
+      ],
+      "difficulty": "zor",
+      "prompt": "Aşağıdaki üstel belirsizlik limitini L'Hospital kuralıyla hesaplayın:\n$$\\lim_{x \\to \\infty} \\left(1 + \\frac{3}{x}\\right)^{2x}$$",
+      "hint": "$1^\\infty$ belirsizliği! $y = (1 + 3/x)^{2x}$ de, iki tarafın $\\ln$'ini al, $\\frac{\\ln(1+3/x)}{1/(2x)}$ ($0/0$) yap, en sonda **$e^L$** almayı unutma!",
+      "solution": "1. $y = (1 + 3/x)^{2x} \\implies \\ln y = 2x\\ln(1 + 3/x) = \\frac{\\ln(1 + 3/x)}{1/(2x)}$ ($0/0$).\n2. L'Hospital:\n$$\\lim_{x\\to\\infty} \\frac{\\frac{-3/x^2}{1 + 3/x}}{-1/(2x^2)} = \\lim_{x\\to\\infty} \\frac{6}{1 + 3/x} = 6$$\n3. $\\lim \\ln y = 6 \\implies \\lim y = \\mathbf{e^6}$.",
+      "rubric": [
+        "ln y ile 0/0 formuna getirme (+4 puan)",
+        "L'Hospital ile ln y -> 6 (+4 puan)",
+        "Son adımda e⁶ alma (+2 puan)"
+      ],
+      "trap": "Limitin $6$ olduğunu yazıp bırakmak — o $\\ln y$'nin limitidir, asıl cevap **$e^6$**'dır!"
+    },
+    {
+      "id": "w8_q2",
+      "type": "classic",
+      "topic": "W8: L'Hospital & Optimizasyon",
+      "tags": [
+        "W8",
+        "L'Hospital",
+        "0^0 Belirsizliği"
+      ],
+      "difficulty": "zor",
+      "prompt": "$\\lim_{x \\to 0^+} x^x$ limitini L'Hospital kuralı kullanarak hesaplayın.",
+      "hint": "$0^0$ belirsizliği! $\\ln y = x\\ln x = \\frac{\\ln x}{1/x}$ ($-\\infty / \\infty$).",
+      "solution": "1. $\\ln y = \\frac{\\ln x}{1/x}$ ($-\\infty/\\infty$).\n2. L'Hospital: $\\lim_{x\\to 0^+} \\frac{1/x}{-1/x^2} = \\lim_{x\\to 0^+}(-x) = 0$.\n3. $\\lim_{x\\to 0^+} x^x = e^0 = \\mathbf{1}$.",
+      "rubric": [
+        "ln y = (ln x)/(1/x) (+4 puan)",
+        "L'Hospital -> 0 (+4 puan)",
+        "e⁰ = 1 (+2 puan)"
+      ],
+      "trap": "Paydaya $1/\\ln x$ yazmak işlemi çıkmaza sokar; daima $1/x$'i paydaya indir!"
+    },
+    {
+      "id": "w8_q3",
+      "type": "classic",
+      "topic": "W8: L'Hospital & Optimizasyon",
+      "tags": [
+        "W8",
+        "L'Hospital",
+        "∞ - ∞ Belirsizliği"
+      ],
+      "difficulty": "orta",
+      "prompt": "$\\lim_{x \\to (\\pi/2)^-} (\\sec x - \\tan x)$ limitini hesaplayın (W8 slayt Örnek 7!).",
+      "hint": "$\\infty - \\infty$ belirsizliği! $\\sec x = 1/\\cos x$ ve $\\tan x = \\sin x/\\cos x$ yazıp ortak paydada birleştir ($0/0$).",
+      "solution": "$$\\lim_{x\\to(\\pi/2)^-} \\frac{1 - \\sin x}{\\cos x} \\quad \\left(\\frac{0}{0}\\right) \\stackrel{\\text{L'H}}{=} \\lim_{x\\to(\\pi/2)^-} \\frac{-\\cos x}{-\\sin x} = \\frac{0}{-1} = \\mathbf{0}$$",
+      "rubric": [
+        "Ortak payda (1-sin x)/cos x (+4 puan)",
+        "L'Hospital ile 0 (+6 puan)"
+      ],
+      "trap": "$\\infty - \\infty = 0$ diye doğrudan yazmak ispat değildir!"
+    },
+    {
+      "id": "w8_q4",
+      "type": "classic",
+      "topic": "W8: L'Hospital & Optimizasyon",
+      "tags": [
+        "W8",
+        "Optimizasyon",
+        "Geometri"
+      ],
+      "difficulty": "zor",
+      "prompt": "**[Optimizasyon — W8 Slayt Klasiği!]**\nŞekildeki gibi yarıçapı $r$ olan yarım daire ($y = \\sqrt{r^2 - x^2}$) içine tabanı $x$-ekseni üzerinde olacak şekilde çizilebilecek **en büyük alanlı dikdörtgenin** boyutlarını ($2x$ ve $y$) ve maksimum alanını $r$ cinsinden bulun.",
+      "visualSvg": "<svg viewBox=\"0 0 400 215\" width=\"380\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\">\n  <rect width=\"400\" height=\"215\" fill=\"#ffffff\" rx=\"8\"/>\n  <!-- Axes -->\n  <line x1=\"30\" y1=\"175\" x2=\"370\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"2\"/>\n  <line x1=\"200\" y1=\"195\" x2=\"200\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"2\"/>\n  <!-- Semicircle r=130 -->\n  <path d=\"M70 175 A130 130 0 0 1 330 175\" fill=\"#eff6ff\" stroke=\"#1e3a8a\" stroke-width=\"2.5\"/>\n  <!-- Inscribed rectangle -->\n  <rect x=\"108\" y=\"83\" width=\"184\" height=\"92\" fill=\"rgba(37,99,235,0.22)\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n  <!-- Radius line -->\n  <line x1=\"200\" y1=\"175\" x2=\"292\" y2=\"83\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-dasharray=\"5,3\"/>\n  <text x=\"252\" y=\"138\" fill=\"#dc2626\" font-weight=\"bold\">r</text>\n  <circle cx=\"292\" cy=\"83\" r=\"4\" fill=\"#dc2626\"/>\n  <text x=\"298\" y=\"79\" fill=\"#0f172a\" font-weight=\"bold\">(x, y)</text>\n  <text x=\"242\" y=\"192\" font-weight=\"bold\" fill=\"#1e3a8a\">x</text>\n  <text x=\"150\" y=\"192\" font-weight=\"bold\" fill=\"#1e3a8a\">-x</text>\n  <text x=\"180\" y=\"128\" font-weight=\"bold\" fill=\"#1e3a8a\">y</text>\n  <text x=\"335\" y=\"190\" fill=\"#475569\">r</text>\n  <text x=\"58\" y=\"190\" fill=\"#475569\">-r</text>\n</svg>",
+      "visualCaption": "Yarıçapı r olan yarım daire içine çizilmiş maksimum alanlı dikdörtgen",
+      "hint": "Alan $A(x) = 2x\\sqrt{r^2 - x^2}$ ($0 \\le x \\le r$). $A'(x) = 0$ denklemini çöz!",
+      "solution": "1. $A(x) = 2x\\sqrt{r^2 - x^2}$, $x \\in [0, r]$.\n2. Türev: $A'(x) = 2\\sqrt{r^2 - x^2} - \\frac{2x^2}{\\sqrt{r^2 - x^2}} = \\frac{2(r^2 - 2x^2)}{\\sqrt{r^2 - x^2}} = 0$.\n3. $2x^2 = r^2 \\implies x = \\frac{r}{\\sqrt{2}}$ ve $y = \\sqrt{r^2 - r^2/2} = \\frac{r}{\\sqrt{2}}$.\n- **Boyutlar:** Taban $= 2x = \\mathbf{r\\sqrt{2}}$, Yükseklik $= y = \\mathbf{\\frac{r}{\\sqrt{2}}}$.\n- **Maksimum Alan:** $A_{\\max} = (r\\sqrt{2})\\left(\\frac{r}{\\sqrt{2}}\\right) = \\mathbf{r^2}$.",
+      "rubric": [
+        "A(x) = 2x√(r²-x²) (+3 puan)",
+        "A'(x)=0 ile x = r/√2 (+4 puan)",
+        "Boyutlar ve A_max = r² (+3 puan)"
+      ],
+      "trap": "Tabanı $x$ alıp $A = x\\sqrt{r^2-x^2}$ yazmak (simetriden taban $2x$'tir!)."
+    },
+    {
+      "id": "w8_q5",
+      "type": "classic",
+      "topic": "W8: L'Hospital & Optimizasyon",
+      "tags": [
+        "W8",
+        "Optimizasyon",
+        "Silindir"
+      ],
+      "difficulty": "zor",
+      "prompt": "**[Optimizasyon — Silindir Yüzey Alanı (W8 Slaytı)]**\nHacmi $V = 1000\\text{ cm}^3$ (1 litre) olan kapalı (alt ve üst tabanlı) dik dairesel silindir biçiminde bir metal kutu üretilecektir. Kullanılacak metal miktarını (toplam yüzey alanı $S = 2\\pi r^2 + 2\\pi rh$) **en aza indiren** yarıçap $r$ ve yükseklik $h$ arasındaki $h/r$ oranını ve $r$ değerini bulun.",
+      "hint": "Kısıt: $\\pi r^2 h = 1000 \\implies h = \\frac{1000}{\\pi r^2}$. Bunu $S(r)$ içine koyup $S'(r) = 0$ yap!",
+      "solution": "1. $S(r) = 2\\pi r^2 + 2\\pi r\\left(\\frac{1000}{\\pi r^2}\\right) = 2\\pi r^2 + \\frac{2000}{r}$.\n2. $S'(r) = 4\\pi r - \\frac{2000}{r^2} = 0 \\implies 4\\pi r^3 = 2000 \\implies r^3 = \\frac{500}{\\pi} \\implies \\mathbf{r = \\sqrt[3]{\\frac{500}{\\pi}} \\approx 5.42\\text{ cm}}$.\n3. $h = \\frac{1000}{\\pi r^2} = \\frac{2(500)}{\\pi r^2} = \\frac{2(\\pi r^3)}{\\pi r^2} = \\mathbf{2r}$ (yani yükseklik = çap, $h/r = 2$, $h \\approx 10.84\\text{ cm}$).\n($S''(r) = 4\\pi + 4000/r^3 > 0$ olduğundan kesinlikle mutlak minimumdur.)",
+      "rubric": [
+        "S(r) = 2πr² + 2000/r (+3 puan)",
+        "r = (500/π)^(1/3) (+4 puan)",
+        "h = 2r oranı ve S''>0 doğrulaması (+3 puan)"
+      ],
+      "trap": "Üst kapağı unutup $S = \\pi r^2 + 2\\pi rh$ yazmak ('kapalı silindir'de iki kapak vardır!)."
+    },
+    {
+      "id": "w8_q6",
+      "type": "classic",
+      "topic": "W8: L'Hospital & Optimizasyon",
+      "tags": [
+        "W8",
+        "Optimizasyon",
+        "Çit Problemi"
+      ],
+      "difficulty": "orta",
+      "prompt": "Bir çiftçinin $2400\\text{ m}$ çiti vardır ve düz bir nehir kenarındaki dikdörtgen tarlayı (nehir tarafına çit çekmeden) çevirmek istiyor. Çevrilebilecek **maksimum alan** kaç $\\text{m}^2$'dir?",
+      "hint": "Nehre dik iki kenar $x$, paralel tek kenar $y$: $2x + y = 2400$, $A = xy$.",
+      "solution": "$y = 2400 - 2x \\implies A(x) = 2400x - 2x^2$.\n$A'(x) = 2400 - 4x = 0 \\implies x = 600\\text{ m}$, $y = 1200\\text{ m}$.\n$A_{\\max} = 600 \\times 1200 = \\mathbf{720000\\text{ m}^2}$.",
+      "rubric": [
+        "2x+y=2400 kısıtı (+3 puan)",
+        "x=600, y=1200 (+4 puan)",
+        "A_max = 720000 m² (+3 puan)"
+      ],
+      "trap": "Nehir kenarını da çitle çevirip $2x+2y=2400$ yazmak."
+    },
+    {
+      "id": "w8_q7",
+      "type": "mcq",
+      "topic": "W8: L'Hospital & Optimizasyon",
+      "tags": [
+        "W8",
+        "L'Hospital Tuzağı"
+      ],
+      "difficulty": "orta",
+      "prompt": "$\\lim_{x \\to \\pi} \\frac{\\sin x}{1 - \\cos x}$ limiti için L'Hospital kuralını doğrudan uygularsanız ne olur ve doğru cevap nedir?",
+      "options": [
+        "L'Hospital uygulanır ve cevap $-1$ çıkar.",
+        "L'Hospital **uygulanamaz** çünkü $\\frac{0}{2}$ formundadır (belirsizlik değildir!); doğru cevap $0$'dır.",
+        "L'Hospital uygulanır ve cevap $\\infty$ çıkar.",
+        "Limit mevcut değildir."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "L'Hospital uygularsan $\\frac{\\cos\\pi}{\\sin\\pi} = \\frac{-1}{0}$ (yanlış!).",
+        "Doğru! $x=\\pi$'de pay $=0$, payda $= 1 - (-1) = 2 \\neq 0 \\implies \\frac{0}{2} = 0$.",
+        "Belirsizlik yok.",
+        "Limit $0$'dır."
+      ],
+      "solution": "L'Hospital kuralından önce HER ZAMAN $0/0$ veya $\\infty/\\infty$ kontrolü yapılmalıdır! Burada $\\frac{\\sin\\pi}{1-\\cos\\pi} = \\frac{0}{2} = \\mathbf{0}$.",
+      "trap": "Körlemesine her kesirli limitte L'Hospital uygulamak!"
+    },
+    {
+      "id": "w8_q8",
+      "type": "classic",
+      "topic": "W8: L'Hospital & Optimizasyon",
+      "tags": [
+        "W8",
+        "L'Hospital",
+        "Çoklu Uygulama"
+      ],
+      "difficulty": "orta",
+      "prompt": "$\\lim_{x \\to 0} \\frac{e^x - 1 - x}{x^2}$ limitini hesaplayın.",
+      "hint": "İki kez L'Hospital uygula (her adımda $0/0$ kontrolü yap!).",
+      "solution": "$$\\lim_{x\\to 0}\\frac{e^x - 1 - x}{x^2} \\stackrel{\\text{L'H}}{=} \\lim_{x\\to 0}\\frac{e^x - 1}{2x} \\stackrel{\\text{L'H}}{=} \\lim_{x\\to 0}\\frac{e^x}{2} = \\mathbf{\\frac{1}{2}}$$",
+      "rubric": [
+        "1. L'Hospital -> (e^x-1)/(2x) (+5 puan)",
+        "2. L'Hospital -> 1/2 (+5 puan)"
+      ],
+      "trap": "İlk adımda $0/0$ kaldığını görmeyip $0$ yazmak."
+    },
+    {
+      "id": "w9_q1",
+      "type": "classic",
+      "topic": "W9: Riemann Toplamları & FTC",
+      "tags": [
+        "W9",
+        "FTC Part 1",
+        "Zincir Kuralı"
+      ],
+      "difficulty": "zor",
+      "prompt": "Kalkülüsün Temel Teoremi (FTC Part 1) kullanarak aşağıdaki fonksiyonların türevlerini ($g'(x)$) bulun:\na) $g(x) = \\int_{1}^{x^3} \\sqrt{t^2 + 1}\\,dt$\nb) $h(x) = \\int_{x^2}^{5x} \\cos(t^2)\\,dt$",
+      "hint": "a) Üst sınır $x^3$ -> zincir kuralıyla $(x^3)' = 3x^2$ çarp! b) $\\int_{u(x)}^{v(x)} f(t)\\,dt$ türevi $= f(v(x))v'(x) - f(u(x))u'(x)$!",
+      "solution": "**a)** $g'(x) = \\sqrt{(x^3)^2 + 1} \\cdot (3x^2) = \\mathbf{3x^2\\sqrt{x^6 + 1}}$.\n**b)** $h(x) = \\int_0^{5x} \\cos(t^2)\\,dt - \\int_0^{x^2} \\cos(t^2)\\,dt$:\n$$h'(x) = \\mathbf{5\\cos(25x^2) - 2x\\cos(x^4)}$$",
+      "rubric": [
+        "a şıkkında 3x² zincir çarpanı (+5 puan)",
+        "b şıkkında iki sınırın farkı ve zincir çarpanları (+5 puan)"
+      ],
+      "trap": "Üst sınır $x$ değil $x^3$ iken zincir kuralı çarpanını ($3x^2$) unutmak!"
+    },
+    {
+      "id": "w9_q2",
+      "type": "classic",
+      "topic": "W9: Riemann Toplamları & FTC",
+      "tags": [
+        "W9",
+        "Belirli İntegral",
+        "Mutlak Değer"
+      ],
+      "difficulty": "orta",
+      "prompt": "$\\int_{0}^{3} |x - 1|\\,dx$ belirli integralini hesaplayın.",
+      "hint": "Mutlak değerin kritik noktası $x = 1$'de integrali iki parçaya ayır!",
+      "solution": "$$\\int_0^1 (1 - x)\\,dx + \\int_1^3 (x - 1)\\,dx = \\left[x - \\frac{x^2}{2}\\right]_0^1 + \\left[\\frac{x^2}{2} - x\\right]_1^3$$\n$$= \\frac{1}{2} + \\left(\\frac{9}{2} - 3\\right) - \\left(\\frac{1}{2} - 1\\right) = \\frac{1}{2} + \\frac{3}{2} + \\frac{1}{2} = \\mathbf{\\frac{5}{2} = 2.5}$$",
+      "rubric": [
+        "x=1'de integrali bölme (+4 puan)",
+        "1/2 + 2 = 5/2 (+6 puan)"
+      ],
+      "trap": "Mutlak değeri kaldırıp doğrudan $\\int_0^3 (x-1)\\,dx = 1.5$ bulmak!"
+    },
+    {
+      "id": "w9_q3",
+      "type": "classic",
+      "topic": "W9: Riemann Toplamları & FTC",
+      "tags": [
+        "W9",
+        "Riemann Toplamı"
+      ],
+      "difficulty": "orta",
+      "prompt": "$f(x) = x^2$ fonksiyonunun $[0, 2]$ aralığındaki integralini $n = 4$ eşit alt aralık kullanarak **Sağ Riemann Toplamı ($R_4$)** ile yaklaşık olarak hesaplayın ve gerçek integral değeriyle karşılaştırın.",
+      "hint": "$\\Delta x = (2-0)/4 = 0.5$; sağ uç noktalar $x_i = 0.5, 1.0, 1.5, 2.0$.",
+      "solution": "$R_4 = 0.5 [f(0.5) + f(1.0) + f(1.5) + f(2.0)] = 0.5 [0.25 + 1.00 + 2.25 + 4.00] = 0.5(7.50) = \\mathbf{3.75}$.\nGerçek değer: $\\int_0^2 x^2\\,dx = \\frac{8}{3} \\approx 2.67$. ($f$ artan olduğundan $R_4$ üstten yaklaşımdır.)",
+      "rubric": [
+        "Δx=0.5 ve sağ uç noktalar (+4 puan)",
+        "R_4 = 3.75 (+4 puan)",
+        "Gerçek değer 8/3 ile karşılaştırma (+2 puan)"
+      ],
+      "trap": "Sol uç noktaları ($0, 0.5, 1, 1.5$) kullanmak."
+    },
+    {
+      "id": "w9_q4",
+      "type": "classic",
+      "topic": "W9: Riemann Toplamları & FTC",
+      "tags": [
+        "W9",
+        "Ters Türev",
+        "Başlangıç Değer Problemi"
+      ],
+      "difficulty": "temel",
+      "prompt": "$f''(x) = 12x^2 + 6x - 4$, $f(0) = 4$ ve $f(1) = 1$ koşullarına uyan $f(x)$ fonksiyonunu bulun.",
+      "hint": "İki kez ters türev al; her adımda yeni sabit ($C, D$) ekle!",
+      "solution": "- $f'(x) = 4x^3 + 3x^2 - 4x + C$\n- $f(x) = x^4 + x^3 - 2x^2 + Cx + D$\n- $f(0) = 4 \\implies D = 4$.\n- $f(1) = 1 + 1 - 2 + C + 4 = 1 \\implies C = -3$.\n- **$f(x) = x^4 + x^3 - 2x^2 - 3x + 4$**.",
+      "rubric": [
+        "İki ters türev ve C, D sabitleri (+5 puan)",
+        "C=-3, D=4 (+5 puan)"
+      ],
+      "trap": "İlk entegrasyondaki $C$ sabitini unutup $Cx$ terimini kaçırmak!"
+    },
+    {
+      "id": "w9_q5",
+      "type": "mcq",
+      "topic": "W9: Riemann Toplamları & FTC",
+      "tags": [
+        "W9",
+        "FTC Tuzağı",
+        "Süreksizlik"
+      ],
+      "difficulty": "zor",
+      "prompt": "$\\int_{-1}^{2} \\frac{1}{x^2}\\,dx$ integrali için doğrudan $\\left[-\\frac{1}{x}\\right]_{-1}^{2} = -\\frac{1}{2} - 1 = -\\frac{3}{2}$ hesaplanması neden **yanlıştır**?",
+      "options": [
+        "$1/x^2$'nin ters türevi $-1/x$ değildir.",
+        "Fonksiyon $x = 0 \\in [-1, 2]$ noktasında sonsuz süreksizliğe sahiptir; FTC-2 yalnızca sürekli fonksiyonlara uygulanır (bu integral ıraksaktır).",
+        "Alt sınır üst sınırdan büyüktür.",
+        "Cevap $+3/2$ olmalıdır."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Ters türevi doğrudur.",
+        "Doğru! Pozitif bir fonksiyonun ($1/x^2 > 0$) integrali negatif ($-3/2$) çıkamaz — $x=0$'da düşey asimptot olduğu için FTC uygulanamaz.",
+        "$-1 < 2$.",
+        "İntegral $+\\infty$'a ıraksar."
+      ],
+      "solution": "FTC-2 hipotezi $f$'nin $[a,b]$ üzerinde **sürekli** olmasını gerektirir. $1/x^2$, $x=0$'da tanımsız ve ıraksaktır.",
+      "trap": "Pozitif bir fonksiyonun integralini negatif bulup hiç şüphelenmeden geçmek!"
+    },
+    {
+      "id": "w9_q6",
+      "type": "classic",
+      "topic": "W9: Riemann Toplamları & FTC",
+      "tags": [
+        "W9",
+        "Geometrik İntegral"
+      ],
+      "difficulty": "temel",
+      "prompt": "Alan yorumunu kullanarak $\\int_{-3}^{3} \\sqrt{9 - x^2}\\,dx$ integralinin tam değerini hesaplayın.",
+      "hint": "$y = \\sqrt{9 - x^2}$ yarıçapı $r = 3$ olan üst yarım dairedir!",
+      "solution": "Yarıçapı $r = 3$ olan yarım dairenin alanı:\n$$\\int_{-3}^{3} \\sqrt{9 - x^2}\\,dx = \\frac{1}{2}\\pi r^2 = \\mathbf{\\frac{9\\pi}{2}}$$",
+      "rubric": [
+        "r=3 yarım daire tanımlaması (+5 puan)",
+        "9π/2 (+5 puan)"
+      ],
+      "trap": "Tam daire alanı $9\\pi$ yazmak."
+    },
+    {
+      "id": "w9_q7",
+      "type": "mcq",
+      "topic": "W9: Riemann Toplamları & FTC",
+      "tags": [
+        "W9",
+        "Simetri",
+        "Tek/Çift Fonksiyon"
+      ],
+      "difficulty": "temel",
+      "prompt": "$\\int_{-5}^{5} \\frac{x^3 \\cos x}{x^4 + 1}\\,dx$ integralinin değeri nedir?",
+      "options": [
+        "$0$",
+        "$2\\ln(626)$",
+        "$\\pi/2$",
+        "Hesaplanamaz"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "$f(-x) = \\frac{(-x)^3\\cos(-x)}{(-x)^4+1} = -f(x)$ (**tek fonksiyon**) ve aralık $[-5, 5]$ simetrik $\\implies$ integral doğrudan $0$!",
+        "Çift fonksiyon sanılmış.",
+        "Yanlış.",
+        "Simetriden anında $0$ çıkar."
+      ],
+      "solution": "Simetrik $[-a, a]$ aralığında sürekli her **tek fonksiyonun** integrali $0$'dır.",
+      "trap": "Simetriyi kontrol etmeden karmaşık integral teknikleriyle 10 dakika kaybetmek!"
+    },
+    {
+      "id": "w10_q1",
+      "type": "classic",
+      "topic": "W10: u-Dönüşümü, Kısmi & Trig İntegraller",
+      "tags": [
+        "W10",
+        "u-Dönüşümü",
+        "Belirli İntegral"
+      ],
+      "difficulty": "orta",
+      "prompt": "$\\int_{0}^{1} x\\sqrt{1 + 3x^2}\\,dx$ belirli integralini $u$-dönüşümüyle (sınırları da $u$'ya çevirerek) hesaplayın.",
+      "hint": "$u = 1 + 3x^2 \\implies du = 6x\\,dx$; yeni sınırlar $x=0 \\to u=1$, $x=1 \\to u=4$!",
+      "solution": "$$\\frac{1}{6}\\int_1^4 u^{1/2}\\,du = \\frac{1}{6} \\cdot \\frac{2}{3}\\left[u^{3/2}\\right]_1^4 = \\frac{1}{9}(8 - 1) = \\mathbf{\\frac{7}{9}}$$",
+      "rubric": [
+        "u=1+3x² ve du/6 (+4 puan)",
+        "Sınırları 1..4'e çevirip 7/9 bulma (+6 puan)"
+      ],
+      "trap": "$u$'ya geçip eski sınırları ($0$ ve $1$) kullanmak!"
+    },
+    {
+      "id": "w10_q2",
+      "type": "classic",
+      "topic": "W10: u-Dönüşümü, Kısmi & Trig İntegraller",
+      "tags": [
+        "W10",
+        "u-Dönüşümü",
+        "tan x"
+      ],
+      "difficulty": "temel",
+      "prompt": "$\\int \\tan x\\,dx$ belirsiz integralini $u$-dönüşümü ile türetin (W10 slayt Örnek 6!).",
+      "hint": "$\\tan x = \\frac{\\sin x}{\\cos x}$ ve $u = \\cos x \\implies du = -\\sin x\\,dx$.",
+      "solution": "$$\\int \\frac{\\sin x}{\\cos x}\\,dx = -\\int \\frac{du}{u} = -\\ln|\\cos x| + C = \\mathbf{\\ln|\\sec x| + C}$$",
+      "rubric": [
+        "u=cos x dönüşümü (+5 puan)",
+        "-ln|cos x| + C veya ln|sec x| + C (+5 puan)"
+      ],
+      "trap": "Eksi işaretini ve $+C$ sabitini unutmak."
+    },
+    {
+      "id": "w10_q3",
+      "type": "classic",
+      "topic": "W10: u-Dönüşümü, Kısmi & Trig İntegraller",
+      "tags": [
+        "W10",
+        "Kısmi İntegrasyon",
+        "Döngüsel"
+      ],
+      "difficulty": "zor",
+      "prompt": "**[W10 Slayt Klasiği — Döngüsel Kısmi İntegrasyon!]**\n$$I = \\int e^x \\cos x\\,dx$$\nintegralini iki kez kısmi integrasyon uygulayarak hesaplayın.",
+      "hint": "Her iki adımda da tutarlı seçim yap ($u = e^x$ veya $u = \\cos x$); 2. adımda tekrar $-I$ çıkacak, sol tarafa atıp $2I$'yi 2'ye böl!",
+      "solution": "1. $u = e^x, dv = \\cos x\\,dx \\implies du = e^x\\,dx, v = \\sin x$:\n$$I = e^x\\sin x - \\int e^x\\sin x\\,dx$$\n2. İkinci integralde $u = e^x, dv = \\sin x\\,dx \\implies v = -\\cos x$:\n$$I = e^x\\sin x - \\left(-e^x\\cos x + \\int e^x\\cos x\\,dx\\right) = e^x\\sin x + e^x\\cos x - I$$\n3. $2I = e^x(\\sin x + \\cos x) \\implies I = \\mathbf{\\frac{e^x(\\sin x + \\cos x)}{2} + C}$.",
+      "rubric": [
+        "1. kısmi integrasyon (+3 puan)",
+        "2. kısmi integrasyon ve işaret dikkat (+4 puan)",
+        "2I çözümünden (e^x/2)(sin x + cos x) + C (+3 puan)"
+      ],
+      "trap": "İkinci adımda $u$ ve $dv$ rollerini ters çevirirsen $I = I$ (0 = 0) döngüsüne girersin!"
+    },
+    {
+      "id": "w10_q4",
+      "type": "classic",
+      "topic": "W10: u-Dönüşümü, Kısmi & Trig İntegraller",
+      "tags": [
+        "W10",
+        "Kısmi İntegrasyon",
+        "ln x"
+      ],
+      "difficulty": "orta",
+      "prompt": "$\\int_{1}^{e} x^2 \\ln x\\,dx$ belirli integralini kısmi integrasyonla hesaplayın.",
+      "hint": "LIATE kuralı: $u = \\ln x$, $dv = x^2\\,dx$!",
+      "solution": "$u = \\ln x \\implies du = \\frac{1}{x}dx$; $dv = x^2\\,dx \\implies v = \\frac{x^3}{3}$.\n$$\\left[\\frac{x^3}{3}\\ln x\\right]_1^e - \\int_1^e \\frac{x^2}{3}\\,dx = \\frac{e^3}{3} - \\left[\\frac{x^3}{9}\\right]_1^e = \\frac{e^3}{3} - \\frac{e^3 - 1}{9} = \\mathbf{\\frac{2e^3 + 1}{9}}$$",
+      "rubric": [
+        "u=ln x, dv=x²dx seçimi (+4 puan)",
+        "Doğru entegrasyon ve sınırlarla (2e³+1)/9 (+6 puan)"
+      ],
+      "trap": "$\\ln 1 = 0$ ve $\\ln e = 1$ değerlerini karıştırmak."
+    },
+    {
+      "id": "w10_q5",
+      "type": "classic",
+      "topic": "W10: u-Dönüşümü, Kısmi & Trig İntegraller",
+      "tags": [
+        "W10",
+        "Kısmi İntegrasyon",
+        "arctan x"
+      ],
+      "difficulty": "zor",
+      "prompt": "$\\int \\arctan x\\,dx$ integralini kısmi integrasyonla hesaplayın.",
+      "hint": "$u = \\arctan x$, $dv = 1\\,dx$ seç! Kalan integralde $w = 1 + x^2$ dönüşümü çıkar.",
+      "solution": "$u = \\arctan x \\implies du = \\frac{dx}{1+x^2}$; $v = x$.\n$$\\int \\arctan x\\,dx = x\\arctan x - \\int \\frac{x}{1 + x^2}\\,dx = \\mathbf{x\\arctan x - \\frac{1}{2}\\ln(1 + x^2) + C}$$",
+      "rubric": [
+        "u=arctan x, dv=dx (+4 puan)",
+        "Kalan integralde u-sub ile -(1/2)ln(1+x²) (+6 puan)"
+      ],
+      "trap": "$\\frac{1}{2}$ katsayısını unutmak."
+    },
+    {
+      "id": "w10_q6",
+      "type": "classic",
+      "topic": "W10: u-Dönüşümü, Kısmi & Trig İntegraller",
+      "tags": [
+        "W10",
+        "Trig İntegral",
+        "Tek Kuvvet"
+      ],
+      "difficulty": "orta",
+      "prompt": "$\\int \\sin^3 x \\cos^2 x\\,dx$ integralini hesaplayın.",
+      "hint": "$\\sin x$'in kuvveti **tek** ($3$)! Bir $\\sin x$ ayır, $\\sin^2 x = 1 - \\cos^2 x$ yaz ve $u = \\cos x$ yap!",
+      "solution": "$$\\int (1 - \\cos^2 x)\\cos^2 x \\sin x\\,dx \\quad (u = \\cos x, du = -\\sin x\\,dx)$$\n$$= -\\int (u^2 - u^4)\\,du = -\\frac{u^3}{3} + \\frac{u^5}{5} + C = \\mathbf{\\frac{\\cos^5 x}{5} - \\frac{\\cos^3 x}{3} + C}$$",
+      "rubric": [
+        "sin x ayırıp 1-cos²x yazma (+4 puan)",
+        "u=cos x ile (cos⁵x)/5 - (cos³x)/3 + C (+6 puan)"
+      ],
+      "trap": "$du = -\\sin x\\,dx$ eksi işaretini unutmak."
+    },
+    {
+      "id": "w10_q7",
+      "type": "classic",
+      "topic": "W10: u-Dönüşümü, Kısmi & Trig İntegraller",
+      "tags": [
+        "W10",
+        "Trig İntegral",
+        "Çift Kuvvet"
+      ],
+      "difficulty": "orta",
+      "prompt": "$\\int_{0}^{\\pi} \\sin^2 x\\,dx$ integralini yarım açı özdeşliğiyle hesaplayın (W10 slayt Örnek 18!).",
+      "hint": "$\\sin^2 x = \\frac{1 - \\cos(2x)}{2}$.",
+      "solution": "$$\\int_0^\\pi \\frac{1 - \\cos(2x)}{2}\\,dx = \\frac{1}{2}\\left[x - \\frac{\\sin(2x)}{2}\\right]_0^\\pi = \\mathbf{\\frac{\\pi}{2}}$$",
+      "rubric": [
+        "Yarım açı formülü (+5 puan)",
+        "π/2 (+5 puan)"
+      ],
+      "trap": "$\\sin^2 x$'in integralini $\\frac{\\sin^3 x}{3}$ yazmak!"
+    },
+    {
+      "id": "w10_q8",
+      "type": "classic",
+      "topic": "W10: u-Dönüşümü, Kısmi & Trig İntegraller",
+      "tags": [
+        "W10",
+        "Trig İntegral",
+        "tan-sec"
+      ],
+      "difficulty": "zor",
+      "prompt": "$\\int \\tan^3 x \\sec^3 x\\,dx$ integralini hesaplayın.",
+      "hint": "$\\tan x$'in kuvveti tek! Bir $\\sec x\\tan x$ ayır, $\\tan^2 x = \\sec^2 x - 1$ yaz, $u = \\sec x$ yap!",
+      "solution": "$$\\int (\\sec^2 x - 1)\\sec^2 x (\\sec x\\tan x\\,dx) = \\int (u^4 - u^2)\\,du = \\mathbf{\\frac{\\sec^5 x}{5} - \\frac{\\sec^3 x}{3} + C}$$",
+      "rubric": [
+        "sec x tan x ayırıp u = sec x (+5 puan)",
+        "(sec⁵x)/5 - (sec³x)/3 + C (+5 puan)"
+      ],
+      "trap": "$\\tan^2 x = 1 - \\sec^2 x$ diye işareti ters yazmak (doğrusu $\\sec^2 x - 1$)."
+    },
+    {
+      "id": "w10_q9",
+      "type": "mcq",
+      "topic": "W10: u-Dönüşümü, Kısmi & Trig İntegraller",
+      "tags": [
+        "W10",
+        "LIATE",
+        "Kısmi İntegrasyon"
+      ],
+      "difficulty": "temel",
+      "prompt": "$\\int x^2 e^{3x}\\,dx$ integralinde kısmi integrasyon için en uygun $u$ ve $dv$ seçimi hangisidir?",
+      "options": [
+        "$u = e^{3x}, dv = x^2\\,dx$",
+        "$u = x^2, dv = e^{3x}\\,dx$",
+        "$u = x^2 e^{3x}, dv = dx$",
+        "Kısmi integrasyonla çözülemez."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "$x^2$'nin integrali $x^3/3$ olur, derece büyür!",
+        "Doğru — $u = x^2$ seçilirse türevle derece $2 \\to 1 \\to 0$ düşer (LIATE: Algebraic önce, Exponential sonra).",
+        "Daha karmaşık hale gelir.",
+        "2 kez kısmi integrasyonla kolayca çözülür."
+      ],
+      "solution": "Polinom $x^2$'nin türevini alarak dereceyi sıfırlamak için $u = x^2, dv = e^{3x}\\,dx$ seçilir.",
+      "trap": "$u = e^{3x}$ seçip polinomun derecesini sonsuza büyütmek."
+    },
+    {
+      "id": "w10_q10",
+      "type": "classic",
+      "topic": "W10: u-Dönüşümü, Kısmi & Trig İntegraller",
+      "tags": [
+        "W10",
+        "u-Dönüşümü"
+      ],
+      "difficulty": "orta",
+      "prompt": "$\\int \\frac{dx}{x(\\ln x)^3}$ ($x > 1$) belirsiz integralini hesaplayın.",
+      "hint": "$u = \\ln x \\implies du = \\frac{1}{x}\\,dx$.",
+      "solution": "$$\\int u^{-3}\\,du = \\frac{u^{-2}}{-2} + C = \\mathbf{-\\frac{1}{2(\\ln x)^2} + C}$$",
+      "rubric": [
+        "u = ln x (+4 puan)",
+        "-1/(2(ln x)²) + C (+6 puan)"
+      ],
+      "trap": "$\\int u^{-3}\\,du$'yu $\\ln|u^3|$ sanmak!"
+    },
+    {
+      "id": "w12_q1",
+      "type": "classic",
+      "topic": "W12: Trig Dönüşüm & Basit Kesirler",
+      "tags": [
+        "W12",
+        "Trig Dönüşüm"
+      ],
+      "difficulty": "zor",
+      "prompt": "**[W12 Slayt Örneği!]** Trigonometrik dönüşüm kullanarak aşağıdaki integrali hesaplayın:\n$$\\int \\frac{\\sqrt{x^2 - 1}}{x^4}\\,dx \\quad (x > 1)$$",
+      "hint": "$x = \\sec\\theta \\implies dx = \\sec\\theta\\tan\\theta\\,d\\theta$, $\\sqrt{x^2-1} = \\tan\\theta$. İntegrali $\\sin\\theta, \\cos\\theta$ cinsine çevir!",
+      "solution": "1. $x = \\sec\\theta$: $\\int \\frac{\\tan\\theta \\cdot \\sec\\theta\\tan\\theta}{\\sec^4\\theta}\\,d\\theta = \\int \\frac{\\tan^2\\theta}{\\sec^3\\theta}\\,d\\theta = \\int \\sin^2\\theta\\cos\\theta\\,d\\theta$.\n2. $u = \\sin\\theta \\implies \\frac{\\sin^3\\theta}{3} + C$.\n3. Dik üçgenden ($\\sec\\theta = x/1 \\implies \\sin\\theta = \\frac{\\sqrt{x^2 - 1}}{x}$):\n$$\\mathbf{\\frac{(x^2 - 1)^{3/2}}{3x^3} + C}$$",
+      "rubric": [
+        "x = sec θ dönüşümü ve sin²θ cos θ (+5 puan)",
+        "Dik üçgenle x'e geri dönüp (x²-1)^(3/2)/(3x³) + C (+5 puan)"
+      ],
+      "trap": "Sonucu $\\theta$ cinsinden bırakıp $x$'e geri dönmemek!"
+    },
+    {
+      "id": "w12_q2",
+      "type": "classic",
+      "topic": "W12: Trig Dönüşüm & Basit Kesirler",
+      "tags": [
+        "W12",
+        "Trig Dönüşüm"
+      ],
+      "difficulty": "zor",
+      "prompt": "$\\int \\frac{dx}{(x^2 + 4)^{3/2}}$ integralini trigonometrik dönüşümle hesaplayın.",
+      "hint": "$x = 2\\tan\\theta \\implies dx = 2\\sec^2\\theta\\,d\\theta$, $(x^2+4)^{3/2} = 8\\sec^3\\theta$.",
+      "solution": "$$\\int \\frac{2\\sec^2\\theta\\,d\\theta}{8\\sec^3\\theta} = \\frac{1}{4}\\int \\cos\\theta\\,d\\theta = \\frac{1}{4}\\sin\\theta + C$$\n$\\tan\\theta = x/2 \\implies \\sin\\theta = \\frac{x}{\\sqrt{x^2 + 4}} \\implies \\mathbf{\\frac{x}{4\\sqrt{x^2 + 4}} + C}$.",
+      "rubric": [
+        "x = 2 tan θ dönüşümü (+5 puan)",
+        "x / (4√(x²+4)) + C (+5 puan)"
+      ],
+      "trap": "$2^3 = 8$ katsayısını unutmak."
+    },
+    {
+      "id": "w12_q3",
+      "type": "classic",
+      "topic": "W12: Trig Dönüşüm & Basit Kesirler",
+      "tags": [
+        "W12",
+        "Basit Kesirler",
+        "Farklı Lineer Kökler"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[W12 Slayt Örnek 5!]** Basit kesirlere ayırarak hesaplayın:\n$$\\int \\frac{x^2 + 2x - 1}{2x^3 + 3x^2 - 2x}\\,dx$$",
+      "hint": "Paydayı çarpanlarına ayır: $x(2x - 1)(x + 2)$!",
+      "solution": "1. $\\frac{x^2 + 2x - 1}{x(2x - 1)(x + 2)} = \\frac{A}{x} + \\frac{B}{2x - 1} + \\frac{C}{x + 2}$.\n2. Kökleri yerine koy:\n- $x = 0 \\implies -1 = A(-1)(2) \\implies A = \\frac{1}{2}$\n- $x = 1/2 \\implies \\frac{1}{4} = B(\\frac{1}{2})(\\frac{5}{2}) \\implies B = \\frac{1}{5}$\n- $x = -2 \\implies -1 = C(-2)(-5) \\implies C = -\\frac{1}{10}$\n3. İntegral ($\\int \\frac{dx}{2x-1} = \\frac{1}{2}\\ln|2x-1|$ dikkat!):\n$$\\mathbf{\\frac{1}{2}\\ln|x| + \\frac{1}{10}\\ln|2x - 1| - \\frac{1}{10}\\ln|x + 2| + C}$$",
+      "rubric": [
+        "Paydayı x(2x-1)(x+2) ayırma (+3 puan)",
+        "A=1/2, B=1/5, C=-1/10 (+4 puan)",
+        "2x-1'den gelen 1/2 ile 1/10 ln|2x-1| (+3 puan)"
+      ],
+      "trap": "$\\int \\frac{1/5}{2x-1}\\,dx$ alırken paydadaki $2$'ye bölmeyi unutup $\\frac{1}{5}\\ln|2x-1|$ yazmak!"
+    },
+    {
+      "id": "w12_q4",
+      "type": "classic",
+      "topic": "W12: Trig Dönüşüm & Basit Kesirler",
+      "tags": [
+        "W12",
+        "Basit Kesirler",
+        "Tekrarlı Kök"
+      ],
+      "difficulty": "zor",
+      "prompt": "Basit kesirlere ayırarak hesaplayın:\n$$\\int \\frac{4x}{(x - 1)(x + 1)^2}\\,dx$$",
+      "hint": "Tekrarlı $(x+1)^2$ çarpanı için hem $\\frac{B}{x+1}$ hem $\\frac{C}{(x+1)^2}$ terimi yazılır!",
+      "solution": "1. $\\frac{4x}{(x-1)(x+1)^2} = \\frac{A}{x-1} + \\frac{B}{x+1} + \\frac{C}{(x+1)^2}$.\n2. $x=1 \\implies 4 = 4A \\implies A = 1$; $x=-1 \\implies -4 = -2C \\implies C = 2$; $x^2$ katsayısı: $A + B = 0 \\implies B = -1$.\n3. İntegral:\n$$\\mathbf{\\ln|x - 1| - \\ln|x + 1| - \\frac{2}{x + 1} + C}$$",
+      "rubric": [
+        "Tekrarlı kök şablonu (+3 puan)",
+        "A=1, B=-1, C=2 (+4 puan)",
+        "Doğru integral (-2/(x+1)!) (+3 puan)"
+      ],
+      "trap": "$\\int \\frac{2}{(x+1)^2}\\,dx$'i $2\\ln(x+1)^2$ yazmak — doğrusu $-\\frac{2}{x+1}$!"
+    },
+    {
+      "id": "w12_q5",
+      "type": "classic",
+      "topic": "W12: Trig Dönüşüm & Basit Kesirler",
+      "tags": [
+        "W12",
+        "Polinom Bölmesi",
+        "Tam Kare"
+      ],
+      "difficulty": "zor",
+      "prompt": "**[W12 Slayt Örnek 8!]** Pay ve payda aynı dereceli olduğundan önce polinom bölmesi yaparak hesaplayın:\n$$\\int \\frac{4x^2 - 3x + 2}{4x^2 - 4x + 3}\\,dx$$",
+      "hint": "Bölme: $1 + \\frac{x - 1}{4x^2 - 4x + 3}$. Payda indirgenemez ($\\Delta < 0$), tam kareye tamamla: $(2x - 1)^2 + 2$!",
+      "solution": "1. Polinom bölmesi: $1 + \\frac{x - 1}{4x^2 - 4x + 3}$.\n2. Paydanın türevi $8x - 4$'ü payda oluştur:\n$$x - 1 = \\frac{1}{8}(8x - 4) - \\frac{1}{2}$$\n3. İkinci parça için payda $(2x-1)^2 + (\\sqrt{2})^2$:\n$$\\int \\left(1 + \\frac{1}{8}\\frac{8x-4}{4x^2-4x+3} - \\frac{1}{2}\\frac{1}{(2x-1)^2 + 2}\\right)dx$$\n$$= \\mathbf{x + \\frac{1}{8}\\ln(4x^2 - 4x + 3) - \\frac{1}{4\\sqrt{2}}\\arctan\\left(\\frac{2x - 1}{\\sqrt{2}}\\right) + C}$$",
+      "rubric": [
+        "Polinom bölmesi (+3 puan)",
+        "(8x-4) ayırma ile (1/8)ln(...) (+4 puan)",
+        "Tam kare ve arctan terimi (+3 puan)"
+      ],
+      "trap": "Payın derecesi paydaya eşit veya büyükken bölme yapmadan basit kesirlere ayırmaya kalkmak!"
+    },
+    {
+      "id": "w12_q6",
+      "type": "mcq",
+      "topic": "W12: Trig Dönüşüm & Basit Kesirler",
+      "tags": [
+        "W12",
+        "Basit Kesir Şablonu"
+      ],
+      "difficulty": "orta",
+      "prompt": "$\\frac{x + 5}{x^2(x - 1)(x^2 + 4)}$ rasyonel fonksiyonunun doğru basit kesir açılımı hangisidir?",
+      "options": [
+        "$\\frac{A}{x^2} + \\frac{B}{x - 1} + \\frac{C}{x^2 + 4}$",
+        "$\\frac{A}{x} + \\frac{B}{x^2} + \\frac{C}{x - 1} + \\frac{Dx + E}{x^2 + 4}$",
+        "$\\frac{Ax + B}{x^2} + \\frac{C}{x - 1} + \\frac{D}{x^2 + 4}$",
+        "$\\frac{A}{x} + \\frac{B}{x^2} + \\frac{C}{x - 1} + \\frac{D}{x^2 + 4}$"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "$A/x$ terimi eksik ve $x^2+4$ üzerinde lineer $Dx+E$ olmalı.",
+        "Doğru! Tekrarlı lineer $x^2 \\to A/x + B/x^2$; indirgenemez kuadratik $x^2+4 \\to (Dx+E)/(x^2+4)$.",
+        "$x^2+4$ üzerinde $Dx+E$ olmalı.",
+        "İndirgenemez kuadratik üzerinde sabit $D$ yetmez, $Dx+E$ gerekir."
+      ],
+      "solution": "Tekrarlı lineer çarpan için tüm kuvvetler, indirgenemez kuadratik için $Dx + E$ payı yazılır.",
+      "trap": "$x^2 + 4$ gibi indirgenemez kuadratiklerin payına sadece $D$ yazmak!"
+    },
+    {
+      "id": "w12_q7",
+      "type": "mcq",
+      "topic": "W12: Trig Dönüşüm & Basit Kesirler",
+      "tags": [
+        "W12",
+        "Trig Dönüşüm Eşleştirme"
+      ],
+      "difficulty": "temel",
+      "prompt": "$\\sqrt{9 - x^2}$ ifadesini içeren bir integralde hangi trigonometrik dönüşüm kullanılır?",
+      "options": [
+        "$x = 3\\tan\\theta$",
+        "$x = 3\\sec\\theta$",
+        "$x = 3\\sin\\theta$",
+        "$x = 9\\sin\\theta$"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "$\\sqrt{9+x^2}$ için kullanılır.",
+        "$\\sqrt{x^2-9}$ için kullanılır.",
+        "Doğru: $\\sqrt{9 - 9\\sin^2\\theta} = 3\\cos\\theta$.",
+        "$a = \\sqrt{9} = 3$, $9$ değil."
+      ],
+      "solution": "$\\sqrt{a^2 - x^2}$ için $x = a\\sin\\theta$ ($a=3$).",
+      "trap": "$a^2 = 9$ yerine $a = 9$ almak."
+    },
+    {
+      "id": "w12_q8",
+      "type": "classic",
+      "topic": "W12: Trig Dönüşüm & Basit Kesirler",
+      "tags": [
+        "W12",
+        "Tam Kareye Tamamlama"
+      ],
+      "difficulty": "orta",
+      "prompt": "$\\int \\frac{dx}{x^2 + 4x + 13}$ integralini tam kareye tamamlayarak hesaplayın.",
+      "hint": "$x^2 + 4x + 13 = (x + 2)^2 + 3^2$; $\\int \\frac{du}{u^2 + a^2} = \\frac{1}{a}\\arctan(u/a) + C$.",
+      "solution": "$$\\int \\frac{dx}{(x + 2)^2 + 3^2} = \\mathbf{\\frac{1}{3}\\arctan\\left(\\frac{x + 2}{3}\\right) + C}$$",
+      "rubric": [
+        "(x+2)² + 9 (+5 puan)",
+        "(1/3) arctan((x+2)/3) + C (+5 puan)"
+      ],
+      "trap": "$\\frac{1}{a}$ ($\\frac{1}{3}$) katsayısını unutmak!"
+    },
+    {
+      "id": "w13_q1",
+      "type": "classic",
+      "topic": "W13: Eğriler Arası Alan & Dönel Hacimler",
+      "tags": [
+        "W13",
+        "Alan",
+        "Washer Hacim"
+      ],
+      "difficulty": "zor",
+      "prompt": "**[W13 Klasiği — Alan + Washer Hacim]**\nŞekildeki $y = \\sqrt{x}$ ve $y = x^2$ eğrileri arasında kalan kapalı bölge için:\na) Bölgenin **alanını** hesaplayın.\nb) Bu bölge **$x$-ekseni** etrafında döndürüldüğünde oluşan cismin **hacmini** (Washer yöntemiyle) bulun.",
+      "visualSvg": "<svg viewBox=\"0 0 400 225\" width=\"380\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\">\n  <rect width=\"400\" height=\"225\" fill=\"#ffffff\" rx=\"8\"/>\n  <!-- Axes -->\n  <line x1=\"45\" y1=\"185\" x2=\"365\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"2\"/>\n  <line x1=\"75\" y1=\"205\" x2=\"75\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"200\" font-weight=\"bold\">x</text>\n  <text x=\"60\" y=\"32\" font-weight=\"bold\">y</text>\n  <!-- Shaded region between y=sqrt(x) and y=x^2 from (0,0) to (1,1) mapped to (75,185)->(295,45) -->\n  <path d=\"M75 185 Q130 65 295 45 Q240 165 75 185 Z\" fill=\"rgba(37,99,235,0.20)\" stroke=\"none\"/>\n  <!-- y = sqrt(x) -->\n  <path d=\"M75 185 Q130 65 295 45\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n  <text x=\"148\" y=\"74\" fill=\"#2563eb\" font-weight=\"bold\">y = √x (üst / R_dış)</text>\n  <!-- y = x^2 -->\n  <path d=\"M75 185 Q240 165 295 45\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\"/>\n  <text x=\"215\" y=\"160\" fill=\"#dc2626\" font-weight=\"bold\">y = x² (alt / r_iç)</text>\n  <!-- Points -->\n  <circle cx=\"75\" cy=\"185\" r=\"4\" fill=\"#0f172a\"/>\n  <circle cx=\"295\" cy=\"45\" r=\"4\" fill=\"#0f172a\"/>\n  <text x=\"303\" y=\"48\" font-weight=\"bold\">(1, 1)</text>\n  <line x1=\"295\" y1=\"45\" x2=\"295\" y2=\"185\" stroke=\"#94a3b8\" stroke-dasharray=\"4,3\"/>\n  <text x=\"292\" y=\"200\">1</text>\n</svg>",
+      "visualCaption": "y = √x ve y = x² eğrileri arasındaki kapalı bölge",
+      "hint": "Kesim noktaları $(0,0)$ ve $(1,1)$. Üst eğri $R_{\\text{dış}} = \\sqrt{x}$, alt eğri $r_{\\text{iç}} = x^2$. DİKKAT: $R^2 - r^2$, $(R - r)^2$ DEĞİLDİR!",
+      "solution": "**a) Alan:**\n$$A = \\int_0^1 (\\sqrt{x} - x^2)\\,dx = \\left[\\frac{2}{3}x^{3/2} - \\frac{x^3}{3}\\right]_0^1 = \\frac{2}{3} - \\frac{1}{3} = \\mathbf{\\frac{1}{3}}$$\n\n**b) Hacim (Washer):**\n$$V = \\pi\\int_0^1 \\left((\\sqrt{x})^2 - (x^2)^2\\right)\\,dx = \\pi\\int_0^1 (x - x^4)\\,dx = \\pi\\left[\\frac{x^2}{2} - \\frac{x^5}{5}\\right]_0^1 = \\mathbf{\\frac{3\\pi}{10}}$$",
+      "rubric": [
+        "Alan = 1/3 (+4 puan)",
+        "Washer formülü π∫(R² - r²)dx (+3 puan)",
+        "Hacim = 3π/10 (+3 puan)"
+      ],
+      "trap": "Washer formülünde $\\pi\\int (R - r)^2\\,dx$ yazmak hacim sorularının en büyük ölümcül hatasıdır! Doğrusu $\\pi\\int (R^2 - r^2)\\,dx$."
+    },
+    {
+      "id": "w13_q2",
+      "type": "classic",
+      "topic": "W13: Eğriler Arası Alan & Dönel Hacimler",
+      "tags": [
+        "W13",
+        "y'ye Göre Alan"
+      ],
+      "difficulty": "zor",
+      "prompt": "**[W13 Slayt Örnek 2!]** $y = x - 1$ doğrusu ile $y^2 = 2x + 6$ parabolü arasında kalan kapalı bölgenin alanını **$y$'ye göre** entegre ederek hesaplayın.",
+      "hint": "$x$'i $y$ cinsinden yaz: sağ eğri $x = y + 1$, sol eğri $x = \\frac{y^2 - 6}{2}$. Kesim noktaları $y = -2$ ve $y = 4$!",
+      "solution": "1. Kesim noktaları: $y + 1 = \\frac{y^2 - 6}{2} \\implies y^2 - 2y - 8 = (y - 4)(y + 2) = 0 \\implies y = -2, 4$.\n2. Alan ($x_{\\text{sağ}} - x_{\\text{sol}}$):\n$$A = \\int_{-2}^{4} \\left((y + 1) - \\frac{y^2 - 6}{2}\\right)dy = \\int_{-2}^{4} \\left(-\\frac{y^2}{2} + y + 4\\right)dy$$\n$$= \\left[-\\frac{y^3}{6} + \\frac{y^2}{2} + 4y\\right]_{-2}^{4} = \\left(-\\frac{64}{6} + 8 + 16\\right) - \\left(\\frac{8}{6} + 2 - 8\\right) = \\mathbf{18}$$",
+      "rubric": [
+        "Kesim noktaları y=-2, 4 (+3 puan)",
+        "x_sağ - x_sol kurulumu (+3 puan)",
+        "Alan = 18 (+4 puan)"
+      ],
+      "trap": "$x$'e göre çözmeye çalışırsan bölgeyi $x=-1$'de iki ayrı integrale bölmek zorunda kalırsın; $y$'ye göre tek integralde biter!"
+    },
+    {
+      "id": "w13_q3",
+      "type": "classic",
+      "topic": "W13: Eğriler Arası Alan & Dönel Hacimler",
+      "tags": [
+        "W13",
+        "Disk Yöntemi",
+        "y-Ekseni"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[W13 Slayt Örnek 7!]** $y = x^3$, $y = 8$ ve $x = 0$ ile sınırlı bölge **$y$-ekseni** etrafında döndürülüyor. Oluşan cismin hacmini Disk yöntemiyle hesaplayın.",
+      "hint": "$y$-ekseni etrafında dönüş -> $y$'ye göre entegre et! Yarıçap $x = y^{1/3}$, sınırlar $y = 0 \\to 8$.",
+      "solution": "$$V = \\pi\\int_0^8 (y^{1/3})^2\\,dy = \\pi\\int_0^8 y^{2/3}\\,dy = \\pi\\left[\\frac{3}{5}y^{5/3}\\right]_0^8 = \\pi \\cdot \\frac{3}{5}(32) = \\mathbf{\\frac{96\\pi}{5}}$$",
+      "rubric": [
+        "x = y^(1/3) ve sınırlar 0..8 (+4 puan)",
+        "96π/5 (+6 puan)"
+      ],
+      "trap": "$x$'e göre $\\pi\\int_0^2 (x^3)^2\\,dx$ yazmak ($x$-ekseni etrafında dönüşle karıştırmak!)."
+    },
+    {
+      "id": "w13_q4",
+      "type": "classic",
+      "topic": "W13: Eğriler Arası Alan & Dönel Hacimler",
+      "tags": [
+        "W13",
+        "Kaydırılmış Eksen",
+        "Washer"
+      ],
+      "difficulty": "zor",
+      "prompt": "$y = \\sqrt{x}$ ve $y = x^2$ eğrileri arasındaki bölge **$y = 2$ doğrusu** etrafında döndürülüyor. Oluşan hacmi veren integrali kurup hesaplayın.",
+      "hint": "Dönme ekseni $y = 2$ yukarıda! $y=2$'ye daha uzak olan $y=x^2$ dış yarıçaptır: $R_{\\text{dış}} = 2 - x^2$, $r_{\\text{iç}} = 2 - \\sqrt{x}$!",
+      "solution": "$$V = \\pi\\int_0^1 \\left((2 - x^2)^2 - (2 - \\sqrt{x})^2\\right)\\,dx$$\n$$= \\pi\\int_0^1 \\left((4 - 4x^2 + x^4) - (4 - 4\\sqrt{x} + x)\\right)\\,dx = \\pi\\int_0^1 (x^4 - 4x^2 - x + 4x^{1/2})\\,dx$$\n$$= \\pi\\left(\\frac{1}{5} - \\frac{4}{3} - \\frac{1}{2} + \\frac{8}{3}\\right) = \\pi\\left(\\frac{1}{5} + \\frac{4}{3} - \\frac{1}{2}\\right) = \\mathbf{\\frac{31\\pi}{30}}$$",
+      "rubric": [
+        "R_dış = 2 - x², r_iç = 2 - √x (+5 puan)",
+        "31π/30 (+5 puan)"
+      ],
+      "trap": "$R_{\\text{dış}}$ ile $r_{\\text{iç}}$'i karıştırıp negatif hacim bulmak!"
+    },
+    {
+      "id": "w13_q5",
+      "type": "classic",
+      "topic": "W13: Eğriler Arası Alan & Dönel Hacimler",
+      "tags": [
+        "W13",
+        "Kesişen Eğriler",
+        "Alan"
+      ],
+      "difficulty": "orta",
+      "prompt": "$y = \\sin x$ ve $y = \\cos x$ eğrileri ile $x = 0$ ve $x = \\pi/2$ doğruları arasında kalan **toplam alanı** hesaplayın.",
+      "hint": "$x = \\pi/4$'te eğriler kesişir ve üstteki eğri değişir! İki parçaya böl: $[0, \\pi/4]$'te $\\cos x$ üstte, $[\\pi/4, \\pi/2]$'de $\\sin x$ üstte.",
+      "solution": "$$A = \\int_0^{\\pi/4} (\\cos x - \\sin x)\\,dx + \\int_{\\pi/4}^{\\pi/2} (\\sin x - \\cos x)\\,dx$$\nSimetriden iki alan eşittir: $A = 2[\\sin x + \\cos x]_0^{\\pi/4} = 2(\\sqrt{2} - 1) = \\mathbf{2\\sqrt{2} - 2}$.",
+      "rubric": [
+        "x = π/4 kesim noktasında bölme (+5 puan)",
+        "2√2 - 2 (+5 puan)"
+      ],
+      "trap": "Tek integral $\\int_0^{\\pi/2}(\\cos x - \\sin x)\\,dx = 0$ bulmak!"
+    },
+    {
+      "id": "w13_q6",
+      "type": "classic",
+      "topic": "W13: Eğriler Arası Alan & Dönel Hacimler",
+      "tags": [
+        "W13",
+        "Küre Hacmi İspatı"
+      ],
+      "difficulty": "temel",
+      "prompt": "$y = \\sqrt{r^2 - x^2}$ ($-r \\le x \\le r$) yarım çemberini $x$-ekseni etrafında döndürerek kürenin hacim formülünü ($V = \\frac{4}{3}\\pi r^3$) integral ile kanıtlayın (W13 slaytı).",
+      "hint": "Disk yöntemi: $V = \\pi\\int_{-r}^r (r^2 - x^2)\\,dx$ (çift fonksiyon simetrisini kullan!).",
+      "solution": "$$V = 2\\pi\\int_0^r (r^2 - x^2)\\,dx = 2\\pi\\left[r^2 x - \\frac{x^3}{3}\\right]_0^r = 2\\pi\\left(r^3 - \\frac{r^3}{3}\\right) = \\mathbf{\\frac{4}{3}\\pi r^3}$$",
+      "rubric": [
+        "Disk integrali (+5 puan)",
+        "4πr³/3 ispatı (+5 puan)"
+      ],
+      "trap": "$r$'yi değişken sanıp $r^2$'nin integralini $r^3/3$ almak ($r$ sabittir, değişken $x$'tir!)."
+    },
+    {
+      "id": "w13_q7",
+      "type": "mcq",
+      "topic": "W13: Eğriler Arası Alan & Dönel Hacimler",
+      "tags": [
+        "W13",
+        "Hacim Kurulumu"
+      ],
+      "difficulty": "orta",
+      "prompt": "$y = x$ ve $y = 2x$ doğruları ile $x = 3$ arasında kalan bölge $x$-ekseni etrafında döndürülürse hacmi veren doğru integral hangisidir?",
+      "options": [
+        "$\\pi\\int_0^3 (2x - x)^2\\,dx$",
+        "$\\pi\\int_0^3 (4x^2 - x^2)\\,dx$",
+        "$2\\pi\\int_0^3 (2x - x)\\,dx$",
+        "$\\pi\\int_0^3 (x^2 - 4x^2)\\,dx$"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "$(R-r)^2$ yanlıştır!",
+        "Doğru: $R_{\\text{dış}} = 2x$, $r_{\\text{iç}} = x \\implies \\pi\\int_0^3 ((2x)^2 - x^2)\\,dx = \\pi\\int_0^3 (4x^2 - x^2)\\,dx$.",
+        "Kareler eksik.",
+        "Dış ve iç yarıçap ters yazılmış."
+      ],
+      "solution": "Washer yöntemi: $\\pi\\int_0^3 (R^2 - r^2)\\,dx = \\pi\\int_0^3 3x^2\\,dx = 27\\pi$.",
+      "trap": "$(2x-x)^2$ yazmak!"
+    },
+    {
+      "id": "w13_q8",
+      "type": "mcq",
+      "topic": "W13: Eğriler Arası Alan & Dönel Hacimler",
+      "tags": [
+        "W13",
+        "Ortalama Değer"
+      ],
+      "difficulty": "temel",
+      "prompt": "$f(x) = 3x^2$ fonksiyonunun $[1, 3]$ aralığındaki **ortalama değeri ($f_{\\text{avg}}$)** nedir?",
+      "options": [
+        "$26$",
+        "$13$",
+        "$9$",
+        "$18$"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Bu sadece integralin değeridir; $b-a = 2$'ye bölmeyi unutma!",
+        "Doğru: $\\frac{1}{3-1}\\int_1^3 3x^2\\,dx = \\frac{1}{2}[x^3]_1^3 = \\frac{27 - 1}{2} = 13$.",
+        "Yanlış.",
+        "Yanlış."
+      ],
+      "solution": "$f_{\\text{avg}} = \\frac{1}{b-a}\\int_a^b f(x)\\,dx = \\frac{26}{2} = \\mathbf{13}$.",
+      "trap": "$\\frac{1}{b-a}$ çarpanını unutmak."
+    }
+  ]
+}

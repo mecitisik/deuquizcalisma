@@ -1,0 +1,1949 @@
+{
+  "id": "che1115-genel-kimya",
+  "title": "CHE 1115 — Genel Kimya (Ch 1–12 | Klasik Sınav Paketi)",
+  "description": "KIMYASLAYTLAR klasöründeki 13 ders sunumu + 4 laboratuvar kılavuzundan (Deney 1–8) üretilmiş 90 soruluk kapsamlı sınav havuzu. Chapter 5–12 ve kritik lab soruları ağırlıklıdır; puanlama rubrikli klasik sorular, sınav tuzakları, 4 adet SVG diyagram ve sabitler/formüller kartı içerir.",
+  "referenceSheet": [
+    {
+      "title": "Temel Sabitler & Birim Dönüşümleri",
+      "items": [
+        "Gaz Sabiti: $R = 0.08206\\text{ L}\\cdot\\text{atm}/(\\text{mol}\\cdot\\text{K}) = 8.314\\text{ J}/(\\text{mol}\\cdot\\text{K})$",
+        "Avogadro Sayısı: $N_A = 6.022 \\times 10^{23}\\text{ mol}^{-1}$",
+        "Faraday Sabiti: $F = 96485\\text{ C/mol } e^-$",
+        "Planck & Işık Hızı: $h = 6.626 \\times 10^{-34}\\text{ J}\\cdot\\text{s}$, $c = 2.998 \\times 10^8\\text{ m/s}$, $R_H = 2.18 \\times 10^{-18}\\text{ J}$",
+        "Basınç & Enerji: $1\\text{ atm} = 760\\text{ torr} = 760\\text{ mmHg} = 101.325\\text{ kPa}$; $1\\text{ L}\\cdot\\text{atm} = 101.3\\text{ J}$; $1\\text{ cal} = 4.184\\text{ J}$",
+        "Su için sabitler: $c_{\\text{su}} = 4.184\\text{ J}/(\\text{g}\\cdot^\\circ\\text{C})$, $K_b = 0.512\\text{ }^\\circ\\text{C}/m$, $K_f = 1.86\\text{ }^\\circ\\text{C}/m$"
+      ]
+    },
+    {
+      "title": "Kritik Formüller (Ch 5 – Ch 12)",
+      "items": [
+        "Gazlar: $PV = nRT$, $M = \\frac{dRT}{P}$, $P_i = X_i P_{\\text{top}}$, $\\frac{r_1}{r_2} = \\sqrt{\\frac{M_2}{M_1}}$, $u_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$ ($M$ kg/mol!)",
+        "Çözeltiler: $S_g = kP_g$ (Henry), $P_{\\text{çöz}} = X_{\\text{çözücü}} P^\\circ$ (Raoult), $\\Delta T_b = i K_b m$, $\\Delta T_f = i K_f m$, $\\Pi = iMRT$",
+        "Termokimya: $\\Delta E = q + w$, $w = -P\\Delta V$, $q = m c \\Delta T$, $\\Delta H^\\circ_{\\text{rxn}} = \\sum n\\Delta H^\\circ_f(\\text{ürün}) - \\sum m\\Delta H^\\circ_f(\\text{giren})$",
+        "Elektrokimya: $E^\\circ_{\\text{cell}} = E^\\circ_{\\text{red}}(\\text{katot}) - E^\\circ_{\\text{red}}(\\text{anot})$, $E = E^\\circ - \\frac{0.0592}{n}\\log Q$ ($25^\\circ\\text{C}$), $\\Delta G^\\circ = -nFE^\\circ = -RT\\ln K$, $Q = I \\cdot t$"
+      ]
+    },
+    {
+      "title": "Suda Çözünürlük Kuralları (Hızlı Özet)",
+      "items": [
+        "Her zaman çözünür: Grup 1A ($\\text{Li}^+, \\text{Na}^+, \\text{K}^+$), $\\text{NH}_4^+$, $\\text{NO}_3^-$, $\\text{CH}_3\\text{COO}^-$, $\\text{ClO}_4^-$",
+        "Halojenürler ($\\text{Cl}^-, \\text{Br}^-, \\text{I}^-$): Çoğu çözünür; **istisnalar:** $\\text{Ag}^+, \\text{Hg}_2^{2+}, \\text{Pb}^{2+}$",
+        "Sülfatlar ($\\text{SO}_4^{2-}$): Çoğu çözünür; **istisnalar:** $\\text{Ba}^{2+}, \\text{Sr}^{2+}, \\text{Pb}^{2+}, \\text{Ca}^{2+}, \\text{Hg}_2^{2+}$",
+        "Çoğunlukla çözünmez: $\\text{CO}_3^{2-}, \\text{PO}_4^{3-}, \\text{S}^{2-}, \\text{OH}^-$ (Grup 1A ve $\\text{NH}_4^+$ hariç)"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ch1_q1",
+      "type": "classic",
+      "topic": "Ch 1: Ölçüm & Anlamlı Rakamlar",
+      "tags": [
+        "Ch 1",
+        "Anlamlı Rakamlar",
+        "Birim Analizi"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki karma işlemi anlamlı rakam (significant figures) kurallarına tam uyarak adım adım hesaplayın ve sonucu doğru anlamlı rakam sayısıyla raporlayın:\n$$\\frac{(12.482 - 12.15) \\times 4.350}{0.0250}$$",
+      "hint": "Önce parantez içindeki çıkarma işlemini yapıp ondalık basamak kuralını uygula, ancak ara adımda yuvarlamadan koruyup sadece anlamlı rakam sayısını takip et!",
+      "solution": "1. **Çıkarma adımı:** $12.482 - 12.15 = 0.332$. En az ondalık basamak ($12.15 \\rightarrow 2$ ondalık) belirleyicidir; bu yüzden $0.33\\underline{2}$ yalnızca **2 anlamlı rakama** sahiptir.\n2. **Çarpma ve bölme:** $\\frac{0.332 \\times 4.350}{0.0250} = 57.768$.\n3. **Yuvarlama:** En az anlamlı rakam (2) geçerlidir $\\implies$ **$58$**.",
+      "rubric": [
+        "Çıkarma adımında 2 anlamlı rakam kaldığını tespit (+4 puan)",
+        "Ara yuvarlama yapmadan 57.768 bulma (+3 puan)",
+        "Nihai sonucu 2 anlamlı rakamla 58 verme (+3 puan)"
+      ],
+      "trap": "Çıkarma işleminin anlamlı rakam sayısını 5'ten 2'ye düşürdüğünü gözden kaçırmak!"
+    },
+    {
+      "id": "ch2_q1",
+      "type": "classic",
+      "topic": "Ch 2: Atomlar, İyonlar & Adlandırma",
+      "tags": [
+        "Ch 2",
+        "İzotop",
+        "Adlandırma"
+      ],
+      "difficulty": "orta",
+      "prompt": "a) Doğada yalnızca iki izotopu bulunan X elementinin ortalama atom kütlesi $63.55\\text{ amu}$'dur. İzotopların kütleleri $^{63}\\text{X} = 62.93\\text{ amu}$ ve $^{65}\\text{X} = 64.93\\text{ amu}$ olduğuna göre her iki izotopun doğal bolluk yüzdelerini hesaplayın.\nb) Aşağıdaki bileşiklerin sistematik (IUPAC) adlarını yazın: $\\text{Fe}_2(\\text{SO}_4)_3$, $\\text{P}_4\\text{O}_{10}$, $\\text{HClO}_2(\\text{aq})$.",
+      "hint": "a) Birinci izotopa $x$, ikincisine $1-x$ de. b) Geçiş metalinde Roma rakamı, kovalentte önek, oksiasitte -ite -> -ous acid!",
+      "solution": "**a) İzotop bollukları:** $62.93x + 64.93(1 - x) = 63.55 \\implies 2.00x = 1.38 \\implies x = 0.690$.\n- $^{63}\\text{X}$: **$\\%69.0$**, $^{65}\\text{X}$: **$\\%31.0$**.\n\n**b) Adlandırma:**\n- $\\text{Fe}_2(\\text{SO}_4)_3$: **Iron(III) sulfate** (Demir(III) sülfat)\n- $\\text{P}_4\\text{O}_{10}$: **Tetraphosphorus decoxide**\n- $\\text{HClO}_2(\\text{aq})$: **Chlorous acid** (Kloröz asit)",
+      "rubric": [
+        "Ağırlıklı ortalama ile %69.0 ve %31.0 (+5 puan)",
+        "Iron(III) sulfate için Roma rakamı (+2 puan)",
+        "Kovalent adlandırma ve Chlorous acid (+3 puan)"
+      ],
+      "trap": "İyonik bileşikte 'diiron trisulfate' yazmak; iyonik bileşiklerde sayısal önek kullanılmaz."
+    },
+    {
+      "id": "ch3_q1",
+      "type": "classic",
+      "topic": "Ch 3: Atomun Elektronik Yapısı",
+      "tags": [
+        "Ch 3",
+        "Bohr Modeli",
+        "Foton"
+      ],
+      "difficulty": "zor",
+      "prompt": "Bir hidrojen atomunda elektron $n = 4$ enerji düzeyinden $n = 2$ enerji düzeyine geçiş yapıyor.\na) Bu geçişte enerji soğurulur mu yoksa salınır mı? Geçiş enerjisini ($\\Delta E$) Joule cinsinden hesaplayın ($R_H = 2.18 \\times 10^{-18}\\text{ J}$).\nb) Yayınlanan fotonun dalga boyunu (nm cinsinden) bulun.",
+      "hint": "$\\Delta E = -R_H\\left(\\frac{1}{n_f^2} - \\frac{1}{n_i^2}\\right)$. Foton enerjisi pozitiftir: $E_{\\text{foton}} = |\\Delta E| = \\frac{hc}{\\lambda}$.",
+      "solution": "**a)** Yüksekten düşüğe geçiş $\\rightarrow$ enerji **salınır (emisyon)**.\n$$\\Delta E = -2.18 \\times 10^{-18}\\left(\\frac{1}{4} - \\frac{1}{16}\\right) = -4.09 \\times 10^{-19}\\text{ J}$$\n**b)** $\\lambda = \\frac{(6.626 \\times 10^{-34})(2.998 \\times 10^8)}{4.0875 \\times 10^{-19}} = 4.86 \\times 10^{-7}\\text{ m} = \\mathbf{486\\text{ nm}}$.",
+      "rubric": [
+        "ΔE = -4.09 × 10⁻¹⁹ J ve emisyon (+5 puan)",
+        "Pozitif foton enerjisiyle λ = 486 nm (+5 puan)"
+      ],
+      "trap": "Negatif $\\Delta E$'yi doğrudan dalga boyu formülüne koyup negatif dalga boyu bulmak!"
+    },
+    {
+      "id": "ch3_q2",
+      "type": "mcq",
+      "topic": "Ch 3: Atomun Elektronik Yapısı",
+      "tags": [
+        "Ch 3",
+        "Kuantum Sayıları"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki kuantum sayısı setlerinden $(n, l, m_l, m_s)$ hangisi bir atomdaki bir elektron için **geçerlidir**?",
+      "options": [
+        "$(3, 3, -1, +1/2)$",
+        "$(2, 1, -2, -1/2)$",
+        "$(4, 2, -2, +1/2)$",
+        "$(3, 0, +1, -1/2)$"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "$l$ en fazla $n-1$ olabilir; $n=3$ için $l=3$ olamaz.",
+        "$m_l$ aralığı $[-l, +l]$'dir; $l=1$ için $-2$ olamaz.",
+        "Tüm kurallara uyar ($4d$ orbitali).",
+        "$l=0$ için $m_l$ yalnızca $0$ olabilir."
+      ],
+      "solution": "$n \\ge 1$, $0 \\le l \\le n-1$, $-l \\le m_l \\le +l$, $m_s = \\pm 1/2$. Yalnızca $(4, 2, -2, +1/2)$ geçerlidir.",
+      "trap": "$l = n$ olabileceğini sanmak ($3f$ orbitali yoktur)."
+    },
+    {
+      "id": "ch3p_q1",
+      "type": "classic",
+      "topic": "Ch 3P: Periyodik Özellikler",
+      "tags": [
+        "Ch 3P",
+        "İzoelektronik",
+        "Elektron Dizilimi"
+      ],
+      "difficulty": "orta",
+      "prompt": "a) $\\text{O}^{2-}$, $\\text{F}^-$, $\\text{Na}^+$, $\\text{Mg}^{2+}$ ve $\\text{Al}^{3+}$ iyonlarını **iyonik yarıçapı artacak şekilde** sıralayın ve gerekçesini $Z_{\\text{eff}}$ ile açıklayın.\nb) $\\text{Fe}^{2+}$ ($Z=26$) ve $\\text{Cr}$ ($Z=24$) taneciklerinin temel hal elektron dizilimlerini yazın.",
+      "hint": "a) Hepsinin 10 elektronu var. b) Geçiş metallerinde elektron önce $4s$'ten kopar; Cr yarı dolu $3d^5$ istisnasıdır.",
+      "solution": "**a)** Hepsi 10 elektronlu izoelektronik seridir. Çekirdek yükü ($Z$) arttıkça elektronlar daha sıkı çekilir ve yarıçap küçülür:\n$$\\text{Al}^{3+} < \\text{Mg}^{2+} < \\text{Na}^+ < \\text{F}^- < \\text{O}^{2-}$$\n**b)** $\\text{Fe}^{2+}$: **$[\\text{Ar}]3d^6$** ($4s^2$ kopar); $\\text{Cr}$: **$[\\text{Ar}]4s^1 3d^5$**.",
+      "rubric": [
+        "İzoelektronik gerekçe ve doğru sıralama (+6 puan)",
+        "Fe²⁺ = [Ar]3d⁶ (+2 puan) ve Cr = [Ar]4s¹ 3d⁵ (+2 puan)"
+      ],
+      "trap": "$\\text{Fe}^{2+}$ için $3d$'den elektron koparıp $[\\text{Ar}]4s^2 3d^4$ yazmak!"
+    },
+    {
+      "id": "ch3p_q2",
+      "type": "mcq",
+      "topic": "Ch 3P: Periyodik Özellikler",
+      "tags": [
+        "Ch 3P",
+        "İyonlaşma Enerjisi"
+      ],
+      "difficulty": "zor",
+      "prompt": "Üçüncü periyottaki bir X elementinin ardışık iyonlaşma enerjileri ($\\text{kJ/mol}$): $I_1 = 738$, $I_2 = 1451$, $I_3 = 7733$, $I_4 = 10540$. Bu element hangisidir?",
+      "options": [
+        "$\\text{Na}$",
+        "$\\text{Mg}$",
+        "$\\text{Al}$",
+        "$\\text{Si}$"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Na için sıçrama $I_1 \\to I_2$ arasında olurdu.",
+        "Dev sıçrama $I_2 \\to I_3$ arasındadır -> 2 değerlik elektronu -> 2A grubu, 3. periyot = Mg.",
+        "Al için sıçrama $I_3 \\to I_4$ arasında olurdu.",
+        "Si için sıçrama $I_4 \\to I_5$ arasında olurdu."
+      ],
+      "solution": "3. elektron iç soy gaz kabuğundan koptuğu için değerlik elektron sayısı 2'dir: **Mg**.",
+      "trap": "Sıçramadaki '3' sayısına bakıp 3A grubu (Al) işaretlemek!"
+    },
+    {
+      "id": "ch4_q1",
+      "type": "classic",
+      "topic": "Ch 4: Kimyasal Bağlar & Lewis Yapıları",
+      "tags": [
+        "Ch 4",
+        "Lewis",
+        "Formal Yük",
+        "Rezonans"
+      ],
+      "difficulty": "zor",
+      "prompt": "Tiyosiyanat iyonu ($\\text{SCN}^-$) için merkez atomu C olacak şekilde 3 rezonans Lewis yapısını yazın. Her yapıdaki tüm atomların **formal yüklerini** hesaplayarak en kararlı (dominant) yapıyı gerekçesiyle belirleyin.",
+      "hint": "Toplam $16\\text{ e}^-$. Formal yük $= V - (\\text{LP } e^- + \\text{bağ sayısı})$.",
+      "solution": "1. $[:\\ddot{\\text{S}}-\\text{C}\\equiv\\text{N}:]^-$ $\\rightarrow$ FY: $\\text{S}=-1, \\text{C}=0, \\text{N}=0$.\n2. $[:\\ddot{\\text{S}}=\\text{C}=\\ddot{\\text{N}}:]^-$ $\\rightarrow$ FY: $\\text{S}=0, \\text{C}=0, \\text{N}=-1$.\n3. $[:\\text{S}\\equiv\\text{C}-\\ddot{\\text{N}}:]^-$ $\\rightarrow$ FY: $\\text{S}=+1, \\text{C}=0, \\text{N}=-2$.\n\n**Dominant yapı: Yapı 2 ($[:\\ddot{\\text{S}}=\\text{C}=\\ddot{\\text{N}}:]^-$)** çünkü formal yükler en küçük ve $-1$ yükü daha elektronegatif olan **N** atomu üzerindedir.",
+      "rubric": [
+        "3 geçerli Lewis yapısı (+3 puan)",
+        "Tüm formal yüklerin doğru hesabı (+4 puan)",
+        "Elektronegatiflik gerekçesiyle Yapı 2 seçimi (+3 puan)"
+      ],
+      "trap": "Yapı 1 ve Yapı 2'nin formal yük büyüklükleri eşit olduğu için elektronegatiflik kriterini uygulamayı unutmak."
+    },
+    {
+      "id": "ch4_q2",
+      "type": "classic",
+      "topic": "Ch 4: Kimyasal Bağlar & Lewis Yapıları",
+      "tags": [
+        "Ch 4",
+        "Bağ Entalpisi"
+      ],
+      "difficulty": "orta",
+      "prompt": "Ortalama bağ entalpileriyle $\\text{CH}_4(g) + 2\\text{O}_2(g) \\rightarrow \\text{CO}_2(g) + 2\\text{H}_2\\text{O}(g)$ tepkimesinin $\\Delta H_{\\text{rxn}}$ değerini tahmin edin.\n($\\text{C}-\\text{H}=413, \\text{O}=\\text{O}=495, \\text{C}=\\text{O}=799, \\text{O}-\\text{H}=463\\text{ kJ/mol}$)",
+      "hint": "Bağ entalpisinde formül **Kırılan $-$ Oluşan** (Girenler $-$ Ürünler) şeklindedir!",
+      "solution": "- Kırılan: $4(413) + 2(495) = 2642\\text{ kJ}$\n- Oluşan: $2(799) + 4(463) = 3450\\text{ kJ}$\n- $\\Delta H_{\\text{rxn}} = 2642 - 3450 = \\mathbf{-808\\text{ kJ}}$.",
+      "rubric": [
+        "Bağ sayılarını doğru sayma (+4 puan)",
+        "Kırılan - Oluşan ile -808 kJ (+6 puan)"
+      ],
+      "trap": "Ürünler $-$ Girenler yapıp $+808\\text{ kJ}$ (endotermik yanma!) bulmak."
+    },
+    {
+      "id": "ch4_q3",
+      "type": "mcq",
+      "topic": "Ch 4: Kimyasal Bağlar & Lewis Yapıları",
+      "tags": [
+        "Ch 4",
+        "Örgü Enerjisi"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki iyonik bileşiklerden hangisinin **örgü enerjisi (lattice energy)** en büyüktür?",
+      "options": [
+        "$\\text{NaCl}$",
+        "$\\text{NaF}$",
+        "$\\text{MgO}$",
+        "$\\text{CaO}$"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Yükler $+1/-1$, büyük iyonlar.",
+        "Yükler $+1/-1$; yük çarpımı 1.",
+        "Yükler $+2/-2$ (çarpım 4) ve $\\text{Mg}^{2+} < \\text{Ca}^{2+}$ olduğu için en kısa mesafe -> en yüksek örgü enerjisi.",
+        "Yükler $+2/-2$ ama $\\text{Ca}^{2+}$ daha büyük -> $d$ daha büyük."
+      ],
+      "solution": "$E \\propto \\frac{|Q_1 Q_2|}{d}$. En büyük yük çarpımı ve en küçük yarıçap $\\text{MgO}$'dadır.",
+      "trap": "Sadece iyon boyutuna bakıp $\\text{NaF}$ seçmek."
+    },
+    {
+      "id": "ch4_q4",
+      "type": "mcq",
+      "topic": "Ch 4: Kimyasal Bağlar & Lewis Yapıları",
+      "tags": [
+        "Ch 4",
+        "Oktet İstisnaları"
+      ],
+      "difficulty": "temel",
+      "prompt": "Aşağıdaki moleküllerden hangisi **genişletilmiş oktet (expanded octet)** içerir?",
+      "options": [
+        "$\\text{BF}_3$",
+        "$\\text{NO}$",
+        "$\\text{SF}_4$",
+        "$\\text{NF}_3$"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Eksik oktet (6 e⁻).",
+        "Tek sayılı elektron (11 e⁻).",
+        "S (3. periyot) etrafında 10 değerlik elektronu bulunur.",
+        "N 2. periyot elementidir, tam oktet (8 e⁻) yapar."
+      ],
+      "solution": "$\\text{SF}_4$ merkezdeki kükürt etrafında 4 bağ + 1 ortaklanmamış çift = 10 elektron taşır.",
+      "trap": "2. periyot elementlerinin (C, N, O, F) 8'den fazla elektron alabileceğini sanmak."
+    },
+    {
+      "id": "ch5_q1",
+      "type": "classic",
+      "topic": "Ch 5: Moleküler Geometri & Bağ Teorileri",
+      "tags": [
+        "Ch 5",
+        "VSEPR",
+        "Hibritleşme",
+        "Polarite"
+      ],
+      "difficulty": "zor",
+      "prompt": "Aşağıdaki üç molekül için **(i) elektron bölgesi geometrisi, (ii) moleküler geometri, (iii) hibritleşme, (iv) yaklaşık bağ açısı ve (v) polarite** bilgilerini belirleyin:\n1) $\\text{SF}_4$   2) $\\text{XeF}_4$   3) $\\text{ICl}_3$",
+      "hint": "Toplam değerlik elektronlarını say; merkez atomdaki ortaklanmamış elektron çifti (LP) sayısını doğru bul!",
+      "solution": "1. **$\\text{SF}_4$** (4 BP + 1 LP = 5 bölge): Üçgen çift piramit / **Tahterevalli (Seesaw)** / **$sp^3d$** / $<90^\\circ, <120^\\circ$ / **Polar**.\n2. **$\\text{XeF}_4$** (4 BP + 2 LP = 6 bölge): Oktahedral / **Kare düzlem (Square planar)** / **$sp^3d^2$** / $90^\\circ$ / **Apolar**.\n3. **$\\text{ICl}_3$** (3 BP + 2 LP = 5 bölge): Üçgen çift piramit / **T-şekli** / **$sp^3d$** / $<90^\\circ$ / **Polar**.",
+      "rubric": [
+        "SF₄ tam analiz (+3.5 puan)",
+        "XeF₄ tam analiz ve APOLAR (+3.5 puan)",
+        "ICl₃ tam analiz (+3 puan)"
+      ],
+      "trap": "$\\text{XeF}_4$'te lone pair gördüğü için 'polar' demek! İki LP $180^\\circ$ karşılıklı durur ve dipoller sıfırlanır."
+    },
+    {
+      "id": "ch5_q2",
+      "type": "classic",
+      "topic": "Ch 5: Moleküler Geometri & Bağ Teorileri",
+      "tags": [
+        "Ch 5",
+        "Bağ Açısı",
+        "VSEPR"
+      ],
+      "difficulty": "orta",
+      "prompt": "$\\text{CH}_4$ ($109.5^\\circ$), $\\text{NH}_3$ ($107^\\circ$) ve $\\text{H}_2\\text{O}$ ($104.5^\\circ$) moleküllerinde bağ açısının neden azaldığını ve $\\text{COCl}_2$ molekülünde $\\text{Cl}-\\text{C}-\\text{Cl}$ açısının neden $120^\\circ$'den küçük olduğunu VSEPR ile açıklayın.",
+      "hint": "LP-LP > LP-BP > BP-BP itme sırası ve çift bağın yüksek elektron yoğunluğu.",
+      "solution": "Ortaklanmamış elektron çifti (LP) tek çekirdekçe tutulduğu için daha geniş yer kaplar ve bağ çiftlerini daha güçlü iter ($\\text{LP}-\\text{LP} > \\text{LP}-\\text{BP} > \\text{BP}-\\text{BP}$). $\\text{CH}_4$ (0 LP) $\\to$ $\\text{NH}_3$ (1 LP) $\\to$ $\\text{H}_2\\text{O}$ (2 LP) şeklinde açı daralır.\n$\\text{COCl}_2$'de $\\text{C}=\\text{O}$ çift bağı tekli $\\text{C}-\\text{Cl}$ bağlarından daha yoğun elektron bulutuna sahip olduğundan $\\text{Cl}-\\text{C}-\\text{Cl}$ açısını $120^\\circ$'den küçük ($\\sim 111^\\circ$) yapar.",
+      "rubric": [
+        "LP itme sırası ve fiziksel nedeni (+5 puan)",
+        "CH₄, NH₃, H₂O eşleştirmesi (+2 puan)",
+        "Çift bağ etkisiyle COCl₂ açıklaması (+3 puan)"
+      ],
+      "trap": "Sadece ezber cümle yazıp tek çekirdek/elektron yoğunluğu gerekçesini atlamak."
+    },
+    {
+      "id": "ch5_q3",
+      "type": "classic",
+      "topic": "Ch 5: Moleküler Geometri & Bağ Teorileri",
+      "tags": [
+        "Ch 5",
+        "Hibritleşme",
+        "Sigma ve Pi"
+      ],
+      "difficulty": "orta",
+      "prompt": "Akrilonitril ($\\text{H}_2\\text{C}=\\text{CH}-\\text{C}\\equiv\\text{N}$) molekülünde:\na) Toplam $\\sigma$ ve $\\pi$ bağ sayılarını bulun.\nb) Her karbonun ($\\text{C}_1, \\text{C}_2, \\text{C}_3$) hibritleşmesini ve $\\text{C}_2-\\text{C}_3-\\text{N}$ açısını yazın.\nc) Çift bağ etrafında neden serbest dönme olmadığını açıklayın.",
+      "hint": "Her tekli bağ $1\\sigma$, çift bağ $1\\sigma+1\\pi$, üçlü bağ $1\\sigma+2\\pi$.",
+      "solution": "**a)** $6\\sigma$ ve $3\\pi$ bağı.\n**b)** $\\text{C}_1 = sp^2$, $\\text{C}_2 = sp^2$, $\\text{C}_3 = sp$; $\\text{C}_2-\\text{C}_3-\\text{N} = 180^\\circ$.\n**c)** $\\pi$ bağı paralel $p$ orbitallerinin yan yana örtüşmesiyle oluşur; dönme bu örtüşmeyi bozup $\\pi$ bağını kırmayı gerektirir.",
+      "rubric": [
+        "6 sigma ve 3 pi (+3 puan)",
+        "Hibritleşmeler ve 180° (+4 puan)",
+        "p orbitali yan yana örtüşme açıklaması (+3 puan)"
+      ],
+      "trap": "C-H bağlarını saymayı unutmak!"
+    },
+    {
+      "id": "ch5_q4",
+      "type": "classic",
+      "topic": "Ch 5: Moleküler Geometri & Bağ Teorileri",
+      "tags": [
+        "Ch 5",
+        "MO Teorisi",
+        "Bağ Derecesi",
+        "Paramanyetizma"
+      ],
+      "difficulty": "zor",
+      "prompt": "MO Teorisini kullanarak $\\text{O}_2$, $\\text{O}_2^+$ ve $\\text{O}_2^{2-}$ için:\na) MO dizilimlerini yazın ($\\sigma_{2s}$'ten başlayarak).\nb) Bağ derecelerini hesaplayın.\nc) Manyetik özelliklerini (para/diyamanyetik) belirleyip bağ uzunluklarını kısadan uzuna sıralayın.",
+      "hint": "$\\text{O}_2$ serisinde sıra: $\\sigma_{2s} < \\sigma^*_{2s} < \\sigma_{2p} < \\pi_{2p} < \\pi^*_{2p} < \\sigma^*_{2p}$.",
+      "solution": "- **$\\text{O}_2$ ($12\\text{ e}^-$):** $(\\sigma_{2s})^2(\\sigma^*_{2s})^2(\\sigma_{2p})^2(\\pi_{2p})^4(\\pi^*_{2p})^2 \\implies \\text{BD} = 2.0$, **Paramanyetik**.\n- **$\\text{O}_2^+$ ($11\\text{ e}^-$):** $\\dots(\\pi^*_{2p})^1 \\implies \\text{BD} = 2.5$, **Paramanyetik**.\n- **$\\text{O}_2^{2-}$ ($14\\text{ e}^-$):** $\\dots(\\pi^*_{2p})^4 \\implies \\text{BD} = 1.0$, **Diyamanyetik**.\n- **Bağ uzunluğu (kısadan uzuna):** $\\text{O}_2^+ < \\text{O}_2 < \\text{O}_2^{2-}$.",
+      "rubric": [
+        "3 MO dizilimi (+4 puan)",
+        "Bağ dereceleri 2.0, 2.5, 1.0 (+3 puan)",
+        "Manyetizma ve bağ uzunluğu sırası (+3 puan)"
+      ],
+      "trap": "$\\text{O}_2^+$'da elektron koptuğu için bağın zayıfladığını sanmak — elektron karşıt-bağdan koptuğu için bağ GÜÇLENİR!"
+    },
+    {
+      "id": "ch5_q5",
+      "type": "mcq",
+      "topic": "Ch 5: Moleküler Geometri & Bağ Teorileri",
+      "tags": [
+        "Ch 5",
+        "MO Teorisi",
+        "s-p Karışması"
+      ],
+      "difficulty": "zor",
+      "prompt": "MO teorisine göre $\\text{B}_2$ molekülü neden **paramanyetiktir**?",
+      "options": [
+        "$\\sigma_{2p}$ orbitali $\\pi_{2p}$'den daha düşük enerjilidir.",
+        "$2s-2p$ etkileşimi nedeniyle $\\pi_{2p}$ orbitalleri $\\sigma_{2p}$'den düşük enerjilidir ve son 2 elektron iki $\\pi_{2p}$ orbitaline birer birer yerleşir.",
+        "$\\text{B}_2$'nin bağ derecesi sıfırdır.",
+        "$\\pi^*_{2p}$ orbitallerinde 2 elektron bulunur."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Bu durumda $\\text{B}_2$ diyamanyetik olurdu.",
+        "Doğru — $(\\sigma_{2s})^2(\\sigma^*_{2s})^2(\\pi_{2p})^2$, Hund kuralıyla 2 eşleşmemiş elektron.",
+        "Bağ derecesi 1'dir.",
+        "$\\pi^*_{2p}$ boştur."
+      ],
+      "solution": "$\\text{B}_2, \\text{C}_2, \\text{N}_2$ için $\\pi_{2p} < \\sigma_{2p}$ olduğundan $\\text{B}_2$ 2 eşleşmemiş elektronla paramanyetiktir.",
+      "trap": "$\\text{O}_2$ diyagramını $\\text{B}_2, \\text{C}_2, \\text{N}_2$'ye uygulamak."
+    },
+    {
+      "id": "ch5_q6",
+      "type": "mcq",
+      "topic": "Ch 5: Moleküler Geometri & Bağ Teorileri",
+      "tags": [
+        "Ch 5",
+        "Polarite"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki moleküllerden hangisi polar bağlar içermesine rağmen **apolar** bir moleküldür?",
+      "options": [
+        "$\\text{SF}_4$",
+        "$\\text{NH}_3$",
+        "$\\text{PF}_5$",
+        "$\\text{CH}_2\\text{Cl}_2$"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Seesaw -> polar.",
+        "Üçgen piramit -> polar.",
+        "Simetrik üçgen çift piramit ve özdeş F atomları -> dipoller sıfırlanır (apolar).",
+        "Tetrahedralde 2 H ve 2 Cl asla simetrik sıfırlanmaz -> polar!"
+      ],
+      "solution": "$\\text{PF}_5$ simetrik üçgen çift piramittir, net dipol momenti sıfırdır.",
+      "trap": "$\\text{CH}_2\\text{Cl}_2$'yi 2D çizip apolar sanmak!"
+    },
+    {
+      "id": "ch5_q7",
+      "type": "classic",
+      "topic": "Ch 5: Moleküler Geometri & Bağ Teorileri",
+      "tags": [
+        "Ch 5",
+        "Delokalizasyon",
+        "Benzen"
+      ],
+      "difficulty": "orta",
+      "prompt": "Benzen ($\\text{C}_6\\text{H}_6$) molekülünde neden tüm $\\text{C}-\\text{C}$ bağları eşit uzunlukta ($1.39\\text{ \\AA}$) ölçülür? Karbonların hibritleşmesi ve $\\pi$ elektronları üzerinden açıklayın.",
+      "hint": "Her C atomu $sp^2$, her birinde halka düzlemine dik 1 adet $2p$ orbitali var.",
+      "solution": "Her karbon **$sp^2$** hibritleşmiştir ve düzlemseldir. 6 adet hibritleşmemiş $2p$ orbitali tüm halka boyunca yan yana örtüşerek 6 $\\pi$ elektronunu 6 bağa eşit paylaşan **delokalize $\\pi$ bulutu** oluşturur (bağ derecesi $1.5$).",
+      "rubric": [
+        "sp² hibritleşmesi (+3 puan)",
+        "6 p orbitalinin delokalize π örtüşmesi (+5 puan)",
+        "Bağ derecesi 1.5 (+2 puan)"
+      ],
+      "trap": "İki rezonans yapı arasında hızlıca gidip geldiğini söylemek yanlıştır."
+    },
+    {
+      "id": "ch5_q8",
+      "type": "classic",
+      "topic": "Ch 5: Moleküler Geometri & Bağ Teorileri",
+      "tags": [
+        "Ch 5",
+        "Çok Merkezli VSEPR"
+      ],
+      "difficulty": "orta",
+      "prompt": "Asetik asit ($\\text{CH}_3\\text{COOH}$) molekülündeki metil karbonu ($-\\text{CH}_3$), karboksil karbonu ($-\\text{C}(=\\text{O})-$) ve hidroksil oksijeninin ($-\\text{O}-\\text{H}$) hibritleşme türlerini ve yaklaşık bağ açılarını belirleyin.",
+      "hint": "Hidroksil oksijenindeki 2 ortaklanmamış elektron çiftini unutma!",
+      "solution": "- Metil C: 4 bölge $\\rightarrow$ **$sp^3$**, $109.5^\\circ$\n- Karboksil C: 3 bölge $\\rightarrow$ **$sp^2$**, $120^\\circ$\n- Hidroksil O: 2 bağ + 2 LP = 4 bölge $\\rightarrow$ **$sp^3$**, $\\approx 104.5^\\circ$ ($<109.5^\\circ$).",
+      "rubric": [
+        "Metil C: sp³, 109.5° (+3 puan)",
+        "Karboksil C: sp², 120° (+3 puan)",
+        "Hidroksil O: sp³, ~104.5° (+4 puan)"
+      ],
+      "trap": "Oksijeni 2 bağa bakıp doğrusal ($sp, 180^\\circ$) sanmak!"
+    },
+    {
+      "id": "ch5_q9",
+      "type": "mcq",
+      "topic": "Ch 5: Moleküler Geometri & Bağ Teorileri",
+      "tags": [
+        "Ch 5",
+        "MO Teorisi"
+      ],
+      "difficulty": "orta",
+      "prompt": "MO teorisine göre aşağıdaki türlerden hangisinin **bağ derecesi 0**'dır (kararlı bağ oluşturmaz)?",
+      "options": [
+        "$\\text{He}_2^+$",
+        "$\\text{Be}_2$",
+        "$\\text{Li}_2$",
+        "$\\text{C}_2$"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "$\\text{BD} = (2-1)/2 = 0.5$.",
+        "$(\\sigma_{2s})^2(\\sigma^*_{2s})^2 \\implies \\text{BD} = (2-2)/2 = 0$.",
+        "$\\text{BD} = 1$.",
+        "$\\text{BD} = 2$."
+      ],
+      "solution": "$\\text{Be}_2$'de bağlayıcı ve karşıt-bağlayıcı elektron sayıları eşittir ($\\text{BD}=0$).",
+      "trap": "$\\text{He}_2^+$'nın bağ derecesini 0 sanmak."
+    },
+    {
+      "id": "ch6_q1",
+      "type": "classic",
+      "topic": "Ch 6: Stokiyometri",
+      "tags": [
+        "Ch 6",
+        "Yanma Analizi",
+        "Ampirik Formül"
+      ],
+      "difficulty": "zor",
+      "prompt": "Yalnızca $\\text{C, H, O}$ içeren bir bileşiğin $0.450\\text{ g}$'ı yakıldığında $0.900\\text{ g } \\text{CO}_2$ ve $0.368\\text{ g } \\text{H}_2\\text{O}$ oluşuyor.\na) Ampirik formülü bulun.\nb) Mol kütlesi $88.1\\text{ g/mol}$ ise molekül formülünü bulun.",
+      "hint": "C'yi $\\text{CO}_2$'den, H'yi $\\text{H}_2\\text{O}$'dan bul; O'yu $0.450 - (m_C + m_H)$ farkıyla hesapla!",
+      "solution": "- $n_C = 0.900/44.01 = 0.02045\\text{ mol} \\implies m_C = 0.2456\\text{ g}$\n- $n_H = 2(0.368/18.016) = 0.04085\\text{ mol} \\implies m_H = 0.04118\\text{ g}$\n- $m_O = 0.450 - 0.2868 = 0.1632\\text{ g} \\implies n_O = 0.01020\\text{ mol}$\n- Oran ($\\div 0.01020$): $2:4:1 \\implies$ **$\\text{C}_2\\text{H}_4\\text{O}$** ($44.05\\text{ g/mol}$).\n- Molekül formülü: $88.1 / 44.05 = 2 \\implies$ **$\\text{C}_4\\text{H}_8\\text{O}_2$**.",
+      "rubric": [
+        "C ve H mol/kütleleri (+4 puan)",
+        "Fark ile O kütlesi/molü (+2 puan)",
+        "C₂H₄O ve C₄H₈O₂ (+4 puan)"
+      ],
+      "trap": "Oksijeni $\\text{CO}_2$ ve $\\text{H}_2\\text{O}$'dan doğrudan toplamaya çalışmak!"
+    },
+    {
+      "id": "ch6_q2",
+      "type": "classic",
+      "topic": "Ch 6: Stokiyometri",
+      "tags": [
+        "Ch 6",
+        "Sınırlayıcı Bileşen",
+        "Yüzde Verim"
+      ],
+      "difficulty": "zor",
+      "prompt": "$\\text{N}_2(g) + 3\\text{H}_2(g) \\rightarrow 2\\text{NH}_3(g)$ tepkimesinde $28.0\\text{ g } \\text{N}_2$ ve $8.00\\text{ g } \\text{H}_2$ kullanılıyor.\na) Sınırlayıcı bileşeni belirleyin.\nb) Teorik $\\text{NH}_3$ verimini (g) bulun.\nc) Artan bileşenden kaç gram kalır?\nd) Deneyde $29.0\\text{ g } \\text{NH}_3$ elde edildiyse yüzde verim nedir?",
+      "hint": "Mol/katsayı oranını karşılaştır ($n_{\\text{N}_2}/1$ vs $n_{\\text{H}_2}/3$).",
+      "solution": "**a)** $n_{\\text{N}_2} = 0.9993\\text{ mol}$ (oran $0.999$), $n_{\\text{H}_2} = 3.968\\text{ mol}$ (oran $1.323$) $\\implies$ Sınırlayıcı: **$\\text{N}_2$**.\n**b)** $m_{\\text{NH}_3} = 2(0.9993)(17.03) = \\mathbf{34.04\\text{ g}}$.\n**c)** Harcanan $\\text{H}_2 = 3(0.9993)(2.016) = 6.044\\text{ g} \\implies$ Artan $= \\mathbf{1.96\\text{ g}}$.\n**d)** $\\% \\text{Verim} = (29.0 / 34.04) \\times 100 = \\mathbf{85.2\\%}$.",
+      "rubric": [
+        "Sınırlayıcı N₂ (+3 puan)",
+        "Teorik verim 34.0 g (+3 puan)",
+        "Artan 1.96 g (+2 puan)",
+        "Yüzde verim %85.2 (+2 puan)"
+      ],
+      "trap": "Kütlesi küçük olan $\\text{H}_2$'yi doğrudan sınırlayıcı sanmak!"
+    },
+    {
+      "id": "ch6_q3",
+      "type": "classic",
+      "topic": "Ch 6: Stokiyometri",
+      "tags": [
+        "Ch 6",
+        "Avogadro",
+        "Mol"
+      ],
+      "difficulty": "temel",
+      "prompt": "$15.6\\text{ g } \\text{Al}_2(\\text{SO}_4)_3$ ($M = 342.15\\text{ g/mol}$) örneğinde kaç mol bileşik ve toplam kaç adet O atomu bulunur?",
+      "hint": "1 formül birimde $3 \\times 4 = 12$ O atomu vardır!",
+      "solution": "- $n = 15.6 / 342.15 = \\mathbf{0.0456\\text{ mol}}$\n- $N_{\\text{O}} = 0.04559 \\times 12 \\times 6.022 \\times 10^{23} = \\mathbf{3.29 \\times 10^{23}\\text{ O atomu}}$.",
+      "rubric": [
+        "0.0456 mol (+4 puan)",
+        "12 O katsayısı ve 3.29×10²³ (+6 puan)"
+      ],
+      "trap": "$\\text{SO}_4$'teki 4 ile 3'ü çarpmak yerine toplamak."
+    },
+    {
+      "id": "ch6_q4",
+      "type": "classic",
+      "topic": "Ch 6: Stokiyometri",
+      "tags": [
+        "Ch 6",
+        "Denkleştirme"
+      ],
+      "difficulty": "orta",
+      "prompt": "$\\text{C}_4\\text{H}_{10}(g) + \\text{O}_2(g) \\rightarrow \\text{CO}_2(g) + \\text{H}_2\\text{O}(g)$ tepkimesini en küçük tam sayılarla denkleştirin ve $4.00\\text{ mol } \\text{C}_4\\text{H}_{10}$ için gereken $\\text{O}_2$ kütlesini (g) hesaplayın.",
+      "hint": "Kesirli $13/2\\text{ O}_2$ çıkınca tüm denklemi 2 ile çarp.",
+      "solution": "$$2\\text{C}_4\\text{H}_{10} + 13\\text{O}_2 \\rightarrow 8\\text{CO}_2 + 10\\text{H}_2\\text{O}$$\n$n_{\\text{O}_2} = 4.00 \\times (13/2) = 26.0\\text{ mol} \\implies m_{\\text{O}_2} = 26.0 \\times 32.00 = \\mathbf{832\\text{ g}}$.",
+      "rubric": [
+        "2, 13, 8, 10 katsayıları (+5 puan)",
+        "832 g O₂ (+5 puan)"
+      ],
+      "trap": "$\\text{O}_2$ yerine tek atom $16\\text{ g/mol}$ kullanmak."
+    },
+    {
+      "id": "ch6_q5",
+      "type": "mcq",
+      "topic": "Ch 6: Stokiyometri",
+      "tags": [
+        "Ch 6",
+        "Ampirik Formül"
+      ],
+      "difficulty": "orta",
+      "prompt": "Kütlece $\\%40.0\\text{ C}$, $\\%6.71\\text{ H}$ ve $\\%53.29\\text{ O}$ içeren bir bileşiğin ampirik formülü nedir?",
+      "options": [
+        "$\\text{CHO}$",
+        "$\\text{CH}_2\\text{O}$",
+        "$\\text{C}_2\\text{H}_4\\text{O}$",
+        "$\\text{CH}_2\\text{O}_2$"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "H oranı 2 kat fazladır.",
+        "Mol oranları $3.33 : 6.66 : 3.33 = 1:2:1 \\implies \\text{CH}_2\\text{O}$.",
+        "C:O = 1:1.",
+        "O oranı 1'dir."
+      ],
+      "solution": "100 g varsayıp atom kütlelerine bölündüğünde $1:2:1 \\implies \\text{CH}_2\\text{O}$ çıkar.",
+      "trap": "Kütle yüzdelerini atom kütlelerine bölmeden oranlamak."
+    },
+    {
+      "id": "ch6_q6",
+      "type": "classic",
+      "topic": "Ch 6: Stokiyometri",
+      "tags": [
+        "Ch 6",
+        "Saflık"
+      ],
+      "difficulty": "zor",
+      "prompt": "Saf olmayan $5.00\\text{ g}$'lık $\\text{CaCO}_3$ örneği ısıtıldığında ($\\text{CaCO}_3 \\rightarrow \\text{CaO} + \\text{CO}_2$) $1.76\\text{ g } \\text{CO}_2$ çıkıyor. Örneğin kütlece $\\text{CaCO}_3$ saflık yüzdesi nedir? ($\\text{CaCO}_3=100.09, \\text{CO}_2=44.01$)",
+      "hint": "Çıkan $\\text{CO}_2$ molü saf $\\text{CaCO}_3$ molüne eşittir.",
+      "solution": "$n_{\\text{CO}_2} = 1.76/44.01 = 0.0400\\text{ mol} \\implies m_{\\text{CaCO}_3} = 0.0400 \\times 100.09 = 4.00\\text{ g} \\implies \\%\\text{Saflık} = (4.00/5.00)\\times 100 = \\mathbf{80.1\\%}$.",
+      "rubric": [
+        "0.0400 mol CO₂ (+3 puan)",
+        "4.00 g saf CaCO₃ (+4 puan)",
+        "%80.1 saflık (+3 puan)"
+      ],
+      "trap": "5.00 g saf olmayan örneği doğrudan mol hesabına sokmak."
+    },
+    {
+      "id": "ch6_q7",
+      "type": "classic",
+      "topic": "Ch 6: Stokiyometri",
+      "tags": [
+        "Ch 6",
+        "Hidratlar"
+      ],
+      "difficulty": "orta",
+      "prompt": "$5.00\\text{ g}$ hidratlı $\\text{CuSO}_4 \\cdot x\\text{H}_2\\text{O}$ kurutulunca $3.20\\text{ g}$ susuz $\\text{CuSO}_4$ ($159.61\\text{ g/mol}$) kalıyor. $x$ kaçtır?",
+      "hint": "Uçan su $= 1.80\\text{ g}$; $x = n_{\\text{H}_2\\text{O}} / n_{\\text{CuSO}_4}$.",
+      "solution": "$n_{\\text{CuSO}_4} = 3.20/159.61 = 0.02005\\text{ mol}$, $n_{\\text{H}_2\\text{O}} = 1.80/18.02 = 0.09989\\text{ mol} \\implies x = 4.98 \\approx \\mathbf{5}$ ($\\text{CuSO}_4 \\cdot 5\\text{H}_2\\text{O}$).",
+      "rubric": [
+        "1.80 g su (+3 puan)",
+        "Mol oranıyla x = 5 (+7 puan)"
+      ],
+      "trap": "Kütleleri doğrudan oranlamak."
+    },
+    {
+      "id": "ch7_q1",
+      "type": "classic",
+      "topic": "Ch 7: Gazlar",
+      "tags": [
+        "Ch 7",
+        "Manometre"
+      ],
+      "difficulty": "temel",
+      "prompt": "Şekildeki açık uçlu manometrede $P_{\\text{atm}} = 752\\text{ torr}$ ve $h = 136\\text{ mm Hg}$'dir.\na) $P_{\\text{gaz}}$ değerini **torr, atm ve kPa** cinsinden hesaplayın.\nb) Cıva gaz tarafında daha yüksek olsaydı formül nasıl değişirdi?",
+      "visualSvg": "<svg viewBox=\"0 0 420 220\" width=\"400\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\">\n  <rect width=\"420\" height=\"220\" fill=\"#ffffff\" rx=\"8\"/>\n  <circle cx=\"95\" cy=\"95\" r=\"46\" fill=\"#e8f1ff\" stroke=\"#1e3a8a\" stroke-width=\"2.5\"/>\n  <text x=\"95\" y=\"92\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#1e3a8a\">Gaz</text>\n  <text x=\"95\" y=\"108\" text-anchor=\"middle\" fill=\"#1e3a8a\">P_gaz = ?</text>\n  <path d=\"M141 95 L200 95 L200 180 Q200 200 225 200 L265 200 Q290 200 290 180 L290 30\" fill=\"none\" stroke=\"#334155\" stroke-width=\"18\" stroke-linecap=\"butt\"/>\n  <path d=\"M141 95 L200 95 L200 180 Q200 200 225 200 L265 200 Q290 200 290 180 L290 30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"14\"/>\n  <path d=\"M200 145 L200 180 Q200 200 225 200 L265 200 Q290 200 290 180 L290 75\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"14\"/>\n  <line x1=\"290\" y1=\"10\" x2=\"290\" y2=\"26\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <polygon points=\"285,22 295,22 290,30\" fill=\"#dc2626\"/>\n  <text x=\"305\" y=\"24\" fill=\"#dc2626\" font-weight=\"bold\">P_atm = 752 torr</text>\n  <line x1=\"208\" y1=\"145\" x2=\"345\" y2=\"145\" stroke=\"#0f172a\" stroke-dasharray=\"4,3\"/>\n  <line x1=\"298\" y1=\"75\" x2=\"345\" y2=\"75\" stroke=\"#0f172a\" stroke-dasharray=\"4,3\"/>\n  <line x1=\"335\" y1=\"75\" x2=\"335\" y2=\"145\" stroke=\"#0f172a\" stroke-width=\"1.5\"/>\n  <text x=\"342\" y=\"114\" font-weight=\"bold\" fill=\"#0f172a\">h = 136 mm Hg</text>\n</svg>",
+      "visualCaption": "Açık uçlu cıvalı manometre",
+      "hint": "Gaz cıvayı daha fazla itmiş: $P_{\\text{gaz}} = P_{\\text{atm}} + h$.",
+      "solution": "**a)** $P_{\\text{gaz}} = 752 + 136 = \\mathbf{888\\text{ torr}} = \\mathbf{1.17\\text{ atm}} = \\mathbf{118.4\\text{ kPa}}$.\n**b)** Gaz tarafı yüksek olsaydı $P_{\\text{gaz}} = P_{\\text{atm}} - h$.",
+      "rubric": [
+        "P_atm + h (+3 puan)",
+        "888 torr, 1.17 atm, 118.4 kPa (+5 puan)",
+        "Ters durum (-h) (+2 puan)"
+      ],
+      "trap": "Hangi kolun aşağıda olduğuna bakmadan ezbere toplama/çıkarma yapmak."
+    },
+    {
+      "id": "ch7_q2",
+      "type": "classic",
+      "topic": "Ch 7: Gazlar",
+      "tags": [
+        "Ch 7",
+        "Gaz Yoğunluğu",
+        "Mol Kütlesi"
+      ],
+      "difficulty": "orta",
+      "prompt": "Bir gazın $35.0^\\circ\\text{C}$ ve $1.25\\text{ atm}$ basınçta yoğunluğu $2.18\\text{ g/L}$'dir. Gazın mol kütlesini ($M$) hesaplayın.",
+      "hint": "$M = \\frac{dRT}{P}$, $T = 308.15\\text{ K}$.",
+      "solution": "$$M = \\frac{(2.18)(0.08206)(308.15)}{1.25} = \\mathbf{44.1\\text{ g/mol}}$$",
+      "rubric": [
+        "T = 308.15 K (+2 puan)",
+        "M = dRT/P = 44.1 g/mol (+8 puan)"
+      ],
+      "trap": "Sıcaklığı Celsius bırakmak."
+    },
+    {
+      "id": "ch7_q3",
+      "type": "classic",
+      "topic": "Ch 7: Gazlar",
+      "tags": [
+        "Ch 7",
+        "Su Üzerinde Gaz Toplama",
+        "Dalton"
+      ],
+      "difficulty": "zor",
+      "prompt": "$\\text{KClO}_3$'ün bozunmasıyla ($2\\text{KClO}_3 \\rightarrow 2\\text{KCl} + 3\\text{O}_2$) oluşan $\\text{O}_2$, $26^\\circ\\text{C}$'ta su üzerinde toplanıyor ($V=0.650\\text{ L}$, $P_{\\text{top}}=754\\text{ torr}$, $P_{\\text{H}_2\\text{O}}=25.2\\text{ torr}$).\na) Kuru $\\text{O}_2$ basıncı (atm)?\nb) Kaç mol $\\text{O}_2$ toplandı?\nc) Kaç gram $\\text{KClO}_3$ ($122.55\\text{ g/mol}$) bozundu?",
+      "hint": "$P_{\\text{O}_2} = P_{\\text{top}} - P_{\\text{H}_2\\text{O}}$.",
+      "solution": "**a)** $P_{\\text{O}_2} = 754 - 25.2 = 728.8\\text{ torr} = \\mathbf{0.959\\text{ atm}}$.\n**b)** $n_{\\text{O}_2} = \\frac{(0.9589)(0.650)}{(0.08206)(299.15)} = \\mathbf{0.0254\\text{ mol}}$.\n**c)** $n_{\\text{KClO}_3} = 0.0254 \\times (2/3) = 0.01693\\text{ mol} \\implies m = \\mathbf{2.07\\text{ g}}$.",
+      "rubric": [
+        "P_O2 = 0.959 atm (+3 puan)",
+        "n_O2 = 0.0254 mol (+4 puan)",
+        "2.07 g KClO₃ (+3 puan)"
+      ],
+      "trap": "Suyun buhar basıncını çıkarmayı unutmak!"
+    },
+    {
+      "id": "ch7_q4",
+      "type": "classic",
+      "topic": "Ch 7: Gazlar",
+      "tags": [
+        "Ch 7",
+        "Graham Yasası",
+        "u_rms"
+      ],
+      "difficulty": "orta",
+      "prompt": "a) Aynı sıcaklıkta X gazının efüzyon süresi $68.0\\text{ s}$, aynı moldeki $\\text{O}_2$'nin ($32.0\\text{ g/mol}$) süresi $34.0\\text{ s}$'dir. $M_X$ nedir?\nb) $25^\\circ\\text{C}$'ta $\\text{N}_2$ ($28.0\\text{ g/mol}$) için $u_{\\text{rms}}$ (m/s) hesaplayın.",
+      "hint": "Süre ile $\\sqrt{M}$ doğru orantılıdır! $u_{\\text{rms}}$ için $M = 0.0280\\text{ kg/mol}$ kullan.",
+      "solution": "**a)** $68.0/34.0 = \\sqrt{M_X/32.0} \\implies 4 = M_X/32.0 \\implies M_X = \\mathbf{128\\text{ g/mol}}$.\n**b)** $u_{\\text{rms}} = \\sqrt{\\frac{3(8.314)(298.15)}{0.0280}} = \\mathbf{515\\text{ m/s}}$.",
+      "rubric": [
+        "M_X = 128 g/mol (+5 puan)",
+        "kg/mol dönüşümü ile u_rms = 515 m/s (+5 puan)"
+      ],
+      "trap": "Süreyi hız sanmak ve $M$'yi kg/mol'e çevirmemek!"
+    },
+    {
+      "id": "ch7_q5",
+      "type": "mcq",
+      "topic": "Ch 7: Gazlar",
+      "tags": [
+        "Ch 7",
+        "Gerçek Gazlar",
+        "van der Waals"
+      ],
+      "difficulty": "orta",
+      "prompt": "Gerçek bir gaz hangi koşullarda idealden **en çok sapar** ve van der Waals'taki $a$ ile $b$ neyi düzeltir?",
+      "options": [
+        "Yüksek $T$, düşük $P$; $a$: hacim, $b$: çekim",
+        "Düşük $T$, yüksek $P$; $a$: moleküller arası çekim, $b$: molekül öz hacmi",
+        "Düşük $T$, düşük $P$; $a$: kinetik enerji, $b$: sıcaklık",
+        "Yüksek $T$, yüksek $P$; $a$: çekim, $b$: kütle"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Yüksek T düşük P ideale en yakındır.",
+        "Doğru — düşük T'de çekimler (a), yüksek P'de öz hacim (b) baskındır.",
+        "Düşük P ideale yakındır.",
+        "Yüksek T çekimleri yener."
+      ],
+      "solution": "Düşük sıcaklık ve yüksek basınçta sapma maksimumdur; $a$ çekimi, $b$ hacmi düzeltir.",
+      "trap": "İdeale yakın vs idealden sapan ifadelerini karıştırmak."
+    },
+    {
+      "id": "ch7_q6",
+      "type": "classic",
+      "topic": "Ch 7: Gazlar",
+      "tags": [
+        "Ch 7",
+        "Dalton",
+        "Mol Kesri"
+      ],
+      "difficulty": "orta",
+      "prompt": "$10.0\\text{ L}$ kapta $27^\\circ\\text{C}$'ta $0.600\\text{ mol He}$ ve $0.400\\text{ mol CH}_4$ vardır. Toplam basıncı ve her gazın kısmi basıncını hesaplayın.",
+      "hint": "$n_{\\text{top}} = 1.000\\text{ mol}$, $T = 300.15\\text{ K}$.",
+      "solution": "$P_{\\text{top}} = \\frac{(1.000)(0.08206)(300.15)}{10.0} = \\mathbf{2.46\\text{ atm}}$.\n$P_{\\text{He}} = 0.600 \\times 2.463 = \\mathbf{1.48\\text{ atm}}$, $P_{\\text{CH}_4} = 0.400 \\times 2.463 = \\mathbf{0.985\\text{ atm}}$.",
+      "rubric": [
+        "P_top = 2.46 atm (+4 puan)",
+        "Kısmi basınçlar 1.48 ve 0.985 atm (+6 puan)"
+      ],
+      "trap": "Mol kesri yerine kütle kesri kullanmak."
+    },
+    {
+      "id": "ch7_q7",
+      "type": "mcq",
+      "topic": "Ch 7: Gazlar",
+      "tags": [
+        "Ch 7",
+        "KMT"
+      ],
+      "difficulty": "temel",
+      "prompt": "Aynı sıcaklıkta ($300\\text{ K}$) $1\\text{ mol He}$ ve $1\\text{ mol CO}_2$ için hangisi doğrudur?",
+      "options": [
+        "$\\text{CO}_2$'nin ortalama kinetik enerjisi büyüktür.",
+        "Ortalama kinetik enerjileri eşittir; $\\text{He}$'nin ortalama hızı daha büyüktür.",
+        "Ortalama hızları eşittir.",
+        "$\\text{He}$'nin ortalama kinetik enerjisi büyüktür."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "$KE_{\\text{ort}}$ sadece $T$'ye bağlıdır.",
+        "Doğru — aynı $T$ -> aynı $KE$, hafif olan He daha hızlı.",
+        "Kütleler farklı.",
+        "Aynı $T$'de $KE$ eşittir."
+      ],
+      "solution": "$KE_{\\text{ort}} = \\frac{3}{2}RT$ sadece $T$'ye bağlıdır; hafif gaz daha hızlıdır.",
+      "trap": "Hız ile kinetik enerjiyi eşanlamlı sanmak."
+    },
+    {
+      "id": "ch7_q8",
+      "type": "classic",
+      "topic": "Ch 7: Gazlar",
+      "tags": [
+        "Ch 7",
+        "Birleşik Gaz Yasası"
+      ],
+      "difficulty": "orta",
+      "prompt": "Deniz seviyesinde $20.0^\\circ\\text{C}$ ve $1.00\\text{ atm}$'de $120\\text{ L}$ olan balon, $-40.0^\\circ\\text{C}$ ve $0.350\\text{ atm}$'de kaç litre olur?",
+      "hint": "$T_1 = 293.15\\text{ K}$, $T_2 = 233.15\\text{ K}$.",
+      "solution": "$V_2 = 120 \\times (1.00/0.350) \\times (233.15/293.15) = \\mathbf{273\\text{ L}}$.",
+      "rubric": [
+        "Kelvin dönüşümleri (+3 puan)",
+        "273 L (+7 puan)"
+      ],
+      "trap": "$-40^\\circ\\text{C}$'yi doğrudan yazıp negatif hacim bulmak!"
+    },
+    {
+      "id": "ch7_q9",
+      "type": "classic",
+      "topic": "Ch 7: Gazlar",
+      "tags": [
+        "Ch 7",
+        "Gaz Stokiyometrisi"
+      ],
+      "difficulty": "orta",
+      "prompt": "$2\\text{NaN}_3(s) \\rightarrow 2\\text{Na}(s) + 3\\text{N}_2(g)$ tepkimesiyle $25.0^\\circ\\text{C}$ ve $1.15\\text{ atm}$'de $60.0\\text{ L } \\text{N}_2$ üretmek için kaç gram $\\text{NaN}_3$ ($65.01\\text{ g/mol}$) gerekir?",
+      "hint": "$n_{\\text{N}_2} = PV/(RT)$, sonra $2/3$ oranı.",
+      "solution": "$n_{\\text{N}_2} = \\frac{1.15 \\times 60.0}{0.08206 \\times 298.15} = 2.820\\text{ mol} \\implies n_{\\text{NaN}_3} = 1.880\\text{ mol} \\implies m = \\mathbf{122\\text{ g}}$.",
+      "rubric": [
+        "n_N2 = 2.820 mol (+4 puan)",
+        "122 g NaN₃ (+6 puan)"
+      ],
+      "trap": "STP sanıp $22.4\\text{ L/mol}$ kullanmak!"
+    },
+    {
+      "id": "ch8_q1",
+      "type": "classic",
+      "topic": "Ch 8: Moleküller Arası Kuvvetler & Fazlar",
+      "tags": [
+        "Ch 8",
+        "IMF",
+        "Kaynama Noktası"
+      ],
+      "difficulty": "orta",
+      "prompt": "$\\text{CH}_4, \\text{CH}_3\\text{Cl}, \\text{CH}_3\\text{OH}, \\text{NaCl}$ maddelerini artan kaynama noktasına göre sıralayın ve baskın IMF türlerini gerekçelendirin.",
+      "hint": "İyonik >> H-bağı > Dipol-dipol > London.",
+      "solution": "$$\\text{CH}_4\\text{ (London)} < \\text{CH}_3\\text{Cl}\\text{ (Dipol-dipol)} < \\text{CH}_3\\text{OH}\\text{ (H-bağı)} < \\text{NaCl}\\text{ (İyonik)}$$",
+      "rubric": [
+        "4 baskın kuvvet (+5 puan)",
+        "Doğru sıralama ve CH₃Cl'de H-bağı olmaması (+5 puan)"
+      ],
+      "trap": "$\\text{CH}_3\\text{Cl}$'de H-bağı olduğunu sanmak."
+    },
+    {
+      "id": "ch8_q2",
+      "type": "classic",
+      "topic": "Ch 8: Moleküller Arası Kuvvetler & Fazlar",
+      "tags": [
+        "Ch 8",
+        "Faz Diyagramı"
+      ],
+      "difficulty": "orta",
+      "prompt": "Şekildeki faz diyagramında:\na) Katı-sıvı eğrisinin negatif eğimli olması neden suya özgüdür?\nb) $1\\text{ atm}$'de ısıtmada hangi faz geçişleri olur?\nc) Üçlü nokta (T) ve Kritik nokta (K) nedir?",
+      "visualSvg": "<svg viewBox=\"0 0 440 250\" width=\"420\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\">\n  <rect width=\"440\" height=\"250\" fill=\"#ffffff\" rx=\"8\"/>\n  <line x1=\"55\" y1=\"210\" x2=\"410\" y2=\"210\" stroke=\"#0f172a\" stroke-width=\"2\"/>\n  <line x1=\"55\" y1=\"210\" x2=\"55\" y2=\"25\" stroke=\"#0f172a\" stroke-width=\"2\"/>\n  <text x=\"230\" y=\"238\" text-anchor=\"middle\" font-weight=\"bold\">Sıcaklık (T)</text>\n  <text x=\"22\" y=\"120\" text-anchor=\"middle\" font-weight=\"bold\" transform=\"rotate(-90 22 120)\">Basınç (P)</text>\n  <path d=\"M55 205 Q120 190 175 145\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n  <path d=\"M175 145 Q265 110 345 45\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n  <path d=\"M175 145 L140 35\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\"/>\n  <circle cx=\"175\" cy=\"145\" r=\"5\" fill=\"#0f172a\"/>\n  <text x=\"184\" y=\"158\" font-weight=\"bold\">T (Üçlü Nokta)</text>\n  <circle cx=\"345\" cy=\"45\" r=\"5\" fill=\"#7c3aed\"/>\n  <text x=\"305\" y=\"34\" font-weight=\"bold\" fill=\"#7c3aed\">K (Kritik Nokta)</text>\n  <line x1=\"55\" y1=\"100\" x2=\"395\" y2=\"100\" stroke=\"#64748b\" stroke-dasharray=\"5,4\"/>\n  <text x=\"60\" y=\"94\" fill=\"#475569\" font-size=\"11\">1 atm</text>\n  <text x=\"95\" y=\"115\" font-weight=\"bold\" fill=\"#1e293b\">KATI</text>\n  <text x=\"220\" y=\"80\" font-weight=\"bold\" fill=\"#1e293b\">SIVI</text>\n  <text x=\"290\" y=\"175\" font-weight=\"bold\" fill=\"#1e293b\">GAZ</text>\n  <text x=\"112\" y=\"52\" fill=\"#dc2626\" font-size=\"11\" font-weight=\"bold\">Negatif eğim</text>\n</svg>",
+      "visualCaption": "Suyun faz diyagramı",
+      "hint": "Artan basınç daha yoğun fazı destekler ($d_{\\text{sıvı}} > d_{\\text{katı}}$).",
+      "solution": "**a)** Negatif eğim basınç arttıkça erime noktasının düştüğünü, yani sıvı suyun buzdan daha yoğun olduğunu gösterir.\n**b)** Katı $\\to$ Sıvı $\\to$ Gaz.\n**c)** T: 3 fazın dengede olduğu nokta; K: üstünde sıvı-gaz ayrımının kaybolduğu (süperkritik akışkan) sınır.",
+      "rubric": [
+        "Negatif eğim <-> yoğunluk (+4 puan)",
+        "1 atm geçişleri (+2 puan)",
+        "T ve K tanımları (+4 puan)"
+      ],
+      "trap": "Kritik sıcaklığın üstünde basınçla sıvılaştırma yapılabileceğini sanmak."
+    },
+    {
+      "id": "ch8_q3",
+      "type": "classic",
+      "topic": "Ch 8: Moleküller Arası Kuvvetler & Fazlar",
+      "tags": [
+        "Ch 8",
+        "Isıtma Eğrisi"
+      ],
+      "difficulty": "zor",
+      "prompt": "Şekildeki ısıtma eğrisini kullanarak $-10.0^\\circ\\text{C}$'taki $36.0\\text{ g}$ ($2.00\\text{ mol}$) buzu $110.0^\\circ\\text{C}$'ta buhara çevirmek için toplam kaç **kJ** ısı gerekir? ($c_{\\text{buz}}=2.09, c_{\\text{su}}=4.184, c_{\\text{buhar}}=2.01\\text{ J/g}\\cdot^\\circ\\text{C}$; $\\Delta H_{\\text{fus}}=6.01, \\Delta H_{\\text{vap}}=40.67\\text{ kJ/mol}$). Neden D düzlüğü B'den uzundur?",
+      "visualSvg": "<svg viewBox=\"0 0 440 230\" width=\"420\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\">\n  <rect width=\"440\" height=\"230\" fill=\"#ffffff\" rx=\"8\"/>\n  <line x1=\"55\" y1=\"195\" x2=\"415\" y2=\"195\" stroke=\"#0f172a\" stroke-width=\"2\"/>\n  <line x1=\"55\" y1=\"195\" x2=\"55\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"2\"/>\n  <text x=\"235\" y=\"220\" text-anchor=\"middle\" font-weight=\"bold\">Eklenen Isı (q)</text>\n  <text x=\"20\" y=\"110\" text-anchor=\"middle\" font-weight=\"bold\" transform=\"rotate(-90 20 110)\">Sıcaklık (°C)</text>\n  <polyline points=\"65,180 110,140 165,140 235,65 360,65 400,28\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/>\n  <text x=\"78\" y=\"153\" font-weight=\"bold\" fill=\"#0f172a\">A</text>\n  <text x=\"135\" y=\"132\" font-weight=\"bold\" fill=\"#dc2626\">B (Erime)</text>\n  <text x=\"188\" y=\"96\" font-weight=\"bold\" fill=\"#0f172a\">C</text>\n  <text x=\"285\" y=\"56\" font-weight=\"bold\" fill=\"#dc2626\">D (Buharlaşma)</text>\n  <text x=\"372\" y=\"38\" font-weight=\"bold\" fill=\"#0f172a\">E</text>\n  <line x1=\"55\" y1=\"140\" x2=\"110\" y2=\"140\" stroke=\"#94a3b8\" stroke-dasharray=\"3,3\"/>\n  <text x=\"30\" y=\"144\" font-size=\"11\">0°C</text>\n  <line x1=\"55\" y1=\"65\" x2=\"235\" y2=\"65\" stroke=\"#94a3b8\" stroke-dasharray=\"3,3\"/>\n  <text x=\"20\" y=\"69\" font-size=\"11\">100°C</text>\n</svg>",
+      "visualCaption": "Suyun ısıtma eğrisi",
+      "hint": "5 adımın toplamı (Joule -> kJ çevirmeyi unutma!).",
+      "solution": "$q_A=0.752$, $q_B=12.02$, $q_C=15.06$, $q_D=81.34$, $q_E=0.724\\text{ kJ} \\implies q_{\\text{top}} = \\mathbf{109.9\\text{ kJ}}$.\nBuharlaşmada tüm IMF'ler tamamen koparılır; erimede yalnızca bir kısmı gevşer.",
+      "rubric": [
+        "5 adımın hesabı (+5 puan)",
+        "J->kJ uyumu ve 109.9 kJ (+3 puan)",
+        "D >> B açıklaması (+2 puan)"
+      ],
+      "trap": "Joule ve kJ değerlerini doğrudan toplamak!"
+    },
+    {
+      "id": "ch8_q4",
+      "type": "mcq",
+      "topic": "Ch 8: Moleküller Arası Kuvvetler & Fazlar",
+      "tags": [
+        "Ch 8",
+        "Buhar Basıncı"
+      ],
+      "difficulty": "orta",
+      "prompt": "A sıvısının IMF'leri B'den çok daha güçlüdür. Hangisi **yanlıştır**?",
+      "options": [
+        "A'nın kaynama noktası yüksektir.",
+        "A'nın buhar basıncı B'den yüksektir.",
+        "A'nın yüzey gerilimi yüksektir.",
+        "A'nın $\\Delta H_{\\text{vap}}$ değeri yüksektir."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Doğru.",
+        "YANLIŞ — güçlü IMF buharlaşmayı zorlaştırır, buhar basıncı DÜŞÜKTÜR.",
+        "Doğru.",
+        "Doğru."
+      ],
+      "solution": "IMF arttıkça buhar basıncı azalır.",
+      "trap": "Buhar basıncının IMF ile doğru orantılı arttığını sanmak."
+    },
+    {
+      "id": "ch8_q5",
+      "type": "mcq",
+      "topic": "Ch 8: Moleküller Arası Kuvvetler & Fazlar",
+      "tags": [
+        "Ch 8",
+        "London Kuvvetleri"
+      ],
+      "difficulty": "orta",
+      "prompt": "$\\text{F}_2 < \\text{Cl}_2 < \\text{Br}_2 < \\text{I}_2$ kaynama noktası artışının temel sebebi nedir?",
+      "options": [
+        "Dipol-dipol kuvvetleri artar.",
+        "Elektron sayısı ve boyut arttıkça polarize olabilirlik ve London kuvvetleri artar.",
+        "Hidrojen bağı oluşur.",
+        "Kovalent bağ gücü artar."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Hepsi apolardır.",
+        "Doğru — artan polarize olabilirlik London kuvvetlerini büyütür.",
+        "H yoktur.",
+        "Kaynama IMF kırar."
+      ],
+      "solution": "Büyük elektron bulutu -> yüksek polarize olabilirlik -> güçlü London kuvveti.",
+      "trap": "London kuvvetlerini hep önemsiz sanmak."
+    },
+    {
+      "id": "ch8_q6",
+      "type": "classic",
+      "topic": "Ch 8: Moleküller Arası Kuvvetler & Fazlar",
+      "tags": [
+        "Ch 8",
+        "Katı Türleri"
+      ],
+      "difficulty": "temel",
+      "prompt": "$\\text{SiO}_2, \\text{CO}_2(\\text{kuru buz}), \\text{MgCl}_2, \\text{Cu}$ katılarını sınıflandırıp erime noktası ve iletkenliklerini karşılaştırın.",
+      "hint": "$\\text{SiO}_2$ kovalent ağ, $\\text{CO}_2$ molekülerdir!",
+      "solution": "- $\\text{SiO}_2$: Kovalent ağ (çok yüksek e.n., yalıtkan)\n- $\\text{CO}_2$: Moleküler (çok düşük süblimleşme, yalıtkan)\n- $\\text{MgCl}_2$: İyonik (yüksek e.n., katı yalıtkan, sıvı/sulu iletken)\n- $\\text{Cu}$: Metalik (yüksek e.n., katı/sıvı iletken).",
+      "rubric": [
+        "4 katı türü (+4 puan)",
+        "SiO₂ vs CO₂ farkı (+3 puan)",
+        "İletkenlik karşılaştırması (+3 puan)"
+      ],
+      "trap": "$\\text{SiO}_2$'yi moleküler katı sanmak."
+    },
+    {
+      "id": "ch8_q7",
+      "type": "classic",
+      "topic": "Ch 8: Moleküller Arası Kuvvetler & Fazlar",
+      "tags": [
+        "Ch 8",
+        "Clausius-Clapeyron"
+      ],
+      "difficulty": "zor",
+      "prompt": "Etanolün normal kaynama noktası $78.3^\\circ\\text{C}$ ($760\\text{ torr}$) ve $\\Delta H_{\\text{vap}} = 38.6\\text{ kJ/mol}$'dür. $25.0^\\circ\\text{C}$'taki buhar basıncını (torr) hesaplayın.",
+      "hint": "$\\Delta H_{\\text{vap}} = 38600\\text{ J/mol}$, $R = 8.314\\text{ J/mol}\\cdot\\text{K}$.",
+      "solution": "$\\ln(P_2/760) = -\\frac{38600}{8.314}\\left(\\frac{1}{298.15} - \\frac{1}{351.45}\\right) = -2.361 \\implies P_2 = 760 e^{-2.361} = \\mathbf{71.7\\text{ torr}}$.",
+      "rubric": [
+        "J/mol ve K dönüşümleri (+3 puan)",
+        "ln(P₂/P₁) = -2.361 -> 71.7 torr (+7 puan)"
+      ],
+      "trap": "$\\Delta H_{\\text{vap}}$'ı kJ bırakıp $R = 8.314\\text{ J}$ ile bölmek!"
+    },
+    {
+      "id": "ch8_q8",
+      "type": "mcq",
+      "topic": "Ch 8: Moleküller Arası Kuvvetler & Fazlar",
+      "tags": [
+        "Ch 8",
+        "Hidrojen Bağı"
+      ],
+      "difficulty": "temel",
+      "prompt": "Hangisi saf sıvı haldeyken **kendi molekülleri arasında** hidrojen bağı oluşturabilir?",
+      "options": [
+        "$\\text{CH}_3\\text{OCH}_3$",
+        "$\\text{CH}_3\\text{CHO}$",
+        "$\\text{CH}_3\\text{NH}_2$",
+        "$\\text{H}_2\\text{S}$"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "O-H bağı yok.",
+        "O-H bağı yok.",
+        "Doğru — N-H bağı içerir.",
+        "S hidrojen bağı yapmaz."
+      ],
+      "solution": "Kendi arasında H-bağı için N-H, O-H veya H-F bağı gerekir: $\\text{CH}_3\\text{NH}_2$.",
+      "trap": "Eterin suyla değil *kendi arasında* H-bağı yapıp yapmadığına dikkat!"
+    },
+    {
+      "id": "ch9_q1",
+      "type": "classic",
+      "topic": "Ch 9: Sulu Çözelti Tepkimeleri",
+      "tags": [
+        "Ch 9",
+        "Net İyonik Denklem",
+        "Çökelme"
+      ],
+      "difficulty": "orta",
+      "prompt": "$\\text{Pb}(\\text{NO}_3)_2(aq)$ ile $\\text{KI}(aq)$ karıştırılıyor. Moleküler, tam iyonik ve net iyonik denklemleri yazın; seyirci iyonları belirtin.",
+      "hint": "$\\text{PbI}_2(s)$ çöker!",
+      "solution": "- Moleküler: $\\text{Pb}(\\text{NO}_3)_2(aq) + 2\\text{KI}(aq) \\rightarrow \\text{PbI}_2(s) + 2\\text{KNO}_3(aq)$\n- Net İyonik: $\\text{Pb}^{2+}(aq) + 2\\text{I}^-(aq) \\rightarrow \\text{PbI}_2(s)$\n- Seyirci iyonlar: $\\text{K}^+$ ve $\\text{NO}_3^-$.",
+      "rubric": [
+        "PbI₂(s) çökeltisi ve moleküler denklem (+4 puan)",
+        "Net iyonik ve seyirci iyonlar (+6 puan)"
+      ],
+      "trap": "$\\text{PbI}_2(s)$'yi iyonlarına ayırmak."
+    },
+    {
+      "id": "ch9_q2",
+      "type": "classic",
+      "topic": "Ch 9: Sulu Çözelti Tepkimeleri",
+      "tags": [
+        "Ch 9",
+        "Zayıf Asit",
+        "Net İyonik"
+      ],
+      "difficulty": "zor",
+      "prompt": "$\\text{CH}_3\\text{COOH}(aq)$ (zayıf asit) + $\\text{NaOH}(aq)$ için net iyonik denklemi yazın ve neden yalnızca $\\text{H}^+ + \\text{OH}^- \\rightarrow \\text{H}_2\\text{O}$ olmadığını açıklayın.",
+      "hint": "Zayıf asitler iyonlaşmadan moleküler yazılır!",
+      "solution": "Net iyonik: $$\\text{CH}_3\\text{COOH}(aq) + \\text{OH}^-(aq) \\rightarrow \\text{CH}_3\\text{COO}^-(aq) + \\text{H}_2\\text{O}(l)$$\nZayıf elektrolit olduğu için çözeltide baskın olarak molekül halindedir.",
+      "rubric": [
+        "CH₃COOH'yi ayırmadan net iyonik yazma (+6 puan)",
+        "Zayıf elektrolit açıklaması (+4 puan)"
+      ],
+      "trap": "Ezbere $\\text{H}^+ + \\text{OH}^- \\rightarrow \\text{H}_2\\text{O}$ yazmak!"
+    },
+    {
+      "id": "ch9_q3",
+      "type": "classic",
+      "topic": "Ch 9: Sulu Çözelti Tepkimeleri",
+      "tags": [
+        "Ch 9",
+        "Titrasyon"
+      ],
+      "difficulty": "orta",
+      "prompt": "$25.00\\text{ mL}$ $\\text{H}_2\\text{SO}_4$ çözeltisini nötrleştirmek için $38.40\\text{ mL}$ $0.150\\text{ M } \\text{NaOH}$ harcanıyor. $\\text{H}_2\\text{SO}_4$ molaritesi nedir?",
+      "hint": "1:2 stokiyometri! $\\text{H}_2\\text{SO}_4 + 2\\text{NaOH} \\rightarrow \\dots$",
+      "solution": "$n_{\\text{NaOH}} = 5.76 \\times 10^{-3}\\text{ mol} \\implies n_{\\text{H}_2\\text{SO}_4} = 2.88 \\times 10^{-3}\\text{ mol} \\implies M = 2.88 \\times 10^{-3} / 0.02500 = \\mathbf{0.115\\text{ M}}$.",
+      "rubric": [
+        "1:2 stokiyometri (+4 puan)",
+        "0.115 M (+6 puan)"
+      ],
+      "trap": "Doğrudan $M_1V_1 = M_2V_2$ yapıp 2 katı ($0.230\\text{ M}$) bulmak!"
+    },
+    {
+      "id": "ch9_q4",
+      "type": "classic",
+      "topic": "Ch 9: Sulu Çözelti Tepkimeleri",
+      "tags": [
+        "Ch 9",
+        "Sınırlayıcı Bileşen",
+        "Çökelme"
+      ],
+      "difficulty": "zor",
+      "prompt": "$50.0\\text{ mL}$ $0.200\\text{ M } \\text{AgNO}_3$ + $40.0\\text{ mL}$ $0.150\\text{ M } \\text{CaCl}_2$ karıştırılıyor.\na) Kaç gram $\\text{AgCl}(s)$ ($143.32\\text{ g/mol}$) çöker?\nb) Çözeltide artan iyonun son molaritesi nedir?",
+      "hint": "$\\text{CaCl}_2$'de $2\\text{ Cl}^-$ var ve toplam hacim $90.0\\text{ mL}$!",
+      "solution": "**a)** $n_{\\text{Ag}^+}=0.0100$, $n_{\\text{Cl}^-}=2(0.0060)=0.0120\\text{ mol} \\implies \\text{Ag}^+$ sınırlayıcı $\\implies m_{\\text{AgCl}} = \\mathbf{1.43\\text{ g}}$.\n**b)** Artan $n_{\\text{Cl}^-}=0.0020\\text{ mol}$, $V_{\\text{top}}=0.0900\\text{ L} \\implies [\\text{Cl}^-] = \\mathbf{0.0222\\text{ M}}$.",
+      "rubric": [
+        "2 Cl⁻ katsayısı ve 1.43 g AgCl (+6 puan)",
+        "Toplam 90 mL ile 0.0222 M (+4 puan)"
+      ],
+      "trap": "Toplam hacmi $90\\text{ mL}$ almak yerine $40\\text{ mL}$'ye bölmek."
+    },
+    {
+      "id": "ch9_q5",
+      "type": "mcq",
+      "topic": "Ch 9: Sulu Çözelti Tepkimeleri",
+      "tags": [
+        "Ch 9",
+        "Elektrolitler"
+      ],
+      "difficulty": "temel",
+      "prompt": "Aşağıdakilerden hangisi **kuvvetli elektrolit** değildir?",
+      "options": [
+        "$\\text{HNO}_3$",
+        "$\\text{Ba}(\\text{OH})_2$",
+        "$\\text{NH}_4\\text{Cl}$",
+        "$\\text{HF}$"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Kuvvetli asit.",
+        "Kuvvetli baz.",
+        "Çözünür tuz.",
+        "Zayıf asit istisnası!"
+      ],
+      "solution": "$\\text{HF}$ zayıf asittir, yani zayıf elektrolittir.",
+      "trap": "$\\text{HF}$'yi $\\text{HCl}$ gibi kuvvetli asit sanmak."
+    },
+    {
+      "id": "ch9_q6",
+      "type": "mcq",
+      "topic": "Ch 9: Sulu Çözelti Tepkimeleri",
+      "tags": [
+        "Ch 9",
+        "Seyreltme"
+      ],
+      "difficulty": "temel",
+      "prompt": "$200\\text{ mL}$ $0.250\\text{ M } \\text{Na}_2\\text{SO}_4$ suyla $500\\text{ mL}$'ye seyreltilirse $[\\text{Na}^+]$ kaç M olur?",
+      "options": [
+        "$0.100\\text{ M}$",
+        "$0.200\\text{ M}$",
+        "$0.500\\text{ M}$",
+        "$0.050\\text{ M}$"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Bu tuz derişimidir.",
+        "$M_2 = 0.100\\text{ M}$ tuz $\\implies [\\text{Na}^+] = 2 \\times 0.100 = 0.200\\text{ M}$.",
+        "Seyreltmeyle artmaz.",
+        "2 ile çarpılmalı."
+      ],
+      "solution": "Her 1 mol $\\text{Na}_2\\text{SO}_4$ 2 mol $\\text{Na}^+$ verir: $0.200\\text{ M}$.",
+      "trap": "İyon alt indisini (2) unutmak."
+    },
+    {
+      "id": "ch9_q7",
+      "type": "classic",
+      "topic": "Ch 9: Sulu Çözelti Tepkimeleri",
+      "tags": [
+        "Ch 9",
+        "Gaz Çıkışlı Tepkime"
+      ],
+      "difficulty": "orta",
+      "prompt": "$\\text{CaCO}_3(s) + \\text{HCl}(aq)$ tepkimesinin moleküler ve net iyonik denklemlerini yazın.",
+      "hint": "$\\text{H}_2\\text{CO}_3 \\rightarrow \\text{H}_2\\text{O}(l) + \\text{CO}_2(g)$.",
+      "solution": "- Moleküler: $\\text{CaCO}_3(s) + 2\\text{HCl}(aq) \\rightarrow \\text{CaCl}_2(aq) + \\text{H}_2\\text{O}(l) + \\text{CO}_2(g)$\n- Net İyonik: $\\text{CaCO}_3(s) + 2\\text{H}^+(aq) \\rightarrow \\text{Ca}^{2+}(aq) + \\text{H}_2\\text{O}(l) + \\text{CO}_2(g)$.",
+      "rubric": [
+        "CO₂ + H₂O bozunması (+4 puan)",
+        "CaCO₃(s) katı bırakılarak net iyonik (+6 puan)"
+      ],
+      "trap": "$\\text{CaCO}_3(s)$'yi iyonlarına ayırmak."
+    },
+    {
+      "id": "ch10_q1",
+      "type": "classic",
+      "topic": "Ch 10: Çözeltilerin Özellikleri",
+      "tags": [
+        "Ch 10",
+        "Derişim Dönüşümü"
+      ],
+      "difficulty": "zor",
+      "prompt": "Kütlece $\\%20.0$ glikoz ($180.16\\text{ g/mol}$) sulu çözeltisinin yoğunluğu $1.080\\text{ g/mL}$'dir. Çözeltinin **molalitesini ($m$)**, **molaritesini ($M$)** ve glikozun **mol kesrini ($X$)** hesaplayın.",
+      "hint": "100 g çözelti varsay: 20 g glikoz + 80 g (0.0800 kg) su.",
+      "solution": "$n_{\\text{glikoz}} = 0.1110\\text{ mol}$, $n_{\\text{su}} = 4.440\\text{ mol}$, $V = 100/1.080 = 0.09259\\text{ L}$.\n- $m = 0.1110 / 0.0800 = \\mathbf{1.39\\text{ }m}$\n- $M = 0.1110 / 0.09259 = \\mathbf{1.20\\text{ M}}$\n- $X = 0.1110 / 4.551 = \\mathbf{0.0244}$.",
+      "rubric": [
+        "m = 1.39 m (0.0800 kg su!) (+4 puan)",
+        "M = 1.20 M (+3 puan)",
+        "X = 0.0244 (+3 puan)"
+      ],
+      "trap": "Molalite paydasına $0.100\\text{ kg}$ çözelti yazmak!"
+    },
+    {
+      "id": "ch10_q2",
+      "type": "classic",
+      "topic": "Ch 10: Çözeltilerin Özellikleri",
+      "tags": [
+        "Ch 10",
+        "Henry Yasası"
+      ],
+      "difficulty": "orta",
+      "prompt": "$25^\\circ\\text{C}$'ta $\\text{CO}_2$ için $k = 3.4 \\times 10^{-2}\\text{ mol/L}\\cdot\\text{atm}$. $P_{\\text{CO}_2}=4.0\\text{ atm}$ iken $0.500\\text{ L}$ sodada kaç gram $\\text{CO}_2$ çözünür? Sıcaklık artınca gaz çözünürlüğü neden azalır?",
+      "hint": "$S_g = kP_g$.",
+      "solution": "$S_g = 0.136\\text{ M} \\implies n = 0.0680\\text{ mol} \\implies m = \\mathbf{3.0\\text{ g}}$. Gazların çözünmesi ekzotermiktir; sıcaklık artınca kinetik enerji artar ve gaz çözeltiden kaçar.",
+      "rubric": [
+        "3.0 g CO₂ (+7 puan)",
+        "Sıcaklık artışı -> gaz çözünürlüğü azalır (+3 puan)"
+      ],
+      "trap": "Gazları katılar gibi sıcaklıkla daha çok çözünür sanmak."
+    },
+    {
+      "id": "ch10_q3",
+      "type": "classic",
+      "topic": "Ch 10: Çözeltilerin Özellikleri",
+      "tags": [
+        "Ch 10",
+        "Raoult Yasası"
+      ],
+      "difficulty": "orta",
+      "prompt": "$25^\\circ\\text{C}$'ta saf suyun buhar basıncı $23.8\\text{ torr}$'dur. $90.0\\text{ g}$ suda $34.2\\text{ g}$ sükroz ($342.3\\text{ g/mol}$) çözülürse $P_{\\text{çöz}}$ ve $\\Delta P$ nedir?",
+      "hint": "$P_{\\text{çöz}} = X_{\\text{su}} P^\\circ$.",
+      "solution": "$n_{\\text{su}}=4.994$, $n_{\\text{sükroz}}=0.0999 \\implies X_{\\text{su}}=0.9804$.\n$P_{\\text{çöz}} = \\mathbf{23.3\\text{ torr}}$, $\\Delta P = \\mathbf{0.467\\text{ torr}}$.",
+      "rubric": [
+        "X_su = 0.9804 (+4 puan)",
+        "P_çöz = 23.3 torr ve ΔP = 0.467 torr (+6 puan)"
+      ],
+      "trap": "$X_{\\text{çözünen}}$ ile çarpıp $P_{\\text{çöz}}$ sanmak!"
+    },
+    {
+      "id": "ch10_q4",
+      "type": "classic",
+      "topic": "Ch 10: Çözeltilerin Özellikleri",
+      "tags": [
+        "Ch 10",
+        "van 't Hoff",
+        "Donma Noktası"
+      ],
+      "difficulty": "zor",
+      "prompt": "$1.00\\text{ kg}$ suda $0.500\\text{ mol } \\text{CaCl}_2$ çözülüyor ($K_f=1.86, K_b=0.512$).\na) İdeal donma ve kaynama noktalarını bulun.\nb) Gerçek donma noktası neden $0^\\circ\\text{C}$'ye biraz daha yakın çıkar?",
+      "hint": "$\\text{CaCl}_2$ için ideal $i = 3$; gerçekte iyon çiftleşmesi!",
+      "solution": "**a)** $T_f = 0 - 3(1.86)(0.500) = \\mathbf{-2.79^\\circ\\text{C}}$; $T_b = 100 + 3(0.512)(0.500) = \\mathbf{100.77^\\circ\\text{C}}$.\n**b)** Zıt yüklü iyonlar geçici **iyon çiftleri** oluşturur $\\implies i_{\\text{gerçek}} < 3 \\implies \\Delta T_f$ daha küçük.",
+      "rubric": [
+        "i=3 ile -2.79 °C ve 100.77 °C (+6 puan)",
+        "İyon çiftleşmesi açıklaması (+4 puan)"
+      ],
+      "trap": "$i=3$ faktörünü unutmak!"
+    },
+    {
+      "id": "ch10_q5",
+      "type": "classic",
+      "topic": "Ch 10: Çözeltilerin Özellikleri",
+      "tags": [
+        "Ch 10",
+        "Ozmotik Basınç"
+      ],
+      "difficulty": "zor",
+      "prompt": "Bir proteinin $3.50\\text{ mg}$'ı $5.00\\text{ mL}$ suda çözülünce $25.0^\\circ\\text{C}$'ta ozmotik basınç $1.54\\text{ torr}$ ölçülüyor. Proteinin mol kütlesi ($i=1$) nedir?",
+      "hint": "Tüm birimleri atm, L ve g yap: $\\Pi = MRT$.",
+      "solution": "$\\Pi = 1.54/760 = 2.026 \\times 10^{-3}\\text{ atm} \\implies M = 8.282 \\times 10^{-5}\\text{ M} \\implies n = 4.141 \\times 10^{-7}\\text{ mol} \\implies M_{\\text{protein}} = \\mathbf{8.45 \\times 10^3\\text{ g/mol}}$.",
+      "rubric": [
+        "Birim dönüşümleri (+3 puan)",
+        "8.45 × 10³ g/mol (+7 puan)"
+      ],
+      "trap": "mg, mL veya torr dönüşümlerinden birini atlamak!"
+    },
+    {
+      "id": "ch10_q6",
+      "type": "mcq",
+      "topic": "Ch 10: Çözeltilerin Özellikleri",
+      "tags": [
+        "Ch 10",
+        "Koligatif Özellikler"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki $0.10\\text{ }m$ çözeltilerden hangisinin **donma noktası en düşüktür**?",
+      "options": [
+        "Glikoz",
+        "$\\text{NaCl}$",
+        "$\\text{Al}(\\text{NO}_3)_3$",
+        "$\\text{CH}_3\\text{COOH}$"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "$i=1$.",
+        "$i=2$.",
+        "$i=4 \\implies i\\cdot m = 0.40\\text{ }m$ en büyük!",
+        "Zayıf asit, $i \\approx 1$."
+      ],
+      "solution": "En yüksek toplam iyon molalitesi $\\text{Al}(\\text{NO}_3)_3$'tedir ($i=4$).",
+      "trap": "Poliatomik $\\text{NO}_3^-$ iyonunu atomlarına parçalamak."
+    },
+    {
+      "id": "ch10_q7",
+      "type": "classic",
+      "topic": "Ch 10: Çözeltilerin Özellikleri",
+      "tags": [
+        "Ch 10",
+        "Çözünme Entalpisi",
+        "Entropi"
+      ],
+      "difficulty": "orta",
+      "prompt": "$\\text{NH}_4\\text{NO}_3$ suda çözünürken ortamı soğutur ($\\Delta H_{\\text{soln}} > 0$). 3 enerji adımıyla neden endotermik olduğunu ve buna rağmen neden kendiliğinden çözündüğünü açıklayın.",
+      "hint": "$\\Delta H_1(+) + \\Delta H_2(+) > |\\Delta H_3(-)|$ ve düzensizlik (entropi) artışı!",
+      "solution": "Örgü ayırma ($\\Delta H_1>0$) + çözücü ayırma ($\\Delta H_2>0$) toplamı hidratasyondan ($\\Delta H_3<0$) büyük olduğu için endotermiktir. Düzenli kristalden dağınık iyonlara geçilirken **entropi ($\\Delta S > 0$)** arttığı için kendiliğinden gerçekleşir.",
+      "rubric": [
+        "3 adımın işaretleri (+6 puan)",
+        "Entropi artışı (+4 puan)"
+      ],
+      "trap": "Sadece ekzotermik olayların istemli olduğunu sanmak."
+    },
+    {
+      "id": "ch10_q8",
+      "type": "classic",
+      "topic": "Ch 10: Çözeltilerin Özellikleri",
+      "tags": [
+        "Ch 10",
+        "Donma Noktası",
+        "Mol Kütlesi"
+      ],
+      "difficulty": "orta",
+      "prompt": "$4.00\\text{ g}$ elektrolit olmayan madde $50.0\\text{ g}$ benzende ($T_f^\\circ=5.50^\\circ\\text{C}, K_f=5.12$) çözülünce $T_f = 2.94^\\circ\\text{C}$ ölçülüyor. Mol kütlesi nedir?",
+      "hint": "$\\Delta T_f = 2.56^\\circ\\text{C} \\implies m = 0.500\\text{ }m$.",
+      "solution": "$m = 2.56/5.12 = 0.500\\text{ mol/kg} \\implies n = 0.500 \\times 0.0500 = 0.0250\\text{ mol} \\implies M = 4.00/0.0250 = \\mathbf{160\\text{ g/mol}}$.",
+      "rubric": [
+        "m = 0.500 m (+4 puan)",
+        "M = 160 g/mol (+6 puan)"
+      ],
+      "trap": "Benzen yerine suyun $K_f=1.86$ değerini kullanmak!"
+    },
+    {
+      "id": "ch10_q9",
+      "type": "mcq",
+      "topic": "Ch 10: Çözeltilerin Özellikleri",
+      "tags": [
+        "Ch 10",
+        "Ozmoz"
+      ],
+      "difficulty": "temel",
+      "prompt": "Alyuvar hücresi **hipertonik** tuz çözeltisine bırakılırsa ne olur?",
+      "options": [
+        "Şişip patlar (hemoliz).",
+        "Su dışarı çıkar, hücre büzülür (krenasyon).",
+        "Değişmez.",
+        "Tuz hücre içine dolar."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Hipotonikte olur.",
+        "Doğru — su yüksek çözünen derişimine (dışarı) akar.",
+        "İzotonikte olur.",
+        "Zar yarı geçirgendir."
+      ],
+      "solution": "Hipertonik ortamda su dışarı çıkar ve hücre büzülür (crenation).",
+      "trap": "Hipertonik ile hipotonik kavramlarını karıştırmak."
+    },
+    {
+      "id": "ch11_q1",
+      "type": "classic",
+      "topic": "Ch 11: Termokimya",
+      "tags": [
+        "Ch 11",
+        "Birinci Yasa",
+        "P-V İşi"
+      ],
+      "difficulty": "orta",
+      "prompt": "Bir gaz $450\\text{ J}$ ısı soğururken $2.00\\text{ atm}$ dış basınca karşı $1.50\\text{ L}$'den $4.00\\text{ L}$'ye genişliyor. $w$ ve $\\Delta E$ değerlerini (J) hesaplayın ($1\\text{ L}\\cdot\\text{atm}=101.3\\text{ J}$).",
+      "hint": "$w = -P\\Delta V$ (Joule'e çevir!), $\\Delta E = q + w$.",
+      "solution": "$w = -(2.00)(2.50) = -5.00\\text{ L}\\cdot\\text{atm} = \\mathbf{-506.5\\text{ J}}$.\n$\\Delta E = +450 + (-506.5) = \\mathbf{-56.5\\text{ J}}$ (süreç endotermiktir).",
+      "rubric": [
+        "w = -506.5 J (+5 puan)",
+        "ΔE = -56.5 J (+5 puan)"
+      ],
+      "trap": "$\\text{L}\\cdot\\text{atm}$'yi Joule'e çevirmeyi unutmak!"
+    },
+    {
+      "id": "ch11_q2",
+      "type": "classic",
+      "topic": "Ch 11: Termokimya",
+      "tags": [
+        "Ch 11",
+        "Kahve Bardağı Kalorimetresi"
+      ],
+      "difficulty": "zor",
+      "prompt": "$50.0\\text{ mL}$ $1.00\\text{ M HCl}$ + $50.0\\text{ mL}$ $1.00\\text{ M NaOH}$ karıştırılınca $T$ $22.0^\\circ\\text{C}$'tan $28.8^\\circ\\text{C}$'ye çıkıyor ($m=100\\text{ g}, c=4.184$). 1 mol $\\text{H}_2\\text{O}$ için nötrleşme entalpisi ($\\Delta H$, kJ/mol) nedir?",
+      "hint": "$q_{\\text{rxn}} = -q_{\\text{çöz}}$ ve $n_{\\text{H}_2\\text{O}} = 0.0500\\text{ mol}$.",
+      "solution": "$q_{\\text{çöz}} = (100)(4.184)(6.8) = +2845\\text{ J} = +2.845\\text{ kJ} \\implies q_{\\text{rxn}} = -2.845\\text{ kJ}$.\n$\\Delta H = -2.845 / 0.0500 = \\mathbf{-56.9\\text{ kJ/mol}}$.",
+      "rubric": [
+        "q_rxn = -2.845 kJ (+5 puan)",
+        "ΔH = -56.9 kJ/mol (+5 puan)"
+      ],
+      "trap": "Eksi işaretini unutmak veya $m=50\\text{ g}$ almak!"
+    },
+    {
+      "id": "ch11_q3",
+      "type": "classic",
+      "topic": "Ch 11: Termokimya",
+      "tags": [
+        "Ch 11",
+        "Bomba Kalorimetresi"
+      ],
+      "difficulty": "orta",
+      "prompt": "$C_{\\text{kal}} = 10.17\\text{ kJ}/^\\circ\\text{C}$ olan bomba kalorimetresinde $0.850\\text{ g}$ benzoik asit ($122.12\\text{ g/mol}$) yakılınca $\\Delta T = +2.21^\\circ\\text{C}$ oluyor. Molar $\\Delta E_{\\text{yanma}}$ nedir? Neden $\\Delta H$ değil $\\Delta E$ ölçülür?",
+      "hint": "$q_{\\text{rxn}} = -C_{\\text{kal}}\\Delta T$; sabit hacimde $w=0$.",
+      "solution": "$q_{\\text{rxn}} = -(10.17)(2.21) = -22.48\\text{ kJ}$; $n = 6.960 \\times 10^{-3}\\text{ mol} \\implies \\Delta E = \\mathbf{-3230\\text{ kJ/mol}}$. Sabit hacimde $\\Delta V = 0 \\implies w = 0 \\implies q_v = \\Delta E$.",
+      "rubric": [
+        "-3230 kJ/mol (+8 puan)",
+        "Sabit hacim -> w=0 açıklaması (+2 puan)"
+      ],
+      "trap": "$C_{\\text{kal}}$ değerini bir de kütleyle çarpmak!"
+    },
+    {
+      "id": "ch11_q4",
+      "type": "classic",
+      "topic": "Ch 11: Termokimya",
+      "tags": [
+        "Ch 11",
+        "Hess Yasası"
+      ],
+      "difficulty": "zor",
+      "prompt": "Hess Yasasıyla $2\\text{C}(k) + \\text{H}_2(g) \\rightarrow \\text{C}_2\\text{H}_2(g)$ için $\\Delta H^\\circ$ bulun:\n(1) $\\text{C}_2\\text{H}_2 + \\frac{5}{2}\\text{O}_2 \\rightarrow 2\\text{CO}_2 + \\text{H}_2\\text{O} \\quad (-1299.6\\text{ kJ})$\n(2) $\\text{C} + \\text{O}_2 \\rightarrow \\text{CO}_2 \\quad (-393.5\\text{ kJ})$\n(3) $\\text{H}_2 + \\frac{1}{2}\\text{O}_2 \\rightarrow \\text{H}_2\\text{O} \\quad (-285.8\\text{ kJ})$",
+      "hint": "(1)'i ters çevir, (2)'yi 2 ile çarp, (3) aynen.",
+      "solution": "$\\Delta H^\\circ = (+1299.6) + 2(-393.5) + (-285.8) = \\mathbf{+226.8\\text{ kJ}}$.",
+      "rubric": [
+        "Doğru manipülasyon (+6 puan)",
+        "+226.8 kJ (+4 puan)"
+      ],
+      "trap": "Ters çevirirken işareti değiştirmemek."
+    },
+    {
+      "id": "ch11_q5",
+      "type": "classic",
+      "topic": "Ch 11: Termokimya",
+      "tags": [
+        "Ch 11",
+        "Oluşum Entalpisi"
+      ],
+      "difficulty": "orta",
+      "prompt": "$\\text{C}_3\\text{H}_8(g) + 5\\text{O}_2(g) \\rightarrow 3\\text{CO}_2(g) + 4\\text{H}_2\\text{O}(l)$ için $\\Delta H^\\circ_{\\text{rxn}}$ hesaplayın ($\\Delta H^\\circ_f$: $\\text{C}_3\\text{H}_8=-103.85, \\text{CO}_2=-393.5, \\text{H}_2\\text{O}(l)=-285.8\\text{ kJ/mol}$).",
+      "hint": "$\\text{O}_2(g)$ için $\\Delta H^\\circ_f = 0$; Ürünler $-$ Girenler.",
+      "solution": "$[3(-393.5) + 4(-285.8)] - [-103.85 + 0] = -2323.7 + 103.85 = \\mathbf{-2219.9\\text{ kJ}}$.",
+      "rubric": [
+        "Ürünler - Girenler ve O₂=0 (+6 puan)",
+        "-2219.9 kJ (+4 puan)"
+      ],
+      "trap": "$-(-103.85)$ işaretini yanlış yapmak!"
+    },
+    {
+      "id": "ch11_q6",
+      "type": "mcq",
+      "topic": "Ch 11: Termokimya",
+      "tags": [
+        "Ch 11",
+        "Hal Fonksiyonu"
+      ],
+      "difficulty": "temel",
+      "prompt": "Hangileri **hal fonksiyonu (state function)** DEĞİLDİR?",
+      "options": [
+        "$E$ ve $H$",
+        "$q$ ve $w$",
+        "$T$ ve $V$",
+        "$P$ ve $H$"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Hal fonksiyonu.",
+        "Doğru — ısı ($q$) ve iş ($w$) yola bağlıdır.",
+        "Hal fonksiyonu.",
+        "Hal fonksiyonu."
+      ],
+      "solution": "$q$ ve $w$ yola bağlıdır; toplamları $\\Delta E = q+w$ hal fonksiyonudur.",
+      "trap": "$\\Delta H = q_p$ yüzünden $q$'yu hal fonksiyonu sanmak."
+    },
+    {
+      "id": "ch11_q7",
+      "type": "classic",
+      "topic": "Ch 11: Termokimya",
+      "tags": [
+        "Ch 11",
+        "Özgül Isı"
+      ],
+      "difficulty": "orta",
+      "prompt": "$95.0^\\circ\\text{C}$'taki $50.0\\text{ g}$ metal, $20.0^\\circ\\text{C}$'taki $100.0\\text{ g}$ suya atılıyor; son sıcaklık $23.2^\\circ\\text{C}$ oluyor. Metalin özgül ısısı ($c_{\\text{metal}}$) nedir?",
+      "hint": "$q_{\\text{metal}} = -q_{\\text{su}}$; $\\Delta T_{\\text{metal}} = 23.2 - 95.0 = -71.8^\\circ\\text{C}$.",
+      "solution": "$q_{\\text{su}} = (100)(4.184)(3.2) = 1338.9\\text{ J} \\implies c_{\\text{metal}} = \\frac{-1338.9}{(50.0)(-71.8)} = \\mathbf{0.373\\text{ J/g}\\cdot^\\circ\\text{C}}$.",
+      "rubric": [
+        "q_su = 1338.9 J (+4 puan)",
+        "c_metal = 0.373 J/g·°C (+6 puan)"
+      ],
+      "trap": "$\\Delta T_{\\text{metal}}$ için $95-20$ kullanmak!"
+    },
+    {
+      "id": "ch11_q8",
+      "type": "mcq",
+      "topic": "Ch 11: Termokimya",
+      "tags": [
+        "Ch 11",
+        "Oluşum Entalpisi"
+      ],
+      "difficulty": "orta",
+      "prompt": "Hangi tepkimenin $\\Delta H^\\circ_{\\text{rxn}}$ değeri doğrudan ürünün **$\\Delta H^\\circ_f$** değerine eşittir?",
+      "options": [
+        "$2\\text{H}_2(g) + \\text{O}_2(g) \\rightarrow 2\\text{H}_2\\text{O}(l)$",
+        "$\\text{C}(\\text{elmas}) + \\text{O}_2(g) \\rightarrow \\text{CO}_2(g)$",
+        "$\\frac{1}{2}\\text{N}_2(g) + \\frac{3}{2}\\text{H}_2(g) \\rightarrow \\text{NH}_3(g)$",
+        "$\\text{CO}(g) + \\frac{1}{2}\\text{O}_2(g) \\rightarrow \\text{CO}_2(g)$"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "2 mol ürün oluşuyor.",
+        "C'nin standart hali grafittir.",
+        "Doğru — 1 mol ürün, standart elementlerden.",
+        "CO element değildir."
+      ],
+      "solution": "1 mol bileşik, elementlerinin en kararlı standart hallerinden oluşmalıdır.",
+      "trap": "2 mol ürün veya elmas tuzağına düşmek."
+    },
+    {
+      "id": "ch11_q9",
+      "type": "classic",
+      "topic": "Ch 11: Termokimya",
+      "tags": [
+        "Ch 11",
+        "Termokimyasal Stokiyometri"
+      ],
+      "difficulty": "temel",
+      "prompt": "$2\\text{H}_2(g) + \\text{O}_2(g) \\rightarrow 2\\text{H}_2\\text{O}(l) \\quad (\\Delta H = -571.6\\text{ kJ})$ tepkimesinde $10.0\\text{ g } \\text{H}_2$ ($2.016\\text{ g/mol}$) yakılınca kaç kJ ısı açığa çıkar?",
+      "hint": "$-571.6\\text{ kJ}$ değeri **2 mol $\\text{H}_2$** içindir!",
+      "solution": "$n_{\\text{H}_2} = 4.960\\text{ mol} \\implies q = 4.960 \\times (-571.6 / 2) = \\mathbf{-1418\\text{ kJ}}$.",
+      "rubric": [
+        "4.960 mol H₂ (+3 puan)",
+        "2 katsayısına bölerek -1418 kJ (+7 puan)"
+      ],
+      "trap": "2 katsayısına bölmeyi unutmak!"
+    },
+    {
+      "id": "ch12_q1",
+      "type": "classic",
+      "topic": "Ch 12: Elektrokimya",
+      "tags": [
+        "Ch 12",
+        "Redoks",
+        "Bazik Ortam"
+      ],
+      "difficulty": "zor",
+      "prompt": "Yarı-tepkime yöntemiyle **bazik ortamda** denkleştirin:\n$$\\text{MnO}_4^-(aq) + \\text{I}^-(aq) \\rightarrow \\text{MnO}_2(s) + \\text{I}_2(s)$$",
+      "hint": "Önce asidik ortamda denkleştir, sonra iki tarafa $\\text{H}^+$ sayısı kadar $\\text{OH}^-$ ekle.",
+      "solution": "$$2\\text{MnO}_4^-(aq) + 6\\text{I}^-(aq) + 4\\text{H}_2\\text{O}(l) \\rightarrow 2\\text{MnO}_2(s) + 3\\text{I}_2(s) + 8\\text{OH}^-(aq)$$\n(Yük kontrolü: Sol $= -8$, Sağ $= -8$.)",
+      "rubric": [
+        "Yarı tepkimeler (3e⁻, 2e⁻) (+4 puan)",
+        "Bazik ortam dönüşümü ve yük denkliği (+6 puan)"
+      ],
+      "trap": "Son adımda toplam yük denkliğini kontrol etmemek!"
+    },
+    {
+      "id": "ch12_q2",
+      "type": "classic",
+      "topic": "Ch 12: Elektrokimya",
+      "tags": [
+        "Ch 12",
+        "Galvanik Pil",
+        "Tuz Köprüsü"
+      ],
+      "difficulty": "orta",
+      "prompt": "Şekildeki pil için $E^\\circ(\\text{Cu}^{2+}/\\text{Cu})=+0.34\\text{ V}$, $E^\\circ(\\text{Zn}^{2+}/\\text{Zn})=-0.76\\text{ V}$.\na) Anot, katot, $E^\\circ_{\\text{cell}}$ ve pil şemasını yazın.\nb) Hangi elektrot aşınır; $\\text{K}^+$ ve $\\text{NO}_3^-$ hangi kaplara göç eder?",
+      "visualSvg": "<svg viewBox=\"0 0 460 235\" width=\"440\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\">\n  <rect width=\"460\" height=\"235\" fill=\"#ffffff\" rx=\"8\"/>\n  <rect x=\"45\" y=\"105\" width=\"120\" height=\"105\" fill=\"#e0f2fe\" stroke=\"#0f172a\" stroke-width=\"2\" rx=\"4\"/>\n  <rect x=\"75\" y=\"70\" width=\"22\" height=\"115\" fill=\"#94a3b8\" stroke=\"#334155\" stroke-width=\"1.5\"/>\n  <text x=\"86\" y=\"64\" text-anchor=\"middle\" font-weight=\"bold\">Zn(k)</text>\n  <text x=\"105\" y=\"226\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#1e3a8a\">1.0 M Zn(NO₃)₂</text>\n  <rect x=\"295\" y=\"105\" width=\"120\" height=\"105\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"2\" rx=\"4\"/>\n  <rect x=\"363\" y=\"70\" width=\"22\" height=\"115\" fill=\"#d97706\" stroke=\"#78350f\" stroke-width=\"1.5\"/>\n  <text x=\"374\" y=\"64\" text-anchor=\"middle\" font-weight=\"bold\">Cu(k)</text>\n  <text x=\"355\" y=\"226\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#1e3a8a\">1.0 M Cu(NO₃)₂</text>\n  <path d=\"M140 145 L140 85 Q140 70 155 70 L305 70 Q320 70 320 85 L320 145\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"16\"/>\n  <path d=\"M140 145 L140 85 Q140 70 155 70 L305 70 Q320 70 320 85 L320 145\" fill=\"none\" stroke=\"#fef3c7\" stroke-width=\"12\"/>\n  <text x=\"230\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#92400e\">Tuz Köprüsü (KNO₃)</text>\n  <polyline points=\"86,70 86,28 205,28\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/>\n  <polyline points=\"255,28 374,28 374,70\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/>\n  <circle cx=\"230\" cy=\"28\" r=\"22\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"2\"/>\n  <text x=\"230\" y=\"33\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"13\">V</text>\n  <text x=\"148\" y=\"21\" text-anchor=\"middle\" fill=\"#dc2626\" font-weight=\"bold\">e⁻ akışı →</text>\n</svg>",
+      "visualCaption": "Zn / Cu Standart Galvanik Pili",
+      "hint": "Anyonlar anoda, katyonlar katoda!",
+      "solution": "**a)** Anot=Zn, Katot=Cu; $E^\\circ_{\\text{cell}} = 0.34 - (-0.76) = \\mathbf{+1.10\\text{ V}}$; $\\text{Zn}|\\text{Zn}^{2+}(1\\text{ M})\\parallel\\text{Cu}^{2+}(1\\text{ M})|\\text{Cu}$.\n**b)** Zn aşınır; $\\text{NO}_3^-$ anoda (Zn), $\\text{K}^+$ katoda (Cu) göç eder.",
+      "rubric": [
+        "Anot/Katot ve +1.10 V (+4 puan)",
+        "Pil şeması (+2 puan)",
+        "Kütle ve iyon göçü (+4 puan)"
+      ],
+      "trap": "$E^\\circ$ değerini elektron katsayısıyla çarpmak!"
+    },
+    {
+      "id": "ch12_q3",
+      "type": "classic",
+      "topic": "Ch 12: Elektrokimya",
+      "tags": [
+        "Ch 12",
+        "Nernst Denklemi"
+      ],
+      "difficulty": "zor",
+      "prompt": "$25^\\circ\\text{C}$'ta $\\text{Zn}(s) + \\text{Cu}^{2+}(aq) \\rightarrow \\text{Zn}^{2+}(aq) + \\text{Cu}(s)$ ($E^\\circ=+1.10\\text{ V}$) pilinde $[\\text{Zn}^{2+}]=0.050\\text{ M}$ ve $[\\text{Cu}^{2+}]=2.0\\text{ M}$ ise $E_{\\text{cell}}$ nedir?",
+      "hint": "$E = 1.10 - \\frac{0.0592}{2}\\log\\frac{0.050}{2.0}$.",
+      "solution": "$Q = 0.025$, $\\log(0.025) = -1.602 \\implies E = 1.10 - (0.0296)(-1.602) = \\mathbf{+1.15\\text{ V}}$.",
+      "rubric": [
+        "Q = 0.025 ve n = 2 (+4 puan)",
+        "+1.15 V (+6 puan)"
+      ],
+      "trap": "Eksi-eksi işaretini karıştırıp $1.05\\text{ V}$ bulmak."
+    },
+    {
+      "id": "ch12_q4",
+      "type": "classic",
+      "topic": "Ch 12: Elektrokimya",
+      "tags": [
+        "Ch 12",
+        "Serbest Enerji",
+        "Denge Sabiti K"
+      ],
+      "difficulty": "zor",
+      "prompt": "$25^\\circ\\text{C}$'ta $E^\\circ_{\\text{cell}}=+1.10\\text{ V}$ ve $n=2$ olan pil için $\\Delta G^\\circ$ (kJ/mol) ve denge sabitini ($K$) hesaplayın.",
+      "hint": "$\\Delta G^\\circ = -nFE^\\circ$, $\\log K = \\frac{nE^\\circ}{0.0592}$.",
+      "solution": "- $\\Delta G^\\circ = -(2)(96485)(1.10)/1000 = \\mathbf{-212\\text{ kJ/mol}}$.\n- $\\log K = 2.20 / 0.0592 = 37.16 \\implies K = \\mathbf{1.4 \\times 10^{37}}$.",
+      "rubric": [
+        "ΔG° = -212 kJ/mol (+5 puan)",
+        "K = 1.4 × 10³⁷ (+5 puan)"
+      ],
+      "trap": "$\\log_{10} K$ ile $\\ln K$'yı karıştırmak!"
+    },
+    {
+      "id": "ch12_q5",
+      "type": "classic",
+      "topic": "Ch 12: Elektrokimya",
+      "tags": [
+        "Ch 12",
+        "Elektroliz",
+        "Faraday"
+      ],
+      "difficulty": "orta",
+      "prompt": "$10.0\\text{ A}$ akım $30.0\\text{ dakika}$ geçirilerek $\\text{Al}^{3+} + 3e^- \\rightarrow \\text{Al}(s)$ indirgenmesi yapılıyor. Kaç gram Al ($26.98\\text{ g/mol}$) birikir?",
+      "hint": "$t = 1800\\text{ s}$, $Q = It$, $n_{\\text{Al}} = n_{e^-}/3$.",
+      "solution": "$Q = 18000\\text{ C} \\implies n_{e^-} = 0.1866\\text{ mol} \\implies n_{\\text{Al}} = 0.06219\\text{ mol} \\implies m = \\mathbf{1.68\\text{ g}}$.",
+      "rubric": [
+        "18000 C ve 0.1866 mol e⁻ (+5 puan)",
+        "3'e bölerek 1.68 g Al (+5 puan)"
+      ],
+      "trap": "Dakikayı saniyeye çevirmemek veya $3e^-$'ye bölmemek."
+    },
+    {
+      "id": "ch12_q6",
+      "type": "mcq",
+      "topic": "Ch 12: Elektrokimya",
+      "tags": [
+        "Ch 12",
+        "Yükseltgen/İndirgen"
+      ],
+      "difficulty": "orta",
+      "prompt": "$E^\\circ(\\text{F}_2/\\text{F}^-)=+2.87\\text{ V}$, $E^\\circ(\\text{Cu}^{2+}/\\text{Cu})=+0.34\\text{ V}$, $E^\\circ(\\text{Li}^+/\\text{Li})=-3.05\\text{ V}$. En güçlü yükseltgen ve en güçlü indirgen hangileridir?",
+      "options": [
+        "Yükseltgen: $\\text{F}_2$, İndirgen: $\\text{Li}$",
+        "Yükseltgen: $\\text{F}^-$, İndirgen: $\\text{Li}^+$",
+        "Yükseltgen: $\\text{Li}$, İndirgen: $\\text{F}_2$",
+        "Yükseltgen: $\\text{Li}^+$, İndirgen: $\\text{F}^-$"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Doğru — en pozitif sol taraf yükseltgen ($\\text{F}_2$), en negatif sağ taraf indirgen ($\\text{Li}$).",
+        "Ters türler.",
+        "Ters roller.",
+        "Ters."
+      ],
+      "solution": "En güçlü yükseltgen $\\text{F}_2$, en güçlü indirgen metalik $\\text{Li}$'dir.",
+      "trap": "$\\text{Li}$ yerine $\\text{Li}^+$ seçmek!"
+    },
+    {
+      "id": "ch12_q7",
+      "type": "classic",
+      "topic": "Ch 12: Elektrokimya",
+      "tags": [
+        "Ch 12",
+        "Derişim Pili"
+      ],
+      "difficulty": "zor",
+      "prompt": "Sol kapta $0.010\\text{ M } \\text{AgNO}_3$, sağ kapta $1.0\\text{ M } \\text{AgNO}_3$ ve her iki tarafta $\\text{Ag}$ elektrot bulunan derişim pilinde ($25^\\circ\\text{C}$): $E^\\circ_{\\text{cell}}$, anot/katot ve $E_{\\text{cell}}$ nedir?",
+      "hint": "Seyreltik kap = anot, derişik kap = katot; $n=1$.",
+      "solution": "$E^\\circ = 0\\text{ V}$. Sol (seyreltik) = Anot, Sağ (derişik) = Katot.\n$E = 0 - 0.0592\\log(0.010/1.0) = \\mathbf{+0.118\\text{ V}}$.",
+      "rubric": [
+        "E°=0 ve seyreltik=anot (+6 puan)",
+        "+0.118 V (+4 puan)"
+      ],
+      "trap": "$E^\\circ=0$ olduğu için pil çalışmaz sanmak."
+    },
+    {
+      "id": "ch12_q8",
+      "type": "classic",
+      "topic": "Ch 12: Elektrokimya",
+      "tags": [
+        "Ch 12",
+        "Redoks",
+        "Asidik Ortam"
+      ],
+      "difficulty": "orta",
+      "prompt": "**Asidik ortamda** denkleştirin: $\\text{Cr}_2\\text{O}_7^{2-} + \\text{Fe}^{2+} \\rightarrow \\text{Cr}^{3+} + \\text{Fe}^{3+}$.",
+      "hint": "Dikromatta 2 Cr var -> toplam $6e^-$!",
+      "solution": "$$\\text{Cr}_2\\text{O}_7^{2-} + 6\\text{Fe}^{2+} + 14\\text{H}^+ \\rightarrow 2\\text{Cr}^{3+} + 6\\text{Fe}^{3+} + 7\\text{H}_2\\text{O}$$",
+      "rubric": [
+        "6e⁻, 14H⁺, 7H₂O (+6 puan)",
+        "Toplam denklem ve +24=+24 yük denkliği (+4 puan)"
+      ],
+      "trap": "2 Cr atomunu unutup $3e^-$ yazmak!"
+    },
+    {
+      "id": "ch12_q9",
+      "type": "mcq",
+      "topic": "Ch 12: Elektrokimya",
+      "tags": [
+        "Ch 12",
+        "İstemlilik"
+      ],
+      "difficulty": "temel",
+      "prompt": "Standart koşullarda **istemli** bir redoks tepkimesi için doğru kombinasyon hangisidir?",
+      "options": [
+        "$E^\\circ > 0, \\Delta G^\\circ < 0, K > 1$",
+        "$E^\\circ < 0, \\Delta G^\\circ < 0, K > 1$",
+        "$E^\\circ > 0, \\Delta G^\\circ > 0, K < 1$",
+        "$E^\\circ = 0, \\Delta G^\\circ < 0, K = 1$"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Doğru — $\\Delta G^\\circ = -nFE^\\circ = -RT\\ln K$.",
+        "Zıt işaretli olmalı.",
+        "Zıt işaretli olmalı.",
+        "$E^\\circ=0$ dengedir."
+      ],
+      "solution": "İstemli pilde $E^\\circ > 0$, $\\Delta G^\\circ < 0$, $K > 1$.",
+      "trap": "$E^\\circ$ ve $\\Delta G^\\circ$'ı aynı işaretli sanmak."
+    },
+    {
+      "id": "lab_exp1_q1",
+      "type": "classic",
+      "topic": "Lab: Deney 1–4 (Temel & Fiziksel)",
+      "tags": [
+        "Lab",
+        "Deney 1",
+        "Alev Testi",
+        "Güvenlik"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Deney 1 — Alev Testi & Periyodik Özellikler]**\na) Alev testinde platin telin her yeni metal tuzundan önce neden derişik $\\text{HCl}$'ye batırılıp alevde yakılarak temizlendiğini açıklayın.\nb) Metal tuzları alevde ısıtıldığında neden her element kendine özgü renkte ışık yayar? Temel hal (ground state) ve uyarılmış hal (excited state) kavramlarıyla açıklayın.",
+      "hint": "Derişik $\\text{HCl}$ önceki tuz kalıntılarını uçucu klorürlere çevirir; alevdeki renk ise elektronların yüksek enerji düzeyinden temel hale inerken yaydığı fotonlardır.",
+      "solution": "**a) Platin telin $\\text{HCl}$ ile temizlenmesi:** Önceki deneyden kalan metal kalıntıları (özellikle çok baskın sarı renk veren $\\text{Na}^+$) yeni örneğin rengini maskeler. Derişik $\\text{HCl}$, kalıntıları yüksek sıcaklıkta kolayca buharlaşan metal klorürlere dönüştürür; alevde yakıldığında tel tamamen temizlenir (alev renksizleşene kadar tekrarlanır).\n\n**b) Özgün alev renkleri:** Alevden ısı alan atomun değerlik elektronları **temel halden (ground state)** kararsız **uyarılmış hale (excited state)** çıkar. Elektronlar çok kısa sürede ($\\sim 10^{-8}\\text{ s}$) tekrar düşük enerji düzeyine inerken aradaki enerji farkına eşit ($\\Delta E = hc/\\lambda$) foton yayınlar. Her elementin enerji düzeyleri farklı olduğundan yayılan dalga boyu (renk) elemente özgüdür.",
+      "rubric": [
+        "Önceki metal/sodyum kontaminasyonunu uçucu klorürlere çevirerek giderme (+4 puan)",
+        "Temel hal -> uyarılmış hal -> dönüşte foton emisyonu mekanizması (+4 puan)",
+        "Enerji düzeylerinin elemente özgü olması (+2 puan)"
+      ],
+      "trap": "Alev renginin elektronların enerji *soğururken* oluştuğunu yazmak yanlıştır; görünen ışık, elektron **düşük enerji düzeyine geri inerken (emisyon)** yayılır!"
+    },
+    {
+      "id": "lab_exp2_q1",
+      "type": "classic",
+      "topic": "Lab: Deney 1–4 (Temel & Fiziksel)",
+      "tags": [
+        "Lab",
+        "Deney 2",
+        "İletkenlik",
+        "İyonik Bağ"
+      ],
+      "difficulty": "temel",
+      "prompt": "**[Deney 2 — İyonik Bağ ve İletkenlik]**\nKatı $\\text{NaCl}$ elektriği neden iletmezken erimiş $\\text{NaCl}$ ve sulu $\\text{NaCl}$ çözeltisi elektriği güçlü biçimde iletir? Ayrıca aynı molar derişimde $\\text{BaCl}_2(aq)$, $\\text{NaCl}(aq)$ ve şeker çözeltisinin iletkenliklerini büyükten küçüğe sıralayın.",
+      "hint": "Elektrik iletimi için **serbest hareket edebilen yüklü tanecikler** (iyonlar) gerekir. $\\text{BaCl}_2$ 3 iyon, $\\text{NaCl}$ 2 iyon, şeker 0 iyon verir.",
+      "solution": "- **Katı $\\text{NaCl}$:** $\\text{Na}^+$ ve $\\text{Cl}^-$ iyonları güçlü elektrostatik kuvvetlerle kristal örgüde sabitlenmiştir; serbest hareket edemedikleri için akım taşıyamazlar.\n- **Erimiş / Sulu $\\text{NaCl}$:** Örgü bozulur ve iyonlar serbestçe hareket eder (elektrik alanında katyonlar katoda, anyonlar anoda göçer).\n- **İletkenlik sırası:** $\\text{BaCl}_2(aq)$ (3 iyon + $\\text{Ba}^{2+}$ yüksek yük) $>$ $\\text{NaCl}(aq)$ (2 iyon) $\\gg$ Şeker çözeltisi (moleküler, iyonlaşmaz = elektrolit değil).",
+      "rubric": [
+        "Katıda sabit iyonlar vs sulu/erimiş halde serbest iyonlar (+5 puan)",
+        "Doğru sıralama: BaCl₂ > NaCl >> Şeker (+5 puan)"
+      ],
+      "trap": "Sulu çözeltilerde elektriği serbest *elektronların* taşıdığını yazmak yanlıştır — metallerde elektronlar, elektrolit çözeltilerinde **iyonlar** taşır!"
+    },
+    {
+      "id": "lab_exp3_q1",
+      "type": "classic",
+      "topic": "Lab: Deney 1–4 (Temel & Fiziksel)",
+      "tags": [
+        "Lab",
+        "Deney 3",
+        "Kristallendirme",
+        "Vize/Final Klasiği"
+      ],
+      "difficulty": "zor",
+      "prompt": "**[Deney 3 — Kristallendirme (Sınav Klasiği!)]**\na) **Yavaş kristallendirme (slow crystallisation)** ile **hızlı kristallendirme (fast crystallisation)** arasındaki temel farkları kristal boyutu ve **saflık** açısından karşılaştırın.\nb) Benzoik asit kristallendirme deneyinde neden **aktif karbon (activated carbon)** eklenir ve neden çözelti **sıcakken süzülür (hot filtration)**?",
+      "hint": "Hızlı soğutmada moleküller düzgün dizilmeye vakit bulamaz, küçük kristaller oluşur ve safsızlıklar kristal içine hapsolur! Soğumadan süzmezsen benzoik asit süzgeç kağıdında çöker.",
+      "solution": "**a) Yavaş vs. Hızlı Kristallendirme:**\n- **Yavaş kristallendirme (oda sıcaklığında kendi haline soğuma):** Moleküller kristal örgüsüne düzenli yerleşmek için yeterli zamana sahiptir. Sonuçta **büyük, düzgün geometrili ve YÜKSEK SAFLIKTA** kristaller oluşur (yabancı/safsızlık tanecikleri dışlanır).\n- **Hızlı kristallendirme (buz banyosu / ani soğutma):** Çok sayıda çekirdeklenme aynı anda gerçekleşir; **küçük, düzensiz ve DAHA DÜŞÜK SAFLIKTA** kristaller oluşur çünkü safsızlıklar hızla büyüyen kristal örgüsünün içine hapsolur (oklüzyon/adsorpsiyon).\n\n**b) Aktif karbon ve sıcak süzme:**\n- **Aktif karbon:** Geniş gözenekli yüzeyi sayesinde çözeltideki **renkli safsızlıkları adsorbe ederek** uzaklaştırır.\n- **Sıcak süzme:** Aktif karbonu ve çözünmeyen katı kirleticileri ayırırken, sıcaklığı düşürüp **istenilen benzoik asidin süzgeç kağıdında erken kristallenmesini (ürün kaybını) önlemek** için çözelti sıcakken süzülür.",
+      "rubric": [
+        "Yavaş kristallendirme: büyük, düzgün, yüksek saflık (+3 puan)",
+        "Hızlı kristallendirme: küçük, düzensiz, safsızlık hapsi / düşük saflık (+3 puan)",
+        "Aktif karbonun renkli safsızlıkları adsorbe etmesi (+2 puan)",
+        "Sıcak süzmenin erken kristallenme/ürün kaybını önlemesi (+2 puan)"
+      ],
+      "trap": "Hızlı soğutmanın 'daha iyi/daha hızlı saf kristal' verdiğini sanmak en klasik lab sınavı hatasıdır — hızlı soğutma verimi biraz artırsa da **saflığı bozar**!"
+    },
+    {
+      "id": "lab_exp3_q2",
+      "type": "classic",
+      "topic": "Lab: Deney 1–4 (Temel & Fiziksel)",
+      "tags": [
+        "Lab",
+        "Deney 3",
+        "Graham Difüzyon",
+        "Süblimleşme"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Deney 3 — Gaz Difüzyonu & Süblimleşme]**\na) $100\\text{ cm}$ uzunluğundaki cam borunun bir ucundan $\\text{NH}_3(g)$ ($M = 17.0\\text{ g/mol}$), diğer ucundan $\\text{HCl}(g)$ ($M = 36.5\\text{ g/mol}$) aynı anda bırakılıyor. Beyaz $\\text{NH}_4\\text{Cl}(s)$ halkası $\\text{HCl}$ ucundan kaç cm uzakta oluşur?\nb) **Süblimleşme (sublimation)** nedir? Deney 3'te naftalin veya iyot neden bu yöntemle saflaştırılabilir?",
+      "hint": "Aynı sürede alınan yollar hızlarla orantılıdır: $\\frac{x_{\\text{NH}_3}}{x_{\\text{HCl}}} = \\sqrt{\\frac{36.5}{17.0}}$ ve $x_{\\text{NH}_3} + x_{\\text{HCl}} = 100\\text{ cm}$.",
+      "solution": "**a) Graham difüzyon yolu:**\n$$\\frac{x_{\\text{NH}_3}}{x_{\\text{HCl}}} = \\sqrt{\\frac{M_{\\text{HCl}}}{M_{\\text{NH}_3}}} = \\sqrt{\\frac{36.5}{17.0}} = 1.465$$\n$x_{\\text{NH}_3} = 1.465 x_{\\text{HCl}}$ ve $x_{\\text{NH}_3} + x_{\\text{HCl}} = 100\\text{ cm}$:\n$$2.465 x_{\\text{HCl}} = 100 \\implies x_{\\text{HCl}} = \\mathbf{40.6\\text{ cm}}$$\n(Halka ağır olan $\\text{HCl}$ ucuna daha yakın, $\\text{HCl}$'den $40.6\\text{ cm}$ uzakta oluşur.)\n\n**b) Süblimleşme:** Bir katının sıvı faza geçmeden doğrudan gaz fazına geçmesidir. Naftalin/iyot gibi yüksek buhar basınçlı (zayıf IMF'li) katılar ısıtılınca doğrudan buharlaşır ve soğuk yüzeyde (saat camı/buz) saf kristal olarak tekrar katılaşır; uçucu olmayan safsızlıklar geride kalır.",
+      "rubric": [
+        "Yol oranını 1.465 bulma (+3 puan)",
+        "HCl ucundan 40.6 cm hesabı (+4 puan)",
+        "Süblimleşme tanımı ve saflaştırma mantığı (+3 puan)"
+      ],
+      "trap": "Halkanın hafif gaz ($\\text{NH}_3$) tarafına daha yakın oluştuğunu sanmak — hafif gaz hızlı gider, bu yüzden halka **ağır gaz ($\text{HCl}$) ucuna yakın** oluşur!"
+    },
+    {
+      "id": "lab_exp4_q1",
+      "type": "classic",
+      "topic": "Lab: Deney 1–4 (Temel & Fiziksel)",
+      "tags": [
+        "Lab",
+        "Deney 4",
+        "Çözelti Hazırlama",
+        "Normalite",
+        "ppm"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Deney 4 — Çözelti Hazırlama]**\na) $100\\text{ mL}$ $1000\\text{ ppm}$ $\\text{NaCl}$ stok çözeltisi hazırlamak için kaç mg (veya g) $\\text{NaCl}$ tartılmalıdır? Bu stok çözeltiden $50\\text{ mL}$ alınıp $250\\text{ mL}$'ye seyreltilirse son derişim kaç ppm olur?\nb) $0.20\\text{ M}$ $\\text{H}_2\\text{SO}_4$ ve $0.20\\text{ M}$ $\\text{H}_3\\text{PO}_4$ çözeltilerinin **Normalite ($N$)** değerlerini hesaplayın (tam nötrleşme varsayımıyla).",
+      "hint": "Seyreltik sulu çözeltide $1\\text{ ppm} \\approx 1\\text{ mg/L}$. Normalite: $N = M \\times z$ ($z$: tesir değerliği / eşdeğer sayısı).",
+      "solution": "**a) ppm hazırlama ve seyreltme:**\n- $1000\\text{ ppm} = 1000\\text{ mg/L} = 1.00\\text{ g/L}$.\n- $100\\text{ mL} = 0.100\\text{ L}$ için gereken $\\text{NaCl} = 1000\\text{ mg/L} \\times 0.100\\text{ L} = \\mathbf{100\\text{ mg} = 0.100\\text{ g}}$.\n- Seyreltme ($C_1 V_1 = C_2 V_2$): $1000 \\times 50 = C_2 \\times 250 \\implies C_2 = \\mathbf{200\\text{ ppm}}$.\n\n**b) Normalite ($N = M \\times z$):**\n- $\\text{H}_2\\text{SO}_4$ ($z = 2$): $N = 0.20 \\times 2 = \\mathbf{0.40\\text{ N}}$.\n- $\\text{H}_3\\text{PO}_4$ ($z = 3$): $N = 0.20 \\times 3 = \\mathbf{0.60\\text{ N}}$.",
+      "rubric": [
+        "100 mg (0.100 g) NaCl (+4 puan)",
+        "200 ppm seyreltme (+3 puan)",
+        "0.40 N ve 0.60 N (+3 puan)"
+      ],
+      "trap": "Balon jojede (volumetric flask) çözelti hazırlarken önce katıyı doğrudan $100\\text{ mL}$ suyun üstüne dökmek yanlıştır — önce az suda çözülüp sonra çizgiye tamamlanır!"
+    },
+    {
+      "id": "lab_exp5_q1",
+      "type": "classic",
+      "topic": "Lab: Deney 5–8 (Denge, Titrasyon, Kalorimetri, Elektroliz)",
+      "tags": [
+        "Lab",
+        "Deney 5",
+        "Kimyasal Denge",
+        "Le Chatelier"
+      ],
+      "difficulty": "zor",
+      "prompt": "**[Deney 5 — Kimyasal Denge (Le Chatelier)]**\nDeneyde incelenen denge tepkimesi şöyledir:\n$$\\text{Fe}^{3+}(aq,\\text{ açık sarı}) + \\text{SCN}^-(aq,\\text{ renksiz}) \\rightleftharpoons \\text{Fe(SCN)}^{2+}(aq,\\text{ kan kırmızısı})$$\nBu denge sistemine ayrı ayrı aşağıdaki işlemler uygulandığında **dengenin hangi yöne kayacağını** ve **renk değişimini** açıklayın:\na) $\\text{KSCN}$ çözeltisi eklenmesi,\nb) $\\text{NH}_4\\text{Cl}$ (veya $\\text{NaOH}$ / $\\text{Na}_2\\text{HPO}_4$) eklenerek ortamdaki serbest $\\text{Fe}^{3+}$ iyonlarının bağlanıp uzaklaştırılması,\nc) Tepkime ekzotermik ise çözeltinin ısıtılması.",
+      "hint": "Le Chatelier: Eklenen madde tüketilecek yöne, uzaklaştırılan madde yeniden üretilecek yöne kayar!",
+      "solution": "**a) $\\text{KSCN}$ eklenmesi:** $[\\text{SCN}^-]$ artar $\\rightarrow$ denge **ürünlere (sağa)** kayar $\\rightarrow$ daha fazla $\\text{Fe(SCN)}^{2+}$ oluşur, çözelti **koyu kan kırmızısına** döner.\n**b) $\\text{NH}_4\\text{Cl}$ ile $\\text{Fe}^{3+}$ uzaklaştırılması:** $[\\text{Fe}^{3+}]$ azalır $\\rightarrow$ denge **girenlere (sola)** kayar $\\rightarrow$ $\\text{Fe(SCN)}^{2+}$ parçalanır, **kırmızı renk açılır / sarıya döner**.\n**c) Ekzotermik tepkimede ısıtma:** Isı ürünlerde gibi düşünülür; sıcaklık artırılınca denge **girenlere (sola)** kayar $\\rightarrow$ **kırmızı renk açılır**.",
+      "rubric": [
+        "KSCN -> sağa, koyu kırmızı (+3 puan)",
+        "NH₄Cl -> Fe³⁺ azalır, sola, renk açılır (+4 puan)",
+        "Isıtma (ekzotermik) -> sola, renk açılır (+3 puan)"
+      ],
+      "trap": "Katalizör veya seyirci iyon ($\text{K}^+$) eklemenin denge yönünü değiştireceğini sanmak yanlıştır."
+    },
+    {
+      "id": "lab_exp6_q1",
+      "type": "classic",
+      "topic": "Lab: Deney 5–8 (Denge, Titrasyon, Kalorimetri, Elektroliz)",
+      "tags": [
+        "Lab",
+        "Deney 6",
+        "Titrasyon",
+        "İndikatör",
+        "Büret"
+      ],
+      "difficulty": "zor",
+      "prompt": "**[Deney 6 — Asit-Baz Titrasyonları & Deneysel Hatalar]**\nAşağıdaki 4 kritik laboratuvar kuralının kimyasal/deneysel gerekçesini kısaca yazın:\na) Neden indikatör (fenolftalein) çözeltiye **en fazla 1–2 damla** eklenir, fazlası eklenmez?\nb) Neden cam bürette $\\text{NaOH}$ gibi **bazik çözeltiler uzun süre bekletilmez**?\nc) Renkli veya bulanık (turbid) çözeltilerde neden indikatör yerine **potansiyometrik titrasyon (pH metre)** tercih edilir?\nd) Titrasyon sırasında büretten damlayan bir $\\text{NaOH}$ damlası erlen duvarında kalıp çözeltiye karışmazsa, hesaplanan asit derişimi gerçek değerden **yüksek mi düşük mü** çıkar?",
+      "hint": "a) İndikatörlerin kendisi de zayıf asit/bazdır! b) Bazlar camı ($\\text{SiO}_2$) aşındırır ve musluğu sıkıştırır. d) Büretten okunan hacim gerçekte tepkimeye girenden büyük olur!",
+      "solution": "**a) İndikatör miktarı:** Asit-baz indikatörlerinin kendisi de **zayıf organik asit veya bazdır**. Fazla eklenirse titrantın (bazın) bir kısmını tüketerek eşdeğerlik noktasında sistematik hataya yol açar.\n**b) Cam bürette baz:** Kuvvetli bazlar ($\text{NaOH}$) camın yapısındaki silikatı aşındırır (korozyon) ve cam musluğun gövdeye kaynamasına (sıkışmasına) yol açar.\n**c) Potansiyometrik titrasyon:** Renkli veya bulanık çözeltilerde indikatörün renk değişimi gözle güvenilir biçimde seçilemez; pH metre (mV/pH grafiği) renk bağımsız ve çok daha hassas dönüm noktası verir.\n**d) Duvarda kalan damla:** Büretten okunan harcanmış $\\text{NaOH}$ hacmi ($V_{\\text{baz}}$) gerçekte asitle tepkimeye girenden **daha büyük** okunur. $M_{\\text{asit}} = \\frac{M_{\\text{baz}} V_{\\text{baz}}}{V_{\\text{asit}}}$ olduğundan hesaplanan asit derişimi gerçek değerden **YÜKSEK** çıkar.",
+      "rubric": [
+        "İndikatörün zayıf asit/baz olup titrant tüketmesi (+2.5 puan)",
+        "Bazın camı aşındırıp musluğu sıkıştırması (+2.5 puan)",
+        "Renkli/bulanık çözeltide potansiyometri avantajı (+2.5 puan)",
+        "Duvarda kalan damla -> V_baz büyük okunur -> M_asit YÜKSEK çıkar (+2.5 puan)"
+      ],
+      "trap": "Duvarda kalan damlada 'asit tam nötrleşmedi, o zaman asit derişimi düşük çıkar' diye ters akıl yürütmek! Formülde paydaki $V_{\\text{baz}}$ gereğinden fazla okunduğu için sonuç **yüksek** çıkar."
+    },
+    {
+      "id": "lab_exp6_q2",
+      "type": "mcq",
+      "topic": "Lab: Deney 5–8 (Denge, Titrasyon, Kalorimetri, Elektroliz)",
+      "tags": [
+        "Lab",
+        "Deney 6",
+        "İndikatör Seçimi"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Deney 6]** Bir asit-baz titrasyonunda uygun indikatör seçimi için temel kural nedir ve fenolftaleinin (renk değişim aralığı pH $8.2\\text{–}10.0$) asidik / bazik ortamdaki renkleri sırasıyla nasıldır?",
+      "options": [
+        "İndikatörün $\\text{p}K_a$ değeri eşdeğerlik noktası pH'ına yakın olmalıdır; fenolftalein asitte **renksiz**, bazda **pembe/kırmızıdır**.",
+        "İndikatörün $\\text{p}K_a$ değeri her zaman 7.0 olmalıdır; fenolftalein asitte pembe, bazda renksizdir.",
+        "İndikatör yalnızca kuvvetli asit yapısında olmalıdır; fenolftalein her ortamda mavidir.",
+        "İndikatörün $\\text{p}K_a$ değeri eşdeğerlik pH'ından en az 4 birim uzak olmalıdır."
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Doğru — indikatörün renk değişim aralığı $\\text{p}K_a \\pm 1$'dir ve eşdeğerlik pH'ını kapsamalıdır; fenolftalein asitte renksiz, bazda pembe/kırmızıdır.",
+        "Zayıf asit-kuvvetli baz titrasyonunda eşdeğerlik pH'ı $>7$'dir; ayrıca fenolftalein renkleri ters verilmiş.",
+        "İndikatörler zayıf organik asit/bazdır.",
+        "Tam tersi, mümkün olduğunca yakın olmalıdır."
+      ],
+      "solution": "İndikatör $\\text{p}K_a \\pm 1$ aralığı eşdeğerlik noktası pH'ını kapsamalıdır. Fenolftalein asidik ortamda renksiz, bazik ortamda (pH $> 8.2$) pembe/kırmızı olur.",
+      "trap": "Fenolftaleinin asitte kırmızı, bazda renksiz olduğunu turnusolle karıştırmak!"
+    },
+    {
+      "id": "lab_exp7_q1",
+      "type": "classic",
+      "topic": "Lab: Deney 5–8 (Denge, Titrasyon, Kalorimetri, Elektroliz)",
+      "tags": [
+        "Lab",
+        "Deney 7",
+        "Kalorimetri",
+        "Nötrleşme Entalpisi"
+      ],
+      "difficulty": "zor",
+      "prompt": "**[Deney 7 — Kalorimetre ile Nötrleşme Isısı (Lab Kitabı Soru 5!)]**\na) Deney 7'de $25\\text{ mL}$ $1\\text{ M NaOH}$ + $50\\text{ mL}$ su karışımına $2.5\\text{ mL}$ derişik $10\\text{ M HNO}_3$ eklendiğinde ölçülen sıcaklık artışından ($\\Delta t_1$), neden ayrıca $75\\text{ mL}$ saf suya $2.5\\text{ mL}$ $10\\text{ M HNO}_3$ eklenerek ölçülen sıcaklık artışı ($\\Delta t_2$) **çıkarılır**?\nb) **Nötrleşme entalpisi ($\\Delta H_{\\text{nötr}}$), kullanılan asit veya bazın kuvvetli ya da zayıf olmasına bağlı olarak değişir mi?** Nedenini termokimyasal olarak açıklayın.",
+      "hint": "a) Derişik asit suya eklenince ciddi bir **seyreltme ısısı** açığa çıkar! b) Zayıf asidin/bazın suda iyonlaşması **endotermiktir**.",
+      "solution": "**a) Seyreltme ısısının çıkarılması:** Derişik $10\\text{ M HNO}_3$ sulu ortama eklendiğinde hem **nötrleşme ısısı** hem de derişik asidin **seyreltme ısısı (heat of dilution)** birlikte açığa çıkar. İkinci deneyde yalnızca $75\\text{ mL}$ saf su ile seyreltme ısısı ($\\Delta t_2$) ölçülüp birinciden çıkarılarak saf nötrleşme ısısı izole edilir.\n\n**b) Kuvvetli vs. Zayıf Asit/Baz Nötrleşme Entalpisi:** **EVET, değişir!**\n- Tüm **kuvvetli asit + kuvvetli baz** tepkimelerinde net tepkime yalnızca $\\text{H}^+(aq) + \\text{OH}^-(aq) \\rightarrow \\text{H}_2\\text{O}(l)$ olduğundan $\\Delta H_{\\text{nötr}}$ neredeyse sabittir ($\\approx -57.3\\text{ kJ/mol}$).\n- **Zayıf asit veya zayıf baz** kullanıldığında, tepkime sırasında zayıf elektrolitin önce **iyonlaşması (dissociation)** gerekir. Bu iyonlaşma **endotermik** (ısı alan) olduğu için nötrleşmeden açığa çıkan enerjinin bir kısmını harcar; dolayısıyla açığa çıkan net ısı ($|\\Delta H_{\\text{nötr}}|$) kuvvetli asit-baza göre **daha küçük** olur (örneğin $-55\\text{ kJ/mol}$).",
+      "rubric": [
+        "10 M HNO₃ için nötrleşme + seyreltme ısısını ayırma gerekçesi (+4 puan)",
+        "Kuvvetli asit+baz için sabit ~ -57.3 kJ/mol (+2 puan)",
+        "Zayıf asit/bazda endotermik iyonlaşma nedeniyle |ΔH_nötr|'ün küçülmesi (+4 puan)"
+      ],
+      "trap": "Tüm asit-baz nötrleşmelerinin entalpisinin her zaman aynı ($-57.3\\text{ kJ/mol}$) olduğunu sanmak!"
+    },
+    {
+      "id": "lab_exp8_q1",
+      "type": "classic",
+      "topic": "Lab: Deney 5–8 (Denge, Titrasyon, Kalorimetri, Elektroliz)",
+      "tags": [
+        "Lab",
+        "Deney 8",
+        "Elektroliz",
+        "Seçici İndirgenme"
+      ],
+      "difficulty": "zor",
+      "prompt": "**[Deney 8 — Elektroliz & Elektrokaplama]**\na) Sulu $\\text{NiSO}_4$ çözeltisi elektroliz edilirken katotta neden su ($E^\\circ_{\\text{red}} = -0.83\\text{ V}$) yerine $\\text{Ni}^{2+}$ ($E^\\circ_{\\text{red}} = -0.28\\text{ V}$) indirgenir?\nb) Her iki elektrodun da bakır ($\\text{Cu}$) olduğu sulu $\\text{CuSO}_4$ elektrolizinde $1.50\\text{ A}$ akım $5.00\\text{ dakika}$ geçiriliyor. Anot ve katot tepkimelerini yazın; hangi elektrotta kaç gram kütle **azalması**, hangisinde kaç gram kütle **artışı** olur? ($\\text{Cu} = 63.55\\text{ g/mol}$)",
+      "hint": "a) Katotta $E^\\circ_{\\text{red}}$ değeri daha büyük (daha az negatif) olan tür önce indirgenir. b) Anotta $\\text{Cu}$ yükseltgenip çözünür, katotta eşit miktarda $\\text{Cu}$ birikir!",
+      "solution": "**a) Seçici indirgenme:** Katotta indirgenme eğilimi daha yüksek (yani $E^\\circ_{\\text{red}}$ değeri daha büyük/pozitif) olan tür öncelikle indirgenir. $-0.28\\text{ V} > -0.83\\text{ V}$ olduğundan $\\text{Ni}^{2+}$ sudan önce indirgenip katot yüzeyini kaplar.\n\n**b) Bakır elektrolizi ($t = 5.00 \\times 60 = 300\\text{ s}$):**\n- **Anot (yükseltgenme):** $\\text{Cu}(s) \\rightarrow \\text{Cu}^{2+}(aq) + 2e^-$ (kütle **azalır**)\n- **Katot (indirgenme):** $\\text{Cu}^{2+}(aq) + 2e^- \\rightarrow \\text{Cu}(s)$ (kütle **artar**)\n- Yük: $Q = I \\cdot t = 1.50 \\times 300 = 450\\text{ C}$\n- $n_{e^-} = \\frac{450}{96485} = 4.664 \\times 10^{-3}\\text{ mol } e^-$\n- $n_{\\text{Cu}} = \\frac{4.664 \\times 10^{-3}}{2} = 2.332 \\times 10^{-3}\\text{ mol Cu}$\n- $m_{\\text{Cu}} = 2.332 \\times 10^{-3} \\times 63.55 = \\mathbf{0.148\\text{ g}}$\n**Sonuç:** Anot kütlesi **$0.148\\text{ g}$ azalır**, katot kütlesi **$0.148\\text{ g}$ artar**.",
+      "rubric": [
+        "E°_red(-0.28 V) > E°_red(-0.83 V) nedeniyle Ni²⁺ indirgenmesi (+3 puan)",
+        "Anot ve katot Cu tepkimeleri (+3 puan)",
+        "0.148 g anot azalması ve 0.148 g katot artışı (+4 puan)"
+      ],
+      "trap": "Elektroliz hücresinde anot ve katot tepkimelerinin yönünü karıştırmak — pilde de elektrolizde de **ANOTTA daima yükseltgenme, KATOTTA daima indirgenme** olur (değişen sadece elektrotların $+ / -$ işaretleridir)!"
+    },
+    {
+      "id": "lab_exp8_q2",
+      "type": "mcq",
+      "topic": "Lab: Deney 5–8 (Denge, Titrasyon, Kalorimetri, Elektroliz)",
+      "tags": [
+        "Lab",
+        "Deney 8",
+        "Voltaik vs Elektroliz"
+      ],
+      "difficulty": "temel",
+      "prompt": "**[Deney 8]** Galvanik (voltaik) hücre ile Elektrolitik (elektroliz) hücre arasındaki fark için hangisi **doğrudur**?",
+      "options": [
+        "Elektroliz hücresinde anotta indirgenme, katotta yükseltgenme olur.",
+        "Galvanik hücre kendiliğinden (istemli) tepkimeyle elektrik üretir; elektroliz hücresi ise dış elektrik enerjisiyle istemsiz tepkimeyi zorla gerçekleştirir.",
+        "Her iki hücrede de dış güç kaynağı (DC kaynak) gereklidir.",
+        "Elektroliz hücresinde $\\Delta G^\\circ < 0$'dır."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "YANLIŞ — her iki hücrede de anotta yükseltgenme, katotta indirgenme gerçekleşir.",
+        "Doğru — galvanik istemli ($\\Delta G < 0$), elektroliz istemsiz ($\\Delta G > 0$) olup dış DC kaynak gerektirir.",
+        "Galvanik pil kendi elektriğini üretir.",
+        "Elektrolizde $\\Delta G > 0$'dır."
+      ],
+      "solution": "Galvanik hücre kimyasal enerjiyi elektriğe çevirir (istemli); elektroliz elektrik enerjisini kimyasal değişime çevirir (istemsiz). Her ikisinde de anot = yükseltgenme, katot = indirgenme.",
+      "trap": "Elektrolizde anodun işaretinin $(+)$ olmasına bakıp anotta indirgenme olduğunu sanmak!"
+    },
+    {
+      "id": "lab_safety_q1",
+      "type": "mcq",
+      "topic": "Lab: Deney 1–4 (Temel & Fiziksel)",
+      "tags": [
+        "Lab",
+        "Güvenlik",
+        "Lab Kuralları"
+      ],
+      "difficulty": "temel",
+      "prompt": "**[Lab Güvenliği — CHE 1115 Lab Kılavuzu]** Aşağıdaki laboratuvar uygulamalarından hangisi **KESİNLİKLE YANLIŞTIR**?",
+      "options": [
+        "Bir gazın kokusunu kontrol ederken eliyle hafifçe yelpazeleyerek (wafting) buruna doğru çekmek",
+        "Derişik asidi seyreltirken suyu yavaşça derişik asidin üzerine dökmek",
+        "Kontakt lenslerin güvenlik gözlüğü yerine geçmediğini bilip her zaman koruyucu gözlük takmak",
+        "Ağır metal tuzlarını ($\\text{CuSO}_4$ vb.) lavaboya değil ağır metal atık şişesine dökmek"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Doğru güvenlik uygulamasıdır.",
+        "KESİNLİKLE YANLIŞ — derişik asidin üzerine su dökülürse aşırı ekzotermik ısı açığa çıkar ve asit yüzünüze sıçrar! Daima **ASİT SUYA** (Acid to Water) yavaşça eklenir.",
+        "Doğru güvenlik kuralıdır.",
+        "Doğru atık yönetimi kuralıdır."
+      ],
+      "solution": "Asit seyreltirken daima **asit, suyun üzerine** yavaşça ve karıştırılarak eklenir (su asidin üzerine dökülmez).",
+      "trap": "Sınavda güvenlik sorularında hızlı okuyup 'asit suya' ile 'su aside' ifadelerini karıştırmak."
+    },
+    {
+      "id": "lab_exp6_q3",
+      "type": "classic",
+      "topic": "Lab: Deney 5–8 (Denge, Titrasyon, Kalorimetri, Elektroliz)",
+      "tags": [
+        "Lab",
+        "Deney 6",
+        "Standartlaştırma",
+        "Okzalik Asit"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Deney 6 — Baz Standartlaştırma]**\nHazırlanan $\\text{NaOH}$ çözeltisini standartlaştırmak için $0.1260\\text{ g}$ okzalik asit dihidrat ($\\text{H}_2\\text{C}_2\\text{O}_4 \\cdot 2\\text{H}_2\\text{O}$, $M = 126.07\\text{ g/mol}$) suda çözülüp fenolftalein ile titre ediliyor. Dönüm noktasında $20.00\\text{ mL}$ $\\text{NaOH}$ harcandığına göre $\\text{NaOH}$ çözeltisinin gerçek molaritesini hesaplayın.\n$$\\text{H}_2\\text{C}_2\\text{O}_4(aq) + 2\\text{NaOH}(aq) \\rightarrow \\text{Na}_2\\text{C}_2\\text{O}_4(aq) + 2\\text{H}_2\\text{O}(l)$$",
+      "hint": "Okzalik asit **diprotiktir** (1:2 oranı!). Ayrıca tartılan kütle dihidrat olduğu için mol kütlesi $126.07\\text{ g/mol}$ kullanılır.",
+      "solution": "1. Okzalik asit molü:\n$$n_{\\text{asit}} = \\frac{0.1260\\text{ g}}{126.07\\text{ g/mol}} = 9.994 \\times 10^{-4}\\text{ mol} \\approx 1.000 \\times 10^{-3}\\text{ mol}$$\n2. Harcanan $\\text{NaOH}$ molü (1:2 oranı):\n$$n_{\\text{NaOH}} = 2 \\times 9.994 \\times 10^{-4} = 1.999 \\times 10^{-3}\\text{ mol}$$\n3. $\\text{NaOH}$ molaritesi:\n$$M_{\\text{NaOH}} = \\frac{1.999 \\times 10^{-3}\\text{ mol}}{0.02000\\text{ L}} = \\mathbf{0.100\\text{ M}}$$",
+      "rubric": [
+        "Okzalik asit molünü 1.00×10⁻³ mol bulma (+3 puan)",
+        "1:2 katsayısıyla NaOH molünü 2.00×10⁻³ mol bulma (+4 puan)",
+        "0.100 M NaOH (+3 puan)"
+      ],
+      "trap": "Okzalik asidin diprotik olduğunu unutup 1:1 oranla $0.050\\text{ M}$ bulmak!"
+    }
+  ]
+}
