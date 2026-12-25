@@ -1,0 +1,1662 @@
+{
+  "id": "eed1005-intro-programming",
+  "title": "EED 1005 — Intro to Programming (C# | Lab + Teorik Paketi)",
+  "description": "programlama klasöründeki 12 haftalık teorik ders sunumu, 12 laboratuvar föyü ve Vize/Final örnek sorularından üretilmiş 72 soruluk C# sınav havuzu. Sınav formatına uygun olarak boşluk doldurma, kod çıktısı tahmini, çoktan seçmeli ve lab tarzı kod yazma sorularını puanlama rubrikleriyle kapsar.",
+  "referenceSheet": [
+    {
+      "title": "Temel Sözdizimi, Veri Tipleri & Operatörler (W1–W3)",
+      "items": [
+        "Girdi/Çıktı: `int n = Convert.ToInt32(Console.ReadLine());`, `double x = Convert.ToDouble(Console.ReadLine());`, `Console.Write(...)`, `Console.WriteLine(...)`",
+        "Tam Sayı Bölmesi Tuzağı: `7 / 2 == 3` (`int/int`), ondalıklı sonuç için `7.0 / 2` veya `(double)a / b` kullan!",
+        "Rastgele Sayı: `Random rnd = new Random(); rnd.Next(min, max);` $\\rightarrow$ `min` dahil, `max` **hariç** (`1..49` için `rnd.Next(1, 50)`).",
+        "Matematik: `Math.Pow(x, y)`, `Math.Sqrt(x)`, `Math.Abs(x)`, `Math.Exp(x)`.",
+        "Mantık & De Morgan: `&&` (VE), `||` (VEYA), `!` (DEĞİL); `!(A && B) == (!A || !B)`."
+      ]
+    },
+    {
+      "title": "Döngüler, Diziler & Matrisler (W4–W7)",
+      "items": [
+        "1D Dizi: `int[] a = new int[n];` | Boyut: `a.Length` | Geçerli indeks: `0 .. a.Length - 1`.",
+        "2D Matris: `int[,] m = new int[r, c];` | Satır: `m.GetLength(0)`, Sütun: `m.GetLength(1)`, Toplam eleman: `m.Length`.",
+        "Köşegen Şartları ($n \\times n$): Ana köşegen `i == j`, Ters köşegen `i + j == n - 1`, Üst komşu köşegen `j == i + 1`.",
+        "Sık Yapılan Hata: `do { ... } while (cond);` sonunda `;` vardır; `flag` kontrollerinde `else flag = true;` ASLA yazılmaz!"
+      ]
+    },
+    {
+      "title": "Metotlar, String & Struct Kuralları (W8–W10)",
+      "items": [
+        "Metotlar: `static void Proc(...)` (değer döndürmez) vs `static int Func(...)` (`return` zorunlu). `int` ve `struct` **value type** (kopya), `int[]` **reference type**.",
+        "String (Immutable!): `s.Length`, `s.Substring(start, length)` (**2. parametre uzunluk!**), `s.Split(' ')`, `s.IndexOf(x)` (yoksa `-1`), `s.Replace(a, b)`, `s.ToUpper()`, `s.ToLower()`, `s.EndsWith(x)`.",
+        "Struct: `Main` dışında tanımlanır, alanlar `public` olur (`struct Point { public double x, y; }`), erişim `.` ile yapılır."
+      ]
+    },
+    {
+      "title": "Özyineleme (Recursion) & Dosya İşlemleri (W11–W12)",
+      "items": [
+        "Recursion: Mutlaka **base case** + küçülen adım (`n - 1`, `a % b`). Base case yoksa `StackOverflowException`!",
+        "Dosya İşlemleri (`using System.IO;`):",
+        "Okuma: `StreamReader sr = File.OpenText(\"a.txt\"); while (!sr.EndOfStream) { string s = sr.ReadLine(); } sr.Close();`",
+        "Yazma / Ekleme: `StreamWriter sw = File.CreateText(\"a.txt\");` (sıfırlar) / `File.AppendText(\"a.txt\");` (sona ekler) $\\rightarrow$ `sw.WriteLine(...); sw.Close();`"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "p_w1_q1",
+      "type": "mcq",
+      "topic": "W1–W2: Algoritma, Flowchart, Değişkenler & Operatörler",
+      "tags": [
+        "W1",
+        "Flowchart",
+        "Teorik"
+      ],
+      "difficulty": "temel",
+      "prompt": "Akış diyagramında (Flowchart) **karar/koşul (if / döngü şartı)** kontrolü için hangi geometrik şekil kullanılır ve kaç çıkışı vardır?",
+      "options": [
+        "Dikdörtgen (Rectangle) — 1 giriş, 1 çıkış",
+        "Paralelkenar (Parallelogram) — 1 giriş, 1 çıkış",
+        "Eşkenar dörtgen / Baklava (Diamond) — 1 giriş, 2 çıkış (True / False)",
+        "Oval (Elips) — 0 giriş, 1 çıkış"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Dikdörtgen işlem/atama (Process: +, -, =, Math) içindir.",
+        "Paralelkenar kullanıcıdan girdi alma veya ekrana yazdırma (Input/Output) içindir.",
+        "Doğru — karar/koşul sembolü baklava (diamond) şeklidir ve True/False olmak üzere 2 çıkışı vardır.",
+        "Oval yalnızca START (0 giriş, 1 çıkış) ve END (en az 1 giriş, 0 çıkış) içindir."
+      ],
+      "solution": "Flowchart sembolleri: **Oval** = Start/End, **Paralelkenar** = Input/Output, **Dikdörtgen** = İşlem (Process), **Baklava (Diamond)** = Karar (Decision: True/False).",
+      "trap": "Input/Output (Paralelkenar) ile İşlem (Dikdörtgen) sembollerini karıştırmak."
+    },
+    {
+      "id": "p_w2_q1",
+      "type": "mcq",
+      "topic": "W1–W2: Algoritma, Flowchart, Değişkenler & Operatörler",
+      "tags": [
+        "W2",
+        "Değişken İsimlendirme",
+        "Sınav Klasiği"
+      ],
+      "difficulty": "temel",
+      "prompt": "C# dilinde aşağıdakilerden hangisi **GEÇERLİ** bir değişken adıdır?",
+      "options": [
+        "`2ndNumber`",
+        "`first name`",
+        "`_studentCount2`",
+        "`int`"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Değişken adları rakam ile başlayamaz.",
+        "Değişken adlarında boşluk bulunamaz.",
+        "Doğru — alt çizgi `_` veya harf ile başlayabilir, içinde rakam bulunabilir.",
+        "`int` C# dilinde ayrılmış anahtar kelimedir (reserved keyword)."
+      ],
+      "solution": "C# değişken adları yalnızca harf veya `_` ile başlayabilir; boşluk, özel karakter (`-`, `@`, `?`) ve Türkçe karakterler kullanılmamalı, anahtar kelimeler seçilmemelidir.",
+      "trap": "Alt çizgi `_` ile başlayan değişken adını geçersiz sanmak (C#'ta tamamen geçerlidir!)."
+    },
+    {
+      "id": "p_w2_q2",
+      "type": "classic",
+      "topic": "W1–W2: Algoritma, Flowchart, Değişkenler & Operatörler",
+      "tags": [
+        "W2",
+        "Çıktı Tahmini",
+        "Tam Sayı Bölmesi",
+        "Sınav Klasiği"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Kod Çıktısı Tahmini — Tam Sayı Bölmesi Tuzağı]**\nAşağıdaki C# kodunun ekrana yazdıracağı tam çıktıyı satır satır yazın:\n```csharp\nint a = 7, b = 2;\ndouble r1 = a / b;\ndouble r2 = (double)a / b;\nint r3 = a % b;\nConsole.WriteLine(r1);\nConsole.WriteLine(r2);\nConsole.WriteLine(r3);\n```",
+      "hint": "İki `int` birbirine bölünürse C# önce tam sayı bölmesi yapar, sonucu SONRA `double` değişkene atar!",
+      "solution": "- `a / b`: İkisi de `int` olduğundan `7 / 2 = 3` (ondalık kısım kesilir) $\\implies$ `r1 = 3`.\n- `(double)a / b`: `7.0 / 2 = 3.5` $\\implies$ `r2 = 3.5`.\n- `a % b`: `7`'nin `2`'ye bölümünden kalan $\\implies$ `r3 = 1`.\n\n**Ekran Çıktısı:**\n```\n3\n3.5\n1\n```",
+      "rubric": [
+        "r1 = 3 (tam sayı bölmesi!) (+4 puan)",
+        "r2 = 3.5 (tip dönüşümü) (+3 puan)",
+        "r3 = 1 (mod alma) (+3 puan)"
+      ],
+      "trap": "`double r1 = 7 / 2;` ifadesinin `3.5` vereceğini sanmak! Eşitliğin sağ tarafı `int / int` olduğu için sonuç `3` olur."
+    },
+    {
+      "id": "p_w2_q3",
+      "type": "classic",
+      "topic": "W1–W2: Algoritma, Flowchart, Değişkenler & Operatörler",
+      "tags": [
+        "W2",
+        "Lab 2",
+        "Boşluk Doldurma",
+        "Basamak Toplamı"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 2 — Boşluk Doldurma]**\nKullanıcıdan 10 ile 99 arasında iki basamaklı bir tam sayı alıp rakamları toplamını bulan (ör. `93` $\\to$ `12`) C# kodundaki `(1)` ve `(2)` boşluklarını doldurun:\n```csharp\nint n = Convert.ToInt32(Console.ReadLine());\nint tens = ___(1)___;\nint ones = ___(2)___;\nConsole.WriteLine(tens + ones);\n```",
+      "hint": "Onlar basamağı için `10`'a tam sayı bölmesi, birler basamağı için `10`'a göre mod (`%`)!",
+      "solution": "- **(1):** `n / 10` (ör. `93 / 10 = 9`)\n- **(2):** `n % 10` (ör. `93 % 10 = 3`)\nToplam: `9 + 3 = 12`.",
+      "rubric": [
+        "(1) n / 10 (+5 puan)",
+        "(2) n % 10 (+5 puan)"
+      ],
+      "trap": "`/` ve `%` operatörlerinin yerini karıştırmak."
+    },
+    {
+      "id": "p_w2_q4",
+      "type": "classic",
+      "topic": "W1–W2: Algoritma, Flowchart, Değişkenler & Operatörler",
+      "tags": [
+        "W2",
+        "Lab 2",
+        "Boşluk Doldurma",
+        "Random",
+        "Math"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 2 — Boşluk Doldurma]**\nİki nokta $(x_1, y_1)$ ve $(x_2, y_2)$ arasındaki Öklid mesafesini hesaplayan ve ayrıca `1` ile `49` (ikisi de **dahil**) arasında rastgele bir loto sayısı üreten koddaki `(1)` ve `(2)` boşluklarını doldurun:\n```csharp\ndouble dist = Math.Sqrt( ___(1)___ );\nRandom rnd = new Random();\nint loto = rnd.Next( ___(2)___ );\n```",
+      "hint": "`Random.Next(min, max)` metodunda `min` dahil, `max` **hariçtir** (`[min, max)`)!",
+      "solution": "- **(1):** `Math.Pow(x2 - x1, 2) + Math.Pow(y2 - y1, 2)` (veya `(x2 - x1) * (x2 - x1) + (y2 - y1) * (y2 - y1)`)\n- **(2):** `1, 50` (çünkü üst sınır dahil değildir; `1, 49` yazarsan `49` asla gelmez!).",
+      "rubric": [
+        "Öklid mesafesi kareler toplamı (+5 puan)",
+        "rnd.Next(1, 50) üst sınır +1 kuralı (+5 puan)"
+      ],
+      "trap": "`rnd.Next(1, 49)` yazmak! C#'ta `Next(1, 49)` yalnızca `1..48` üretir; `49`'un gelmesi için `rnd.Next(1, 50)` şarttır."
+    },
+    {
+      "id": "p_w2_q5",
+      "type": "mcq",
+      "topic": "W1–W2: Algoritma, Flowchart, Değişkenler & Operatörler",
+      "tags": [
+        "W2",
+        "Ön/Son Artırma",
+        "Operatörler"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki kod çalıştırıldığında ekrana ne yazar?\n```csharp\nint x = 5;\nint y = x++;\nint z = ++x;\nConsole.WriteLine(x + \" \" + y + \" \" + z);\n```",
+      "options": [
+        "`7 5 7`",
+        "`7 6 7`",
+        "`6 5 6`",
+        "`7 5 6`"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Doğru — `y = x++` önce `y=5` atar sonra `x=6` olur; `z = ++x` önce `x=7` yapar sonra `z=7` atar.",
+        "`x++` son-artırmadır, `y` değeri `5` olur.",
+        "`x` iki kez artırıldığı için `7` olur.",
+        "`++x` ön-artırmadır, `z` değeri `7` olur."
+      ],
+      "solution": "1. `x = 5`\n2. `y = x++` $\\implies$ `y = 5`, ardından `x = 6`\n3. `z = ++x` $\\implies$ önce `x = 7`, ardından `z = 7`\nSonuç: **`7 5 7`**.",
+      "trap": "`x++` (önce kullan, sonra artır) ile `++x` (önce artır, sonra kullan) farkını karıştırmak."
+    },
+    {
+      "id": "p_w3_q1",
+      "type": "classic",
+      "topic": "W3: Koşullu İfadeler (if-else & switch-case)",
+      "tags": [
+        "W3",
+        "Lab 3",
+        "Boşluk Doldurma",
+        "24->12 Saat"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 3 — Boşluk Doldurma]**\n24 saatlik dilimdeki saati (`hour`, `minute`) 12 saatlik `AM/PM` formatına çeviren (ör. `17:12` $\\to$ `5:12 PM`, `9:30` $\\to$ `9:30 AM`) koddaki boşlukları doldurun:\n```csharp\nif ( ___(1)___ )\n    Console.WriteLine(hour + \":\" + minute + \" AM\");\nelse if (hour == 12)\n    Console.WriteLine(\"12:\" + minute + \" PM\");\nelse\n    Console.WriteLine( ___(2)___ + \":\" + minute + \" PM\");\n```",
+      "hint": "Öğleden önce `hour < 12`; öğleden sonra `13..23` arası `hour - 12`!",
+      "solution": "- **(1):** `hour < 12` (veya `hour >= 0 && hour < 12`)\n- **(2):** `(hour - 12)`",
+      "rubric": [
+        "(1) hour < 12 (+5 puan)",
+        "(2) (hour - 12) (+5 puan)"
+      ],
+      "trap": "`hour - 12` ifadesini string toplama içinde parantezsiz yazmak veya `hour <= 12` deyip öğlen `12`'yi AM yapmak!"
+    },
+    {
+      "id": "p_w3_q2",
+      "type": "mcq",
+      "topic": "W3: Koşullu İfadeler (if-else & switch-case)",
+      "tags": [
+        "W3",
+        "switch-case",
+        "C# Kuralı"
+      ],
+      "difficulty": "temel",
+      "prompt": "C# dilinde `switch-case` yapısı için aşağıdakilerden hangisi **YANLIŞTIR**?",
+      "options": [
+        "Dolu bir `case` bloğunun sonunda mutlaka `break;` (veya `return;`) bulunmalıdır.",
+        "`default:` bloğu hiçbir `case` eşleşmediğinde çalışır.",
+        "C#'ta `switch` ifadesinde `double` (ondalıklı sayı) veya aralık koşulu (`case x > 5:`) klasik yapıda doğrudan kullanılır.",
+        "`switch` içinde `int`, `char` ve `string` tipleri kullanılabilir."
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Doğru — C# dolu bir `case`'ten diğerine `break` olmadan düşmeye (fall-through) izin vermez, derleme hatası verir.",
+        "Doğru — `default` varsayılan daldır.",
+        "YANLIŞ — klasik `switch-case` yalnızca sabit eşitlik (`int`, `char`, `string`) kontrol eder; aralık (`bmi < 18.5`) için `if-else if` kullanılır!",
+        "Doğru — C#'ta `string` bile `switch` içine verilebilir."
+      ],
+      "solution": "Aralık karşılaştırmaları (`<`, `>=`, `&&`) ve `double` değerleri için `if / else if / else` kullanılır; `switch-case` sabit değer eşleştirmesi içindir.",
+      "trap": "Lab 3'teki BMI (vücut kitle indeksi) gibi ondalıklı aralık sorularını `switch-case` ile yazmaya çalışmak."
+    },
+    {
+      "id": "p_w3_q3",
+      "type": "classic",
+      "topic": "W3: Koşullu İfadeler (if-else & switch-case)",
+      "tags": [
+        "W3",
+        "Çıktı Tahmini",
+        "Mantıksal Operatörler",
+        "Dangling Else"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Kod Çıktısı Tahmini — Süslü Parantez & Mantık Tuzağı]**\nAşağıdaki kodun çıktısı nedir?\n```csharp\nint x = 10, y = 20;\nif (x > 5 && y < 15)\n    Console.Write(\"A\");\nelse if (x == 10 || y == 5)\n    Console.Write(\"B\");\nif (x != 10)\n    Console.Write(\"C\");\n    Console.Write(\"D\");\n```",
+      "hint": "Son `if (x != 10)` satırında `{ }` süslü parantez YOK! `Console.Write(\"D\")` `if`'in içinde mi dışında mı?",
+      "solution": "1. `x > 5 && y < 15` $\\implies$ `true && false` $\\implies$ `false` (`A` yazmaz).\n2. `else if (x == 10 || y == 5)` $\\implies$ `true || false` $\\implies$ `true` $\\implies$ **`B`** yazar.\n3. `if (x != 10)` $\\implies$ `false` (`C` yazmaz).\n4. Süslü parantez olmadığı için `Console.Write(\"D\")` `if`'e bağlı DEĞİLDİR, her zaman çalışır $\\implies$ **`D`** yazar.\n\n**Çıktı:** `BD`",
+      "rubric": [
+        "İlk if-else if bloğundan B (+4 puan)",
+        "Süslü parantez eksikliğinden D'nin her zaman çalıştığını görme -> BD (+6 puan)"
+      ],
+      "trap": "Girintiye (indentation) aldanıp `Console.Write(\"D\")` satırını `if` içinde sanmak! C# Python değildir; süslü parantez yoksa `if` yalnızca tek satırı kapsar."
+    },
+    {
+      "id": "p_w3_q4",
+      "type": "classic",
+      "topic": "W3: Koşullu İfadeler (if-else & switch-case)",
+      "tags": [
+        "W3",
+        "Lab 3",
+        "Boşluk Doldurma",
+        "BMI"
+      ],
+      "difficulty": "temel",
+      "prompt": "**[Lab 3 — Boşluk Doldurma]**\nBMI değerine göre (`<18.5` Thin, `18.5–24.9` Normal, `25–29.9` Fat, `>=30` Obese) ağırlık durumunu yazdıran koddaki `(1)` ve `(2)` boşluklarını doldurun:\n```csharp\ndouble bmi = weight / ( ___(1)___ );\nif (bmi < 18.5) Console.WriteLine(\"Thin\");\nelse if ( ___(2)___ ) Console.WriteLine(\"Normal\");\nelse if (bmi < 30) Console.WriteLine(\"Fat\");\nelse Console.WriteLine(\"Obese\");\n```",
+      "hint": "$\\text{BMI} = \\frac{\\text{weight}}{\\text{height}^2}$. `else if` zincirinde bir önceki şart zaten yanlış olduğu için `< 25` yeterli (veya `bmi >= 18.5 && bmi < 25`).",
+      "solution": "- **(1):** `height * height` (veya `Math.Pow(height, 2)`)\n- **(2):** `bmi < 25` (veya `bmi >= 18.5 && bmi < 25`)",
+      "rubric": [
+        "(1) height * height (+5 puan)",
+        "(2) bmi < 25 veya bmi >= 18.5 && bmi < 25 (+5 puan)"
+      ],
+      "trap": "`weight / height * height` yazmak (parantez olmazsa bölme soldan sağa çalışır ve sonuç `weight` çıkar!)."
+    },
+    {
+      "id": "p_w3_q5",
+      "type": "mcq",
+      "topic": "W3: Koşullu İfadeler (if-else & switch-case)",
+      "tags": [
+        "W3",
+        "De Morgan",
+        "Mantık"
+      ],
+      "difficulty": "orta",
+      "prompt": "`!(a > 5 && b == 3)` koşulunun **mantıksal olarak birebir eşdeğeri** hangisidir?",
+      "options": [
+        "`a < 5 || b != 3`",
+        "`a <= 5 || b != 3`",
+        "`a <= 5 && b != 3`",
+        "`a < 5 && b != 3`"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "`>` operatörünün değili `<` değil `<=`'dir!",
+        "Doğru — De Morgan yasası: `!(P && Q) == (!P || !Q)` ve `!(a > 5)` = `a <= 5`.",
+        "`&&` değil `||` olmalıdır.",
+        "Hem `<` hem `&&` hatalı."
+      ],
+      "solution": "De Morgan yasasına göre `!(a > 5 && b == 3)` $\\equiv$ `a <= 5 || b != 3`.",
+      "trap": "`>` işaretinin değilini `<` sanıp eşitlik durumunu (`=`) kaçırmak!"
+    },
+    {
+      "id": "p_w3_q6",
+      "type": "classic",
+      "topic": "W3: Koşullu İfadeler (if-else & switch-case)",
+      "tags": [
+        "W3",
+        "Lab 4",
+        "Boşluk Doldurma",
+        "switch-case"
+      ],
+      "difficulty": "temel",
+      "prompt": "**[Lab 4 — Boşluk Doldurma]**\nÇokgenin kenar sayısına göre adını yazdıran (`3` Triangle, `4` Quadrilateral, `5` Pentagon, `6` Hexagon, diğerleri Invalid) `switch` yapısındaki boşlukları doldurun:\n```csharp\nswitch ( ___(1)___ )\n{\n    case 3: Console.WriteLine(\"Triangle\"); ___(2)___\n    case 4: Console.WriteLine(\"Quadrilateral\"); break;\n    case 5: Console.WriteLine(\"Pentagon\"); break;\n    case 6: Console.WriteLine(\"Hexagon\"); break;\n    ___(3)___: Console.WriteLine(\"Invalid\"); break;\n}\n```",
+      "hint": "Değişken adı `sides`, `case` sonu `break;`, varsayılan dal `default`.",
+      "solution": "- **(1):** `sides`\n- **(2):** `break;`\n- **(3):** `default`",
+      "rubric": [
+        "(1) sides (+3 puan)",
+        "(2) break; (+4 puan)",
+        "(3) default (+3 puan)"
+      ],
+      "trap": "`default` yerine `else` yazmak veya `break;` unutmak."
+    },
+    {
+      "id": "p_w4_q1",
+      "type": "mcq",
+      "topic": "W4: Döngüler (for, while, do-while & Seriler)",
+      "tags": [
+        "W4",
+        "while vs do-while",
+        "Teorik"
+      ],
+      "difficulty": "temel",
+      "prompt": "`while` döngüsü ile `do-while` döngüsü arasındaki temel fark nedir?",
+      "options": [
+        "`do-while` yalnızca sabit tekrar sayısı bilindiğinde kullanılır.",
+        "`do-while` koşulu sonda kontrol ettiği için koşul baştan yanlış olsa bile gövdesi **en az 1 kez** çalışır; `while` ise 0 kez çalışabilir.",
+        "`while` döngüsünde sonsuz döngü oluşamaz.",
+        "`do-while` sonunda noktalı virgül (`;`) kullanılmaz."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sabit tekrar sayısı için genellikle `for` tercih edilir.",
+        "Doğru — Lab 4'teki '6 gelene kadar zar at' örneğinde zar en az 1 kez atılacağı için `do-while` kullanılır.",
+        "Sayaç güncellenmezse `while` da sonsuz döngüye girer.",
+        "`do { ... } while (koşul);` sonunda mutlaka `;` vardır!"
+      ],
+      "solution": "`while` ön-kontrollüdür (0 veya daha fazla kez çalışır); `do-while` son-kontrollüdür (en az 1 kez çalışır ve sonunda `;` bulunur).",
+      "trap": "`do { ... } while (cond);` sonundaki noktalı virgülü unutmak."
+    },
+    {
+      "id": "p_w4_q2",
+      "type": "classic",
+      "topic": "W4: Döngüler (for, while, do-while & Seriler)",
+      "tags": [
+        "W4",
+        "Lab 4",
+        "Boşluk Doldurma",
+        "Harmonik Seri"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 4 — Boşluk Doldurma]**\n`1 + 1/2 + 1/3 + ... + 1/n` serisinin toplamını `while` döngüsüyle hesaplayan koddaki `(1)` ve `(2)` boşluklarını doldurun:\n```csharp\nint n = Convert.ToInt32(Console.ReadLine());\ndouble sum = 0;\nint i = 1;\nwhile (i <= n)\n{\n    sum += ___(1)___;\n    ___(2)___;\n}\nConsole.WriteLine(sum);\n```",
+      "hint": "DİKKAT: `1 / i` yazarsan tam sayı bölmesi olur ve `i >= 2` için hep `0` ekler!",
+      "solution": "- **(1):** `1.0 / i` (veya `(double)1 / i`)\n- **(2):** `i++` (veya `i = i + 1`)",
+      "rubric": [
+        "(1) 1.0 / i (tam sayı bölmesi tuzağına düşmeden!) (+6 puan)",
+        "(2) i++ (sonsuz döngüyü önleme) (+4 puan)"
+      ],
+      "trap": "`sum += 1 / i;` yazmak! `1` ve `i` tam sayı olduğu için `1/2 = 0`, `1/3 = 0` çıkar ve toplam hep `1` kalır!"
+    },
+    {
+      "id": "p_w4_q3",
+      "type": "classic",
+      "topic": "W4: Döngüler (for, while, do-while & Seriler)",
+      "tags": [
+        "W4",
+        "Vize Örneği",
+        "Boşluk Doldurma",
+        "Tribonacci"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Vize Örnek Sorusu — Boşluk Doldurma: Tribonacci]**\nİlk 16 Tribonacci sayısını (`1, 1, 2, 4, 7, 13, 24, ...`) yazdıran koddaki `(1)`, `(2)` ve `(3)` boşluklarını doldurun:\n```csharp\nint first = 0, second = 0, third = 1;\nConsole.Write(third + \" \");\nfor (int i = 1; i < 16; i++)\n{\n    int curr = ___(1)___;\n    first = ___(2)___;\n    second = ___(3)___;\n    third = curr;\n    Console.Write(curr + \" \");\n}\n```",
+      "hint": "Her yeni terim önceki 3 terimin toplamıdır; kaydırma sırası soldan sağa (`first <- second <- third <- curr`) olmalıdır!",
+      "solution": "- **(1):** `first + second + third`\n- **(2):** `second`\n- **(3):** `third`",
+      "rubric": [
+        "(1) first + second + third (+4 puan)",
+        "(2) second ve (3) third doğru kaydırma sırası (+6 puan)"
+      ],
+      "trap": "Önce `third = curr;` sonra `second = third;` yazarsan eski `third` değerini kaybedersin!"
+    },
+    {
+      "id": "p_w4_q4",
+      "type": "classic",
+      "topic": "W4: Döngüler (for, while, do-while & Seriler)",
+      "tags": [
+        "W4",
+        "Çıktı Tahmini",
+        "break & continue"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Kod Çıktısı Tahmini — `continue` ve `break`]**\nAşağıdaki C# kodunun tam çıktısı nedir?\n```csharp\nfor (int i = 1; i <= 7; i++)\n{\n    if (i % 2 == 0) continue;\n    if (i == 5) break;\n    Console.Write(i + \" \");\n}\n```",
+      "hint": "`continue` o turu atlayıp sonraki `i`'ye geçer; `break` döngüyü tamamen bitirir!",
+      "solution": "- `i = 1`: tek, 5 değil $\\implies$ **`1 `**\n- `i = 2`: çift $\\implies$ `continue`\n- `i = 3`: tek, 5 değil $\\implies$ **`3 `**\n- `i = 4`: çift $\\implies$ `continue`\n- `i = 5`: `break` $\\implies$ döngü biter (`5` ve `7` yazılmaz!).\n\n**Çıktı:** `1 3 `",
+      "rubric": [
+        "Çift sayıları continue ile atlama (+4 puan)",
+        "i==5'te döngüyü bitirip 1 3 yazma (+6 puan)"
+      ],
+      "trap": "`5`'i de yazdırdığını veya `break`'ten sonra `7`'nin çalıştığını sanmak."
+    },
+    {
+      "id": "p_w4_q5",
+      "type": "classic",
+      "topic": "W4: Döngüler (for, while, do-while & Seriler)",
+      "tags": [
+        "W4",
+        "Lab 4",
+        "Boşluk Doldurma",
+        "do-while",
+        "Zar"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 4 — Boşluk Doldurma]**\nZar `6` gelene kadar zar atan ve kaçıncı denemede `6` geldiğini yazdıran `do-while` kodundaki boşlukları doldurun:\n```csharp\nRandom rnd = new Random();\nint dice, count = 0;\ndo\n{\n    dice = rnd.Next( ___(1)___ );\n    count++;\n    Console.WriteLine(count + \". try: \" + dice);\n} while ( ___(2)___ );\nConsole.WriteLine(\"It came up after \" + count + \" tries.\");\n```",
+      "hint": "Zar `1..6` arası (`1, 7`). Döngü `6` **gelmediği sürece** devam etmelidir!",
+      "solution": "- **(1):** `1, 7`\n- **(2):** `dice != 6`",
+      "rubric": [
+        "(1) 1, 7 (+5 puan)",
+        "(2) dice != 6 (+5 puan)"
+      ],
+      "trap": "Koşula `dice == 6` yazmak (o zaman `6` gelmediği ilk denemede döngü durur!)."
+    },
+    {
+      "id": "p_w4_q6",
+      "type": "classic",
+      "topic": "W4: Döngüler (for, while, do-while & Seriler)",
+      "tags": [
+        "W4",
+        "Vize Örneği",
+        "Kod Yazma",
+        "Seri"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Vize Örnek Sorusu — Kod Yazma]**\nKullanıcıdan bir tam sayı `x` alıp aşağıdaki serinin toplamını hesaplayıp ekrana yazdıran C# kodunu yazın:\n$$\\frac{x^3}{3} + \\frac{x^5}{5} + \\frac{x^7}{7} + \\frac{x^9}{9} + \\frac{x^{11}}{11} + \\frac{x^{13}}{13} + \\frac{x^{15}}{15}$$",
+      "hint": "`for (int i = 3; i <= 15; i += 2)` ve `Math.Pow(x, i) / i`.",
+      "solution": "```csharp\nint x = Convert.ToInt32(Console.ReadLine());\ndouble sum = 0;\nfor (int i = 3; i <= 15; i += 2)\n{\n    sum += Math.Pow(x, i) / i;\n}\nConsole.WriteLine(sum);\n```\n(Kontrol: `x = 2` için $\\frac{8}{3}+\\frac{32}{5}+\\frac{128}{7}+\\frac{512}{9}+\\frac{2048}{11}+\\frac{8192}{13}+\\frac{32768}{15} \\approx 3085.11$.)",
+      "rubric": [
+        "sum değişkenini double başlatma (+2 puan)",
+        "i = 3; i <= 15; i += 2 döngüsü (+4 puan)",
+        "Math.Pow(x, i) / i birikimli toplama (+4 puan)"
+      ],
+      "trap": "`sum` değişkenini `int` tanımlamak veya `i++` ile çift üsleri de eklemek."
+    },
+    {
+      "id": "p_w4_q7",
+      "type": "mcq",
+      "topic": "W4: Döngüler (for, while, do-while & Seriler)",
+      "tags": [
+        "W4",
+        "Lab 4",
+        "Döngü Sayacı"
+      ],
+      "difficulty": "temel",
+      "prompt": "`for (int i = 3; i <= 87; i += 7)` döngüsü toplam kaç kez çalışır (Lab 4 Soru 2: `3, 10, 17, ..., 87`)?",
+      "options": [
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Eksik sayım.",
+        "Uç nokta dahil edilmemiş: $(87-3)/7 = 12$ aralık var, terim sayısı $+1$ eklenerek $13$ olur.",
+        "Doğru — $(87 - 3) / 7 + 1 = 84/7 + 1 = 13$ terim.",
+        "Fazla sayım."
+      ],
+      "solution": "Aritmetik dizide terim sayısı: $\\frac{\\text{son} - \\text{ilk}}{\\text{artış}} + 1 = \\frac{87 - 3}{7} + 1 = 13$.",
+      "trap": "`+ 1` eklemeyi unutup `12` bulmak."
+    },
+    {
+      "id": "p_w5_q1",
+      "type": "classic",
+      "topic": "W5: İç İçe Döngüler (Nested Loops & Desenler)",
+      "tags": [
+        "W5",
+        "Lab 5",
+        "Çıktı Tahmini",
+        "Desen"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 5 — Kod Çıktısı Tahmini]**\nAşağıdaki iç içe `for` döngüsünün ekrana yazdıracağı deseni satır satır çizin:\n```csharp\nfor (int i = 9; i >= 1; i -= 2)\n{\n    for (int j = i; j >= 1; j--)\n        Console.Write(j);\n    Console.WriteLine();\n}\n```",
+      "hint": "Dış döngü `i = 9, 7, 5, 3, 1`; her satırda `i`'den `1`'e geri sayılıyor!",
+      "solution": "```\n987654321\n7654321\n54321\n321\n1\n```",
+      "rubric": [
+        "5 satır ve başlangıç değerleri 9,7,5,3,1 (+5 puan)",
+        "Her satırın 1'e kadar geri sayması (+5 puan)"
+      ],
+      "trap": "İç döngünün `Console.WriteLine()` yerine `Console.Write()` kullandığını kaçırıp sayıları alt alta yazmak."
+    },
+    {
+      "id": "p_w5_q2",
+      "type": "classic",
+      "topic": "W5: İç İçe Döngüler (Nested Loops & Desenler)",
+      "tags": [
+        "W5",
+        "Lab 5",
+        "Boşluk Doldurma",
+        "Skaler Matris"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 5 — Boşluk Doldurma]**\n`s` ve `n` değerlerine göre `n x n` boyutunda skaler matris (köşegeninde `s`, diğer yerlerde `0`) yazdıran koddaki boşlukları doldurun:\n```csharp\nfor (int i = 0; i < n; i++)\n{\n    for (int j = 0; j < n; j++)\n    {\n        if ( ___(1)___ )\n            Console.Write(s + \" \");\n        else\n            Console.Write( ___(2)___ );\n    }\n    ___(3)___;\n}\n```",
+      "hint": "Ana köşegen şartı `i == j`; satır sonunda alt satıra geç!",
+      "solution": "- **(1):** `i == j`\n- **(2):** `\"0 \"` (veya `0 + \" \"`)\n- **(3):** `Console.WriteLine()`",
+      "rubric": [
+        "(1) i == j (+4 puan)",
+        "(2) \"0 \" (+3 puan)",
+        "(3) Console.WriteLine() (+3 puan)"
+      ],
+      "trap": "`Console.WriteLine()` satırını iç döngünün içine koymak (o zaman matris yerine tek sütun çıkar!)."
+    },
+    {
+      "id": "p_w5_q3",
+      "type": "mcq",
+      "topic": "W5: İç İçe Döngüler (Nested Loops & Desenler)",
+      "tags": [
+        "W5",
+        "İterasyon Sayısı",
+        "Nested Loops"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki kodda `count` değişkeninin son değeri kaç olur?\n```csharp\nint count = 0;\nfor (int i = 1; i <= 4; i++)\n    for (int j = 1; j <= i; j++)\n        count++;\n```",
+      "options": [
+        "4",
+        "10",
+        "16",
+        "6"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sadece dış döngü sayısı.",
+        "Doğru — `i=1` için 1, `i=2` için 2, `i=3` için 3, `i=4` için 4 $\\implies 1+2+3+4 = 10$.",
+        "Bu `j <= 4` olsaydı geçerli olurdu.",
+        "Eksik."
+      ],
+      "solution": "İç döngü sırasıyla 1, 2, 3, 4 kez çalışır: $1 + 2 + 3 + 4 = 10$.",
+      "trap": "İç döngü üst sınırını sabit `4` sanıp $4 \\times 4 = 16$ işaretlemek."
+    },
+    {
+      "id": "p_w5_q4",
+      "type": "classic",
+      "topic": "W5: İç İçe Döngüler (Nested Loops & Desenler)",
+      "tags": [
+        "W5",
+        "Lab 5",
+        "Boşluk Doldurma",
+        "Çarpım Tablosu"
+      ],
+      "difficulty": "temel",
+      "prompt": "**[Lab 5 Soru 1 — Boşluk Doldurma]**\n`5 x 3 = 15` ... `5 x 7 = 35`, sonra `8 x 3 = 24` ... `14 x 7 = 98` çıktısını veren iç içe döngünün `(1)` ve `(2)` başlıklarını doldurun:\n```csharp\nfor ( ___(1)___ )\n{\n    for ( ___(2)___ )\n    {\n        Console.WriteLine(i + \" x \" + j + \" = \" + (i * j));\n    }\n}\n```",
+      "hint": "Sol çarpan `5, 8, 11, 14` (3'er artıyor); sağ çarpan her grupta `3, 4, 5, 6, 7`.",
+      "solution": "- **(1):** `int i = 5; i <= 14; i += 3`\n- **(2):** `int j = 3; j <= 7; j++`",
+      "rubric": [
+        "(1) int i = 5; i <= 14; i += 3 (+5 puan)",
+        "(2) int j = 3; j <= 7; j++ (+5 puan)"
+      ],
+      "trap": "Dış ve iç döngünün yerini ters yazmak (sıra bozulur)."
+    },
+    {
+      "id": "p_w5_q5",
+      "type": "classic",
+      "topic": "W5: İç İçe Döngüler (Nested Loops & Desenler)",
+      "tags": [
+        "W5",
+        "Lab 5",
+        "Kod Yazma",
+        "Math.Pow Yasak"
+      ],
+      "difficulty": "zor",
+      "prompt": "**[Lab 5 Soru 3 — Kod Yazma (`Math.Pow` Kullanmadan)]**\n`Math.Pow()` kullanmadan, iç içe döngüyle kullanıcıdan alınan `x` için $\\sum_{k=1}^{10} \\frac{x^k}{k!}$ toplamını hesaplayan C# kodunu yazın.",
+      "hint": "Her dış adımda (`k = 1..10`) `power = 1` ve `fact = 1` sıfırlayıp iç döngüde `j = 1..k` boyunca çarp (veya kümülatif güncelle).",
+      "solution": "```csharp\ndouble x = Convert.ToDouble(Console.ReadLine());\ndouble sum = 0;\nfor (int k = 1; k <= 10; k++)\n{\n    double power = 1, fact = 1;\n    for (int j = 1; j <= k; j++)\n    {\n        power *= x;\n        fact *= j;\n    }\n    sum += power / fact;\n}\nConsole.WriteLine(sum);\n```",
+      "rubric": [
+        "power ve fact değişkenlerini dış döngü içinde 1'e sıfırlama (+4 puan)",
+        "İç döngüde power *= x ve fact *= j (+4 puan)",
+        "sum += power / fact (+2 puan)"
+      ],
+      "trap": "`power` ve `fact` değişkenlerini döngü dışında tanımlayıp her `k` adımında `1`'e sıfırlamayı unutmak!"
+    },
+    {
+      "id": "p_w5_q6",
+      "type": "mcq",
+      "topic": "W5: İç İçe Döngüler (Nested Loops & Desenler)",
+      "tags": [
+        "W5",
+        "Lab 5",
+        "Desen",
+        "Satır-Sütun"
+      ],
+      "difficulty": "orta",
+      "prompt": "5 satırlık sağa yaslı yıldız üçgeni (`    *`, `   **`, `  ***`, ` ****`, `*****`) çizmek için `i` (`1..5`) satırında sırasıyla kaç boşluk ve kaç yıldız basılmalıdır?",
+      "options": [
+        "`i` boşluk, `5 - i` yıldız",
+        "`5 - i` boşluk, `i` yıldız",
+        "`5` boşluk, `i` yıldız",
+        "`i - 1` boşluk, `5 - i` yıldız"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Bu sola yaslı ters üçgen üretir.",
+        "Doğru — `i=1` iken 4 boşluk + 1 yıldız; `i=5` iken 0 boşluk + 5 yıldız.",
+        "Hep 5 boşluk bırakır, hizalanmaz.",
+        "5. satırda 0 yıldız olur."
+      ],
+      "solution": "Her satır toplam 5 karakterdir: `5 - i` adet boşluk ardından `i` adet `*`.",
+      "trap": "Boşluk döngüsü ile yıldız döngüsünü iç içe yazmak (ikisi **ardışık** iki iç döngü olmalıdır!)."
+    },
+    {
+      "id": "p_w6_q1",
+      "type": "mcq",
+      "topic": "W6: Tek Boyutlu Diziler (1D Arrays)",
+      "tags": [
+        "W6",
+        "İndeksleme",
+        "Hata"
+      ],
+      "difficulty": "temel",
+      "prompt": "`int[] a = new int[5];` şeklinde tanımlanan bir dizide `a[5] = 10;` yazarsak ne olur?",
+      "options": [
+        "Dizinin boyutu otomatik 6'ya büyür.",
+        "Son elemana 10 atanır.",
+        "Çalışma zamanında **`IndexOutOfRangeException`** hatası verir.",
+        "Derleme hatası verip program hiç derlenmez."
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "C# dizileri sabit boyutludur, otomatik büyümez.",
+        "Son eleman `a[4]`'tür (`Length - 1`).",
+        "Doğru — 5 elemanlı dizinin geçerli indeksleri `0, 1, 2, 3, 4`'tür; `a[5]` sınır dışıdır.",
+        "Sözdizimi geçerli olduğu için derlenir ama çalışınca hata fırlatır."
+      ],
+      "solution": "Boyutu `n` olan dizinin indeksleri `0` ile `n - 1` arasındadır. `a[a.Length]` her zaman `IndexOutOfRangeException` verir.",
+      "trap": "Döngü koşuluna `i <= a.Length` yazmak! Doğrusu her zaman `i < a.Length`."
+    },
+    {
+      "id": "p_w6_q2",
+      "type": "classic",
+      "topic": "W6: Tek Boyutlu Diziler (1D Arrays)",
+      "tags": [
+        "W6",
+        "Lab 6",
+        "Boşluk Doldurma",
+        "Paralel Dizi Sözlük"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 6 Soru 2 — Boşluk Doldurma: Paralel Dizi Sözlüğü]**\nKullanıcının girdiği İngilizce kelimeyi Türkçe karşılığına çeviren koddaki `(1)` ve `(2)` boşluklarını doldurun:\n```csharp\nstring[] English = {\"Apple\", \"Pear\", \"Cherry\", \"Banana\"};\nstring[] Turkish = {\"Elma\", \"Armut\", \"Kiraz\", \"Muz\"};\nstring word = Console.ReadLine();\nfor (int i = 0; i < English.Length; i++)\n{\n    if ( ___(1)___ )\n    {\n        Console.WriteLine( ___(2)___ );\n        break;\n    }\n}\n```",
+      "hint": "İki dizi aynı indekste eşleşiyor (`English[i]` $\\leftrightarrow$ `Turkish[i]`).",
+      "solution": "- **(1):** `English[i] == word` (veya `English[i].Equals(word)`)\n- **(2):** `Turkish[i]`",
+      "rubric": [
+        "(1) English[i] == word (+5 puan)",
+        "(2) Turkish[i] (+5 puan)"
+      ],
+      "trap": "`English == word` yazmak (dizi referansıyla string karşılaştırılamaz; `[i]` şart!)."
+    },
+    {
+      "id": "p_w6_q3",
+      "type": "classic",
+      "topic": "W6: Tek Boyutlu Diziler (1D Arrays)",
+      "tags": [
+        "W6",
+        "Final Alıştırması",
+        "Boşluk Doldurma",
+        "Winsorized Mean"
+      ],
+      "difficulty": "zor",
+      "prompt": "**[Final Alıştırması Soru 3 — Boşluk Doldurma: Winsorized Mean]**\nSıralı bir dizide en küçük (`a[0]`) ve en büyük (`a[Length-1]`) uç değerleri, kendilerine en yakın komşularıyla (`a[1]` ve `a[Length-2]`) değiştirip ortalamayı bulan koddaki boşlukları doldurun:\n```csharp\nint[] a = {1, 5, 7, 8, 9, 10, 14};\ndouble sum = ___(1)___;\nfor (int i = 1; i < ___(2)___; i++)\n    sum += a[i];\ndouble winsorized = sum / ___(3)___;\nConsole.WriteLine(winsorized);\n```",
+      "hint": "Döngü `1` ile `a.Length - 2` arasını topluyor; eksik olan baştaki ve sondaki yerine konulan iki komşu eleman (`a[1] + a[a.Length - 2]`)!",
+      "solution": "- **(1):** `a[1] + a[a.Length - 2]`\n- **(2):** `a.Length - 1`\n- **(3):** `a.Length`\n(Kontrol: `(5 + 5 + 7 + 8 + 9 + 10 + 10) / 7 = 54 / 7 = 7.714...`)",
+      "rubric": [
+        "(1) a[1] + a[a.Length - 2] (+4 puan)",
+        "(2) a.Length - 1 (+3 puan)",
+        "(3) a.Length (+3 puan)"
+      ],
+      "trap": "Paydaya `a.Length - 2` yazmak! Winsorized mean'de eleman sayısı azalmaz, uçlar komşusuyla değiştirilir."
+    },
+    {
+      "id": "p_w6_q4",
+      "type": "classic",
+      "topic": "W6: Tek Boyutlu Diziler (1D Arrays)",
+      "tags": [
+        "W6",
+        "Final Alıştırması",
+        "Boşluk Doldurma",
+        "Harmonik Ortalama"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Final Alıştırması Soru 4 — Boşluk Doldurma: Harmonik Ortalama]**\nBir `double[] a` dizisinin harmonik ortalamasını ($H = \\frac{n}{\\sum \\frac{1}{a_i}}$) hesaplayan koddaki `(1)` ve `(2)` boşluklarını doldurun:\n```csharp\ndouble[] a = {13.5, 14.5, 14.8, 15.2, 16.1};\ndouble sum = 0;\nfor (int i = 0; i < a.Length; i++)\n    sum += ___(1)___;\ndouble harmonicMean = ___(2)___;\n```",
+      "hint": "Her elemanın çarpmaya göre tersini topla, sonra eleman sayısını toplama böl!",
+      "solution": "- **(1):** `1.0 / a[i]`\n- **(2):** `a.Length / sum`",
+      "rubric": [
+        "(1) 1.0 / a[i] (+5 puan)",
+        "(2) a.Length / sum (+5 puan)"
+      ],
+      "trap": "Son adımda `sum / a.Length` diye ters bölmek."
+    },
+    {
+      "id": "p_w6_q5",
+      "type": "classic",
+      "topic": "W6: Tek Boyutlu Diziler (1D Arrays)",
+      "tags": [
+        "W6",
+        "Final Alıştırması",
+        "Boşluk Doldurma",
+        "Medyan"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Final Alıştırması Soru 7 — Boşluk Doldurma: Medyan]**\nSıralı bir `int[] a` dizisinin medyanını (eleman sayısı tekse ortadaki, çiftse ortadaki ikisinin ortalaması) bulan koddaki boşlukları doldurun:\n```csharp\nint n = a.Length;\ndouble median;\nif (n % 2 == 1)\n    median = ___(1)___;\nelse\n    median = ___(2)___;\n```",
+      "hint": "Çift uzunlukta (ör. `n=6`, indeksler `0..5`) ortadaki iki eleman `a[2]` ve `a[3]`, yani `a[n/2 - 1]` ve `a[n/2]`! Bölmede `2.0` kullan!",
+      "solution": "- **(1):** `a[n / 2]`\n- **(2):** `(a[n / 2 - 1] + a[n / 2]) / 2.0`",
+      "rubric": [
+        "(1) a[n / 2] (+4 puan)",
+        "(2) (a[n / 2 - 1] + a[n / 2]) / 2.0 (+6 puan)"
+      ],
+      "trap": "`/ 2` yazıp tam sayı bölmesiyle `.5` kısmını kaybetmek veya `a[n/2]` ile `a[n/2 + 1]` almak!"
+    },
+    {
+      "id": "p_w6_q6",
+      "type": "classic",
+      "topic": "W6: Tek Boyutlu Diziler (1D Arrays)",
+      "tags": [
+        "W6",
+        "Çıktı Tahmini",
+        "1D Dizi"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Kod Çıktısı Tahmini]**\nAşağıdaki C# kodunun çıktısı nedir?\n```csharp\nint[] arr = {2, 5, 8, 3, 10};\nint m = arr[0];\nfor (int i = 1; i < arr.Length; i++)\n{\n    if (arr[i] % 2 == 0 && arr[i] > m)\n        m = arr[i];\n}\nConsole.WriteLine(m);\n```",
+      "hint": "Dizi elemanlarından hem çift hem `m`'den büyük olanları takip et.",
+      "solution": "- Başlangıç: `m = 2`\n- `i=1 (5)`: tek\n- `i=2 (8)`: çift ve `8 > 2` $\\implies$ `m = 8`\n- `i=3 (3)`: tek\n- `i=4 (10)`: çift ve `10 > 8` $\\implies$ `m = 10`\n\n**Çıktı:** `10`",
+      "rubric": [
+        "Adım adım izleme ve doğru çıktı 10 (+10 puan)"
+      ],
+      "trap": "Dizinin ilk elemanı `arr[0]` tek sayı olsaydı (ör. `99`), `m = arr[0]` başlangıcı hatalı sonuç verebilirdi!"
+    },
+    {
+      "id": "p_w6_q7",
+      "type": "mcq",
+      "topic": "W6: Tek Boyutlu Diziler (1D Arrays)",
+      "tags": [
+        "W6",
+        "Lab 6",
+        "Ortalama Üstü Yüzde"
+      ],
+      "difficulty": "temel",
+      "prompt": "`int[] nums = {10, 20, 30, 40};` dizisinde ortalamadan **kesin büyük (`>`)** olan elemanların yüzdesi kaçtır (Lab 6 Soru 4 mantığı)?",
+      "options": [
+        "%25",
+        "%50",
+        "%75",
+        "%100"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "1 eleman değil, 2 eleman büyük.",
+        "Doğru — Ortalama $= 100 / 4 = 25$; 25'ten büyük olanlar `30` ve `40` (2/4 = %50).",
+        "20 ortalamadan küçük.",
+        "Hepsi büyük değil."
+      ],
+      "solution": "Ortalama $25.0$; `30` ve `40` olmak üzere 2 eleman büyük $\\implies (2.0 / 4) \\times 100 = 50\\%$.",
+      "trap": "C#'ta `(count / nums.Length) * 100` yazmak! İkisi de `int` olduğu için `2 / 4 = 0` ve sonuç `%0` çıkar; `(double)count / nums.Length * 100` yazılmalıdır!"
+    },
+    {
+      "id": "p_w7_q1",
+      "type": "mcq",
+      "topic": "W7: İki Boyutlu Diziler & Matrisler (2D Arrays)",
+      "tags": [
+        "W7",
+        "GetLength",
+        "Length",
+        "Sınav Klasiği"
+      ],
+      "difficulty": "temel",
+      "prompt": "`int[,] m = new int[3, 5];` matrisi için `m.GetLength(0)`, `m.GetLength(1)` ve `m.Length` değerleri sırasıyla nedir?",
+      "options": [
+        "`3`, `5`, `8`",
+        "`3`, `5`, `15`",
+        "`5`, `3`, `15`",
+        "`2`, `5`, `15`"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "`Length` toplam eleman sayısıdır ($3 \\times 5 = 15$), toplamları değil.",
+        "Doğru — `GetLength(0)` satır sayısı (`3`), `GetLength(1)` sütun sayısı (`5`), `Length` toplam eleman sayısı (`15`).",
+        "0. boyut satır, 1. boyut sütundur.",
+        "`GetLength(0)` 3'tür (`Rank` 2'dir)."
+      ],
+      "solution": "2D C# matrisinde `GetLength(0)` = satır sayısı, `GetLength(1)` = sütun sayısı, `Length` = satır $\\times$ sütun.",
+      "trap": "2D dizide satır sayısı için `m.Length` yazmak! `m.Length` 15 verir ve `IndexOutOfRangeException` patlatır!"
+    },
+    {
+      "id": "p_w7_q2",
+      "type": "classic",
+      "topic": "W7: İki Boyutlu Diziler & Matrisler (2D Arrays)",
+      "tags": [
+        "W7",
+        "Final Alıştırması",
+        "Boşluk Doldurma",
+        "Conference Matrix"
+      ],
+      "difficulty": "zor",
+      "prompt": "**[Final Alıştırması Soru 1 — Boşluk Doldurma: Conference Matrix]**\nKare matrisin ana köşegeninde `0`, köşegen dışında yalnızca `+1` veya `-1` olup olmadığını kontrol eden koddaki `(1)` ve `(2)` boşluklarını doldurun:\n```csharp\nbool flag = a.GetLength(0) == a.GetLength(1);\nfor (int i = 0; i < a.GetLength(0) && flag; i++)\n{\n    for (int j = 0; j < a.GetLength(1); j++)\n    {\n        if ( ___(1)___ )\n            flag = false;\n        else if ( ___(2)___ )\n            flag = false;\n    }\n}\nConsole.WriteLine(flag);\n```",
+      "hint": "Köşegendeyken (`i == j`) `0` değilse bozar; köşegen dışındayken (`i != j`) hem `1`'den hem `-1`'den farklıysa (`&&`!) bozar!",
+      "solution": "- **(1):** `i == j && a[i, j] != 0`\n- **(2):** `i != j && a[i, j] != 1 && a[i, j] != -1`",
+      "rubric": [
+        "(1) i == j && a[i, j] != 0 (+4 puan)",
+        "(2) i != j && a[i, j] != 1 && a[i, j] != -1 (&& kullanımı!) (+6 puan)"
+      ],
+      "trap": "`a[i, j] != 1 || a[i, j] != -1` yazmak! Her sayı ya `1`'den ya `-1`'den farklı olduğu için `||` koşulu HER ZAMAN `true` olur ve `flag` hep `false` çıkar!"
+    },
+    {
+      "id": "p_w7_q3",
+      "type": "classic",
+      "topic": "W7: İki Boyutlu Diziler & Matrisler (2D Arrays)",
+      "tags": [
+        "W7",
+        "Final Alıştırması",
+        "Boşluk Doldurma",
+        "Redheffer Matrix"
+      ],
+      "difficulty": "zor",
+      "prompt": "**[Final Alıştırması Soru 2 — Boşluk Doldurma: Redheffer Matrix]**\nRedheffer matrisinde 1-tabanlı konumda `j == 0` (ilk sütun) veya `(i+1)` sayısı `(j+1)`'i tam bölüyorsa eleman `1`, aksi halde `0`'dır. Boşlukları doldurun:\n```csharp\nbool flag = a.GetLength(0) == a.GetLength(1);\nfor (int i = 0; i < a.GetLength(0) && flag; i++)\n{\n    for (int j = 0; j < a.GetLength(1); j++)\n    {\n        int expected;\n        if ( ___(1)___ )\n            expected = 1;\n        else\n            expected = 0;\n        if ( ___(2)___ ) flag = false;\n    }\n}\n```",
+      "hint": "0-tabanlı indekslerde `i+1` satırı, `j+1` sütunu temsil eder: `(j + 1) % (i + 1) == 0`!",
+      "solution": "- **(1):** `j == 0 || (j + 1) % (i + 1) == 0`\n- **(2):** `a[i, j] != expected`",
+      "rubric": [
+        "(1) j == 0 || (j + 1) % (i + 1) == 0 (+6 puan)",
+        "(2) a[i, j] != expected (+4 puan)"
+      ],
+      "trap": "`j % i == 0` yazmak! `i = 0` iken **sıfıra bölme (`DivideByZeroException`)** hatası verir!"
+    },
+    {
+      "id": "p_w7_q4",
+      "type": "classic",
+      "topic": "W7: İki Boyutlu Diziler & Matrisler (2D Arrays)",
+      "tags": [
+        "W7",
+        "Lab 7",
+        "Boşluk Doldurma",
+        "Anti-Identity Matrix"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 7 Soru 5 — Boşluk Doldurma: Anti-Identity (Ters Birim) Matris]**\nTers köşegeninde (`i + j == n - 1`) `1`, diğer tüm hücrelerde `0` bulunan $n \\times n$ kare matrisi doğrulayan koddaki boşlukları doldurun:\n```csharp\nint n = a.GetLength(0);\nbool ok = (n == a.GetLength(1));\nfor (int i = 0; i < n && ok; i++)\n    for (int j = 0; j < n; j++)\n        if ( ___(1)___ ) { if (a[i, j] != 1) ok = false; }\n        else { if ( ___(2)___ ) ok = false; }\n```",
+      "hint": "Ters köşegen (anti-diagonal) koşulu: satır + sütun = `n - 1`!",
+      "solution": "- **(1):** `i + j == n - 1`\n- **(2):** `a[i, j] != 0`",
+      "rubric": [
+        "(1) i + j == n - 1 (+6 puan)",
+        "(2) a[i, j] != 0 (+4 puan)"
+      ],
+      "trap": "`i + j == n` yazmak (0-tabanlı indekslemede `n - 1` olmalıdır!)."
+    },
+    {
+      "id": "p_w7_q5",
+      "type": "classic",
+      "topic": "W7: İki Boyutlu Diziler & Matrisler (2D Arrays)",
+      "tags": [
+        "W7",
+        "Final Alıştırması",
+        "Boşluk Doldurma",
+        "Satır Toplamı"
+      ],
+      "difficulty": "temel",
+      "prompt": "**[Final Alıştırması Soru 5 — Boşluk Doldurma]**\nKullanıcıdan 1-tabanlı iki satır numarası `x` ve `y` (ör. `2` ve `6`) alıp `a` matrisinin `x.` ve `y.` satırlarındaki tüm elemanların toplamını bulan koddaki boşluğu doldurun:\n```csharp\nint sum = 0;\nfor (int j = 0; j < a.GetLength(1); j++)\n{\n    sum += ___(1)___;\n}\nConsole.WriteLine(sum);\n```",
+      "hint": "Kullanıcı 1-tabanlı satır numarası giriyor (`2` $\\to$ indeks `1`, `6` $\\to$ indeks `5`)!",
+      "solution": "- **(1):** `a[x - 1, j] + a[y - 1, j]`",
+      "rubric": [
+        "1-tabanlı -> 0-tabanlı dönüşüm (x-1, y-1) (+5 puan)",
+        "Doğru sütun indeksi j (+5 puan)"
+      ],
+      "trap": "`a[x, j] + a[y, j]` yazmak — `y = 6` girildiğinde 6 satırlı matriste `IndexOutOfRangeException` patlatır!"
+    },
+    {
+      "id": "p_w7_q6",
+      "type": "classic",
+      "topic": "W7: İki Boyutlu Diziler & Matrisler (2D Arrays)",
+      "tags": [
+        "W7",
+        "Lab 7",
+        "Kod Yazma",
+        "Signature & Scalar Matrix"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 7 Soru 4 — Kod Yazma: Scalar Matrix Kontrolü]**\nVerilen `int[,] a` matrisinin **Skaler Matris** (kare, köşegen dışı tüm elemanları `0` ve ana köşegendeki tüm elemanları birbirine eşit) olup olmadığını `true` / `false` olarak yazdıran C# kodunu yazın.",
+      "hint": "Referans köşegen değeri olarak `int diag = a[0, 0];` al, tüm `(i, j)` hücrelerini kontrol et!",
+      "solution": "```csharp\nbool isScalar = a.GetLength(0) == a.GetLength(1);\nint diag = a[0, 0];\nfor (int i = 0; i < a.GetLength(0) && isScalar; i++)\n{\n    for (int j = 0; j < a.GetLength(1); j++)\n    {\n        if (i == j && a[i, j] != diag) isScalar = false;\n        else if (i != j && a[i, j] != 0) isScalar = false;\n    }\n}\nConsole.WriteLine(isScalar);\n```",
+      "rubric": [
+        "Kare matris ve diag = a[0,0] referansı (+3 puan)",
+        "Köşegen eşitlik ve köşegen dışı 0 kontrolü (+5 puan)",
+        "flag mantığıyla doğru true/false çıktısı (+2 puan)"
+      ],
+      "trap": "İç döngüde `else isScalar = true;` yazmak! Önceki hatalı hücreyi `true` ile ezmiş olursun — `flag` sadece bozulduğunda `false` yapılır!"
+    },
+    {
+      "id": "p_w7_q7",
+      "type": "classic",
+      "topic": "W7: İki Boyutlu Diziler & Matrisler (2D Arrays)",
+      "tags": [
+        "W7",
+        "Çıktı Tahmini",
+        "Matris İzleme"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Kod Çıktısı Tahmini]**\nAşağıdaki C# kodunun çıktısı nedir?\n```csharp\nint[,] m = { {1, 2, 3}, {4, 5, 6}, {7, 8, 9} };\nint s = 0;\nfor (int i = 0; i < 3; i++)\n    s += m[i, 2 - i];\nConsole.WriteLine(s);\n```",
+      "hint": "`i=0 -> m[0,2]`, `i=1 -> m[1,1]`, `i=2 -> m[2,0]` (ters köşegen toplamı!).",
+      "solution": "`m[0, 2] = 3`, `m[1, 1] = 5`, `m[2, 0] = 7` $\\implies s = 3 + 5 + 7 = \\mathbf{15}$.",
+      "rubric": [
+        "3, 5, 7 elemanlarını doğru seçip 15 bulma (+10 puan)"
+      ],
+      "trap": "Ana köşegenle (`1 + 5 + 9 = 15`) aynı çıkması tesadüf; hangi indekslere erişildiğini mutlaka izle!"
+    },
+    {
+      "id": "p_w7_q8",
+      "type": "mcq",
+      "topic": "W7: İki Boyutlu Diziler & Matrisler (2D Arrays)",
+      "tags": [
+        "W7",
+        "Final Alıştırması",
+        "Bidiagonal Matrix"
+      ],
+      "difficulty": "orta",
+      "prompt": "Bir üst **Bidiagonal (çift köşegenli)** kare matriste sıfırdan farklı elemanlar yalnızca ana köşegen (`i == j`) ve hemen üzerindeki köşegende bulunabilir. Hemen üzerindeki köşegenin indeks şartı hangisidir?",
+      "options": [
+        "`j == i - 1`",
+        "`j == i + 1`",
+        "`i + j == n - 1`",
+        "`j > i`"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "`j == i - 1` ana köşegenin hemen **altındaki** (alt bidiagonal) köşegendir.",
+        "Doğru — `(0,1), (1,2), (2,3)...` hücreleri `j == i + 1` şartını sağlar.",
+        "Bu ters köşegendir.",
+        "Bu tüm üst üçgeni kapsar."
+      ],
+      "solution": "Üst komşu köşegende sütun indeksi satır indeksinden 1 fazladır: `j == i + 1` (sıfır olması gereken yerler: `j != i && j != i + 1`).",
+      "trap": "Üst (`j == i + 1`) ile alt (`i == j + 1`) köşegeni karıştırmak."
+    },
+    {
+      "id": "p_w8_q1",
+      "type": "mcq",
+      "topic": "W8: Prosedürler & Fonksiyonlar (void vs return)",
+      "tags": [
+        "W8",
+        "Teorik",
+        "Procedure vs Function"
+      ],
+      "difficulty": "temel",
+      "prompt": "Derste (W8) işlendiği üzere **Procedure (`void`)** ile **Function (değer döndüren metot)** arasındaki temel fark nedir?",
+      "options": [
+        "Procedure parametre alamaz, Function alabilir.",
+        "Procedure yalnızca bir işi yapar ve değer döndürmez (`void`); Function ise mutlaka bir dönüş tipine sahiptir ve `return` ile çağırana değer döndürür.",
+        "Function içinde `Console.WriteLine` kullanılamaz.",
+        "Procedure `Main` içinden çağrılamaz."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "İkisi de istediği kadar parametre alabilir.",
+        "Doğru — `static void PrintShape()` bir prosedürdür; `static bool IsMagic(int n)` bir fonksiyondur.",
+        "Kullanılabilir (genellikle değer döndürmek tercih edilse de yasak değildir).",
+        "İkisi de `Main` içinden çağrılabilir."
+      ],
+      "solution": "**Procedure (`void`)** değer döndürmez; **Function (`int`, `bool`, `double`, ...)** dönüş tipine uygun bir değeri `return` ile geri döndürür.",
+      "trap": "`void` metot içinde `return x;` yazmaya çalışmak (derleme hatası verir!)."
+    },
+    {
+      "id": "p_w8_q2",
+      "type": "classic",
+      "topic": "W8: Prosedürler & Fonksiyonlar (void vs return)",
+      "tags": [
+        "W8",
+        "Lab 8",
+        "Boşluk Doldurma",
+        "Magic Number"
+      ],
+      "difficulty": "temel",
+      "prompt": "**[Lab 8 Soru 2 — Boşluk Doldurma: Magic Number Fonksiyonu]**\nİki basamaklı bir sayının rakamları toplamı `10` ise `true`, değilse `false` döndüren fonksiyonun boşluklarını doldurun:\n```csharp\nstatic ___(1)___ IsMagic(int n)\n{\n    int sum = (n / 10) + (n % 10);\n    return ___(2)___;\n}\n```",
+      "hint": "Dönüş tipi `bool`; `sum == 10` ifadesi zaten `true` veya `false` üretir!",
+      "solution": "- **(1):** `bool`\n- **(2):** `sum == 10`",
+      "rubric": [
+        "(1) bool dönüş tipi (+5 puan)",
+        "(2) sum == 10 (+5 puan)"
+      ],
+      "trap": "Dönüş tipini `void` yazıp içinde `return` kullanmak."
+    },
+    {
+      "id": "p_w8_q3",
+      "type": "classic",
+      "topic": "W8: Prosedürler & Fonksiyonlar (void vs return)",
+      "tags": [
+        "W8",
+        "Lab 8",
+        "Kod Yazma",
+        "DNA Complement"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 8 Soru 3 — Kod Yazma: DNA Tamamlayıcı Prosedürü]**\nParametre olarak `char[] dna` alan ve dizideki her harfi tamamlayıcısıyla (`A↔T`, `G↔C`) değiştirip ekrana yazdıran `static void ComplementDNA(char[] dna)` prosedürünü yazın.",
+      "hint": "`switch (dna[i])` veya `if-else if` kullan! DİKKAT: Ardışık ayrı `if`'ler yazarsan `A -> T` yaptıktan sonra hemen alttaki `if (dna[i]=='T')` onu tekrar `A`'ya çevirir!",
+      "solution": "```csharp\nstatic void ComplementDNA(char[] dna)\n{\n    for (int i = 0; i < dna.Length; i++)\n    {\n        if (dna[i] == 'A') dna[i] = 'T';\n        else if (dna[i] == 'T') dna[i] = 'A';\n        else if (dna[i] == 'G') dna[i] = 'C';\n        else if (dna[i] == 'C') dna[i] = 'G';\n    }\n    for (int i = 0; i < dna.Length; i++)\n        Console.Write(dna[i]);\n    Console.WriteLine();\n}\n```",
+      "rubric": [
+        "static void ComplementDNA(char[] dna) imzası (+2 puan)",
+        "if / else if (veya switch) ile A<->T, G<->C değişimi (+6 puan)",
+        "Güncellenmiş diziyi yazdırma (+2 puan)"
+      ],
+      "trap": "`else if` yerine bağımsız `if` blokları yazmak! O zaman `'A'` önce `'T'` olur, bir alt satırda tekrar `'A'`'ya döner!"
+    },
+    {
+      "id": "p_w8_q4",
+      "type": "classic",
+      "topic": "W8: Prosedürler & Fonksiyonlar (void vs return)",
+      "tags": [
+        "W8",
+        "Lab 8",
+        "Boşluk Doldurma",
+        "Baştan-Sondan Yazdırma"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 8 Soru 4 — Boşluk Doldurma]**\n`{1, 2, 3, 4, 5, 6}` dizisini bir baştan bir sondan (`1 6 2 5 3 4`) yazdıran prosedürdeki boşlukları doldurun:\n```csharp\nstatic void PrintEnds(int[] a)\n{\n    for (int i = 0; i < ___(1)___; i++)\n    {\n        Console.Write(a[i] + \" \" + a[ ___(2)___ ] + \" \");\n    }\n}\n```",
+      "hint": "Dizi çift uzunluklu; döngü yarıya kadar gider (`a.Length / 2`), simetrik karşı indeks `a.Length - 1 - i`!",
+      "solution": "- **(1):** `a.Length / 2`\n- **(2):** `a.Length - 1 - i`",
+      "rubric": [
+        "(1) a.Length / 2 (+5 puan)",
+        "(2) a.Length - 1 - i (+5 puan)"
+      ],
+      "trap": "`i < a.Length` yazarsan her eleman 2 kez yazılır (`1 6 2 5 3 4 4 3 5 2 6 1`); `a.Length - i` yazarsan `i=0`'da `IndexOutOfRangeException` patlar!"
+    },
+    {
+      "id": "p_w8_q5",
+      "type": "classic",
+      "topic": "W8: Prosedürler & Fonksiyonlar (void vs return)",
+      "tags": [
+        "W8",
+        "Lab 8",
+        "Boşluk Doldurma",
+        "Yarı Toplam"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 8 Soru 5 — Boşluk Doldurma]**\nÇift uzunluklu bir dizinin ilk yarısının toplamı ile ikinci yarısının toplamının eşit olup olmadığını döndüren fonksiyondaki boşlukları doldurun:\n```csharp\nstatic bool EqualHalves(int[] a)\n{\n    int half = a.Length / 2;\n    int left = 0, right = 0;\n    for (int i = 0; i < half; i++)\n    {\n        left += a[i];\n        right += a[ ___(1)___ ];\n    }\n    return ___(2)___;\n}\n```",
+      "hint": "İkinci yarı `half` indeksinden başlar: `a[i + half]`!",
+      "solution": "- **(1):** `i + half`\n- **(2):** `left == right`",
+      "rubric": [
+        "(1) i + half (+6 puan)",
+        "(2) left == right (+4 puan)"
+      ],
+      "trap": "İkinci yarı için `a[half]` (sabit) yazmak."
+    },
+    {
+      "id": "p_w8_q6",
+      "type": "classic",
+      "topic": "W8: Prosedürler & Fonksiyonlar (void vs return)",
+      "tags": [
+        "W8",
+        "Çıktı Tahmini",
+        "Value vs Reference"
+      ],
+      "difficulty": "zor",
+      "prompt": "**[Kod Çıktısı Tahmini — Değer Tipi vs Dizi Referansı]**\nAşağıdaki C# programının ekrana yazdıracağı tam çıktı nedir?\n```csharp\nstatic void Change(int x, int[] arr)\n{\n    x = 99;\n    arr[0] = 99;\n}\nstatic void Main()\n{\n    int n = 5;\n    int[] nums = {5, 10};\n    Change(n, nums);\n    Console.WriteLine(n + \" \" + nums[0]);\n}\n```",
+      "hint": "`int` değer tipidir (kopyası gider); `int[]` dizi ise referans tipidir (orijinal dizi değişir)!",
+      "solution": "- `n` (`int`) değerle geçer (pass-by-value): `Change` içindeki `x = 99` orijinal `n`'yi değiştirmez $\\implies n = 5$.\n- `nums` (`int[]`) referans tipidir: `arr[0] = 99` doğrudan orijinal diziyi değiştirir $\\implies nums[0] = 99$.\n\n**Çıktı:** `5 99`",
+      "rubric": [
+        "n'nin 5 kaldığını bilme (+5 puan)",
+        "nums[0]'ın 99 olduğunu bilme -> 5 99 (+5 puan)"
+      ],
+      "trap": "İkisinin de değiştiğini (`99 99`) veya ikisinin de değişmediğini (`5 5`) sanmak!"
+    },
+    {
+      "id": "p_w8_q7",
+      "type": "mcq",
+      "topic": "W8: Prosedürler & Fonksiyonlar (void vs return)",
+      "tags": [
+        "W8",
+        "Parametreler",
+        "Scope"
+      ],
+      "difficulty": "temel",
+      "prompt": "Aşağıdaki metot tanımında derleme hatası neden oluşur?\n```csharp\nstatic int MaxOfTwo(int a, int b)\n{\n    if (a > b) return a;\n    else if (b > a) return b;\n}\n```",
+      "options": [
+        "`int` parametresi 2 tane olamaz.",
+        "Tüm kod yolları değer döndürmüyor (`a == b` durumunda `return` yok!).",
+        "`static` kelimesi kullanılmamalıdır.",
+        "`else if` içinde `return` yazılamaz."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "İstediğin kadar parametre olabilir.",
+        "Doğru — C# derleyicisi `not all code paths return a value` hatası verir; `else return b;` yazılmalıdır.",
+        "`Main` `static` olduğu için çağırdığı metotlar da `static` olmalıdır.",
+        "`else if` içinde `return` tamamen geçerlidir."
+      ],
+      "solution": "Değer döndüren fonksiyonlarda istisnasız **her olasılıkta** bir `return` çalışmalıdır (`a == b` durumu açıkta kalmıştır).",
+      "trap": "`if / else if` yazıp son `else` dalını unutmak."
+    },
+    {
+      "id": "p_w8_q8",
+      "type": "mcq",
+      "topic": "W8: Prosedürler & Fonksiyonlar (void vs return)",
+      "tags": [
+        "W8",
+        "Main Çağrısı",
+        "Syntax"
+      ],
+      "difficulty": "temel",
+      "prompt": "`static double Area(double r)` şeklinde tanımlanmış bir fonksiyon `Main` içinden hangi şekilde **DOĞRU** çağrılır?",
+      "options": [
+        "`double a = Area(double 5.0);`",
+        "`double a = Area(5.0);`",
+        "`Area(double r = 5.0);`",
+        "`void a = Area(5.0);`"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Fonksiyon çağırırken argümanın başına tip adı (`double`) yazılmaz!",
+        "Doğru — yalnızca değer/değişken verilir ve dönen değer uygun tipe atanır.",
+        "Çağrıda tip adı yazılmaz.",
+        "`void` bir değişken tipi değildir."
+      ],
+      "solution": "Fonksiyon tanımında parametre tipi yazılır; fonksiyon **çağrısında** tip adı yazılmaz (`Area(5.0)`).",
+      "trap": "Sınavda kağıt üzerinde çağrı yazarken `Area(double r)` diye parametre tipini tekrar yazmak!"
+    },
+    {
+      "id": "p_w9_q1",
+      "type": "mcq",
+      "topic": "W9: Karakterler & String İşlemleri",
+      "tags": [
+        "W9",
+        "Substring",
+        "Sınav Klasiği"
+      ],
+      "difficulty": "orta",
+      "prompt": "`string s = \"Computer\";` için `s.Substring(3, 4)` ifadesi hangi string'i döndürür?",
+      "options": [
+        "`\"pu\"`",
+        "`\"pute\"`",
+        "`\"mput\"`",
+        "`\"puter\"`"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "İkinci parametre bitiş indeksi DEĞİL, uzunluktur!",
+        "Doğru — indeks 3 (`'p'`) ile başlar ve **4 karakter** alır: `'p','u','t','e'` $\\implies$ `\"pute\"`.",
+        "İndeks 2'den başlar (`C=0, o=1, m=2, p=3`).",
+        "Bu 5 karakter (`s.Substring(3)`)."
+      ],
+      "solution": "C# `Substring(startIndex, length)` metodunda **1. parametre başlangıç indeksi, 2. parametre karakter sayısıdır** (Java/Python'daki bitiş indeksi değildir!).",
+      "trap": "`Substring(3, 4)` ifadesini '3. indeksten 4. indekse kadar' sanmak — C#'ta 2. parametre **UZUNLUKTUR**!"
+    },
+    {
+      "id": "p_w9_q2",
+      "type": "classic",
+      "topic": "W9: Karakterler & String İşlemleri",
+      "tags": [
+        "W9",
+        "Lab 9",
+        "Çıktı Tahmini"
+      ],
+      "difficulty": "temel",
+      "prompt": "**[Lab 9 Soru 1 — Kod Çıktısı Tahmini]**\nAşağıdaki C# kodunun tam çıktısı nedir?\n```csharp\nstring str = \"Algorithm\";\nfor (int i = 0; i < str.Length; i += 3)\n    Console.Write(str[i]);\n```",
+      "hint": "İndeksler: `0:'A', 1:'l', 2:'g', 3:'o', 4:'r', 5:'i', 6:'t', 7:'h', 8:'m'` (`Length = 9`).",
+      "solution": "`i = 0` (`'A'`), `i = 3` (`'o'`), `i = 6` (`'t'`), `i = 9` (durur).\n**Çıktı:** `Aot`",
+      "rubric": [
+        "0, 3, 6 indekslerini doğru bulup Aot yazma (+10 puan)"
+      ],
+      "trap": "1-tabanlı indeksleyip `g`, `i`, `m` almak."
+    },
+    {
+      "id": "p_w9_q3",
+      "type": "classic",
+      "topic": "W9: Karakterler & String İşlemleri",
+      "tags": [
+        "W9",
+        "Lab 9",
+        "Boşluk Doldurma",
+        "Split & En Uzun Kelime"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 9 Soru 3 — Boşluk Doldurma: En Uzun Kelime]**\nBir cümledeki en uzun kelimeleri bulan koddaki `(1)`, `(2)` ve `(3)` boşluklarını doldurun:\n```csharp\nstring input = \"Bugun hava cok guzel\";\nstring[] words = input.___(1)___;\nint max = 0;\nfor (int i = 0; i < words.Length; i++)\n    if (words[i].___(2)___ > max)\n        max = words[i].Length;\nfor (int i = 0; i < words.Length; i++)\n    if ( ___(3)___ )\n        Console.WriteLine(words[i]);\n```",
+      "hint": "Boşluktan bölmek için `Split(' ')`, kelime uzunluğu `.Length`!",
+      "solution": "- **(1):** `Split(' ')`\n- **(2):** `Length`\n- **(3):** `words[i].Length == max`",
+      "rubric": [
+        "(1) Split(' ') (+4 puan)",
+        "(2) Length (+3 puan)",
+        "(3) words[i].Length == max (+3 puan)"
+      ],
+      "trap": "C#'ta `Length()` diye parantez koymak! C#'ta `Length` bir **özelliktir (property)**, parantezsiz yazılır (`Length`)."
+    },
+    {
+      "id": "p_w9_q4",
+      "type": "classic",
+      "topic": "W9: Karakterler & String İşlemleri",
+      "tags": [
+        "W9",
+        "Lab 9",
+        "Boşluk Doldurma",
+        "Kelime Ters Çevirme"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 9 Soru 4 — Boşluk Doldurma: Her Kelimeyi Ters Çevir]**\n`\"The answer is true\"` cümlesindeki her kelimeyi kendi içinde ters çevirip (`\"ehT rewsna si eurt \"`) yazdıran koddaki boşlukları doldurun:\n```csharp\nstring[] words = input.Split(' ');\nstring output = \"\";\nfor (int i = 0; i < words.Length; i++)\n{\n    string rev = \"\";\n    for (int j = ___(1)___; j >= 0; j--)\n        rev += ___(2)___;\n    output += rev + \" \";\n}\n```",
+      "hint": "Kelimenin son karakterinin indeksi `words[i].Length - 1`; `j.` karakter `words[i][j]`!",
+      "solution": "- **(1):** `words[i].Length - 1`\n- **(2):** `words[i][j]`",
+      "rubric": [
+        "(1) words[i].Length - 1 (+5 puan)",
+        "(2) words[i][j] (+5 puan)"
+      ],
+      "trap": "`words[i].Length` ile başlayıp `IndexOutOfRangeException` almak!"
+    },
+    {
+      "id": "p_w9_q5",
+      "type": "mcq",
+      "topic": "W9: Karakterler & String İşlemleri",
+      "tags": [
+        "W9",
+        "String Immutability",
+        "char vs string"
+      ],
+      "difficulty": "orta",
+      "prompt": "C# dilinde `string s = \"Hello\";` tanımlandıktan sonra `s[0] = 'J';` yazarsak ne olur?",
+      "options": [
+        "`s` değeri `\"Jello\"` olur.",
+        "Çalışma zamanında sessizce yok sayılır.",
+        "Derleme hatası verir çünkü C#'ta `string` **değiştirilemez (immutable)** yapıdadır (`s[0]` salt-okunurdur).",
+        "`'J'` tek tırnak yerine çift tırnak olsaydı çalışırdı."
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "String karakterleri doğrudan atamayla değiştirilemez.",
+        "Sessizce geçmez, derlenmez!",
+        "Doğru — Lab 9 Soru 2'de karakter değiştirmek için bu yüzden `Substring` ile yeni string oluşturulur!",
+        "Çift tırnak da çalışmaz."
+      ],
+      "solution": "C#'ta `string` **immutable** (değiştirilemez) tiptir: `s[0]` okunabilir ama üzerine yazılamaz. Değişiklik için `Substring`, `Replace` veya `char[]` kullanılır.",
+      "trap": "Sınavda `s[i] = 'X';` yazıp string değiştirmeye çalışmak!"
+    },
+    {
+      "id": "p_w9_q6",
+      "type": "mcq",
+      "topic": "W9: Karakterler & String İşlemleri",
+      "tags": [
+        "W9",
+        "IndexOf",
+        "String Metotları"
+      ],
+      "difficulty": "temel",
+      "prompt": "`string s = \"banana\";` için `s.IndexOf(\"na\")` ve `s.IndexOf(\"xyz\")` sırasıyla hangi değerleri döndürür?",
+      "options": [
+        "`2` ve `-1`",
+        "`2` ve `0`",
+        "`3` ve `-1`",
+        "`4` ve `null`"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Doğru — ilk `\"na\"` 2. indekste (`b=0, a=1, n=2`) başlar; bulunamayan alt metin için `IndexOf` daima `-1` döndürür.",
+        "`0` ilk indeksi ifade eder, 'bulunamadı' anlamına gelmez!",
+        "0-tabanlı indekste 2'dir.",
+        "`IndexOf` `int` döndürür, `null` döndüremez."
+      ],
+      "solution": "`IndexOf` ilk eşleşmenin 0-tabanlı indeksini, bulamazsa **`-1`** döndürür.",
+      "trap": "Bulunamama kontrolünde `s.IndexOf(x) == 0` yazmak! Doğrusu `s.IndexOf(x) == -1` (veya `!s.Contains(x)`)."
+    },
+    {
+      "id": "p_w9_q7",
+      "type": "classic",
+      "topic": "W9: Karakterler & String İşlemleri",
+      "tags": [
+        "W9",
+        "Lab 9",
+        "Boşluk Doldurma",
+        "OH Hidroksit"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 9 Soru 5 — Boşluk Doldurma]**\nBir metindeki noktalama işaretlerini temizleyip `\"OH\"` ile biten tüm bileşikleri (ör. `CaOH`, `Na2OH`) yazdıran koddaki boşlukları doldurun:\n```csharp\nstr = str.Replace(\".\", \"\").Replace(\",\", \"\");\nstring[] words = str.Split(' ');\nfor (int i = 0; i < words.Length; i++)\n{\n    if (words[i].Length >= 2 && ___(1)___ )\n        Console.WriteLine(words[i]);\n}\n```",
+      "hint": "Ya `words[i].EndsWith(\"OH\")` ya da `words[i].Substring(words[i].Length - 2, 2) == \"OH\"`!",
+      "solution": "- **(1):** `words[i].EndsWith(\"OH\")` (veya `words[i].Substring(words[i].Length - 2, 2) == \"OH\"`)",
+      "rubric": [
+        "EndsWith(\"OH\") veya Substring(Length-2, 2) == \"OH\" (+10 puan)"
+      ],
+      "trap": "`words[i].Length >= 2` kontrolü olmadan 1 harfli kelimede `Substring(Length - 2, 2)` çağırmak negatif indeks hatası verir!"
+    },
+    {
+      "id": "p_w9_q8",
+      "type": "mcq",
+      "topic": "W9: Karakterler & String İşlemleri",
+      "tags": [
+        "W9",
+        "ASCII",
+        "char"
+      ],
+      "difficulty": "orta",
+      "prompt": "ASCII tablosunda `'A' = 65` ve `'a' = 97` olduğuna göre `Console.WriteLine((char)('A' + 3));` ifadesinin çıktısı nedir?",
+      "options": [
+        "`68`",
+        "`D`",
+        "`C`",
+        "`A3`"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "`(char)` dönüşümü olduğu için sayı değil karakter yazdırılır.",
+        "Doğru — `65 + 3 = 68`, ASCII 68 = `'D'` (`A=65, B=66, C=67, D=68`).",
+        "`'A' + 2 = 'C'`.",
+        "`char + int` sayısal toplama yapar, string birleştirme değil."
+      ],
+      "solution": "`'A'` (65) + `3` = `68` $\\xrightarrow{(char)}$ **`D`**.",
+      "trap": "`'A' + 3` ifadesini string birleştirme (`\"A3\"`) sanmak — tek tırnak `char` sayısal ASCII değeriyle toplanır!"
+    },
+    {
+      "id": "p_w10_q1",
+      "type": "mcq",
+      "topic": "W10: Yapılar (Structs & Nested Structs)",
+      "tags": [
+        "W10",
+        "Struct Kuralları",
+        "Teorik"
+      ],
+      "difficulty": "temel",
+      "prompt": "C# `struct` (yapı) tanımlarken derste (W10) vurgulanan kurallar için hangisi **DOĞRUDUR**?",
+      "options": [
+        "`struct` tanımı mutlaka `Main` metodunun içinde yapılmalıdır.",
+        "Dışarıdan erişilebilmesi için `struct` alanlarının (field) başına `public` yazılmalıdır; alanlara `.` operatörüyle erişilir.",
+        "Bir `struct` yalnızca aynı veri tipindeki alanları tutabilir.",
+        "Bir `struct` başka bir `struct` tipinde alan (nested struct) içeremez."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "`struct` `Main` **dışında** tanımlanır.",
+        "Doğru — `public` yazılmazsa alanlar varsayılan `private` olur ve `Main`'den `h.Name` diye erişilemez!",
+        "Aynı tip sınırlaması dizilerde vardır; `struct` farklı tipleri (`string`, `int`, `double`) birleştirir.",
+        "İç içe struct (ör. Lab 10'daki `Doctor` içinde `Address` ve `Date`) tamamen geçerlidir."
+      ],
+      "solution": "`struct` `Main` dışında tanımlanır, alanları `public` olur, farklı tipleri bir arada tutar ve `.` (nokta) ile erişilir.",
+      "trap": "Struct alanlarında `public` anahtar kelimesini unutmak (derleyici erişim hatası verir!)."
+    },
+    {
+      "id": "p_w10_q2",
+      "type": "classic",
+      "topic": "W10: Yapılar (Structs & Nested Structs)",
+      "tags": [
+        "W10",
+        "Lab 10",
+        "Boşluk Doldurma",
+        "Point & Doğru Denklemi"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 10 Soru 3 — Boşluk Doldurma: `Point` Struct ile $y = mx + c$]**\nİki noktadan geçen doğrunun eğimini ($m$) ve sabitini ($c$) `Point` struct'ı ile bulan koddaki boşlukları doldurun:\n```csharp\nstruct Point { public double x; public double y; }\n// Main içinde p1 ve p2 okunduktan sonra:\ndouble m = ___(1)___;\ndouble c = ___(2)___;\nConsole.WriteLine(\"y = \" + m + \"x + \" + c);\n```",
+      "hint": "Eğim $m = \\frac{y_2 - y_1}{x_2 - x_1}$, sabit $c = y_1 - m x_1$; alanlara `p1.x`, `p2.y` şeklinde eriş!",
+      "solution": "- **(1):** `(p2.y - p1.y) / (p2.x - p1.x)`\n- **(2):** `p1.y - m * p1.x`",
+      "rubric": [
+        "(1) (p2.y - p1.y) / (p2.x - p1.x) (+5 puan)",
+        "(2) p1.y - m * p1.x (+5 puan)"
+      ],
+      "trap": "Parantezleri unutmak (`p2.y - p1.y / p2.x - p1.x` yanlış işlem önceliği verir!) veya `p1.x` yerine sadece `x1` yazmak."
+    },
+    {
+      "id": "p_w10_q3",
+      "type": "classic",
+      "topic": "W10: Yapılar (Structs & Nested Structs)",
+      "tags": [
+        "W10",
+        "Lab 10",
+        "Boşluk Doldurma",
+        "Nested Struct",
+        "Doctor"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 10 Soru 6 — Boşluk Doldurma: İç İçe Struct & Struct Dizisi]**\n`Doctor` struct dizisinin 0. elemanına ad (`\"Ali\"`), şehir (`\"Izmir\"`) ve doğum yılı (`1999`) atayan koddaki boşlukları doldurun:\n```csharp\nstruct Address { public string text; public string city; }\nstruct Date { public int day; public int month; public int year; }\nstruct Doctor { public string name; public Address address; public Date birthdate; }\n// Main içinde:\nDoctor[] docs = new Doctor[10];\ndocs[0].name = \"Ali\";\n___(1)___ = \"Izmir\";\n___(2)___ = 1999;\n```",
+      "hint": "Zincirleme nokta erişimi: `docs[0].address.city` ve `docs[0].birthdate.year`!",
+      "solution": "- **(1):** `docs[0].address.city`\n- **(2):** `docs[0].birthdate.year`",
+      "rubric": [
+        "(1) docs[0].address.city (+5 puan)",
+        "(2) docs[0].birthdate.year (+5 puan)"
+      ],
+      "trap": "`docs[0].Address.city` diye tip adını (büyük harfli) alan adı yerine yazmak! Alan adı küçük harfli `address`'tir."
+    },
+    {
+      "id": "p_w10_q4",
+      "type": "classic",
+      "topic": "W10: Yapılar (Structs & Nested Structs)",
+      "tags": [
+        "W10",
+        "Lab 10",
+        "Kod Yazma",
+        "3D Vektör Cross Product"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 10 Soru 4 — Kod Yazma: 3D Vektör Vektörel Çarpım (`Cross Product`)]**\n`struct Vector3 { public double x, y, z; }` yapısını kullanarak iki vektörün vektörel çarpımını (`a × b = (a.y*b.z - a.z*b.y, a.z*b.x - a.x*b.z, a.x*b.y - a.y*b.x)`) hesaplayıp `Vector3` döndüren `Cross` fonksiyonunu yazın.",
+      "hint": "Fonksiyon içinde `Vector3 res;` oluştur, `res.x`, `res.y`, `res.z` alanlarını hesaplayıp `return res;` yap.",
+      "solution": "```csharp\nstruct Vector3 { public double x; public double y; public double z; }\n\nstatic Vector3 Cross(Vector3 a, Vector3 b)\n{\n    Vector3 res;\n    res.x = a.y * b.z - a.z * b.y;\n    res.y = a.z * b.x - a.x * b.z;\n    res.z = a.x * b.y - a.y * b.x;\n    return res;\n}\n```",
+      "rubric": [
+        "Struct tanımı ve static Vector3 Cross imzası (+3 puan)",
+        "x, y, z bileşenlerinin doğru formülleri (+5 puan)",
+        "return res; (+2 puan)"
+      ],
+      "trap": "`y` bileşeninde sırayı karıştırıp `a.x * b.z - a.z * b.x` (ters işaretli!) yazmak."
+    },
+    {
+      "id": "p_w10_q5",
+      "type": "classic",
+      "topic": "W10: Yapılar (Structs & Nested Structs)",
+      "tags": [
+        "W10",
+        "Lab 10",
+        "Boşluk Doldurma",
+        "Saat Farkı"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 10 Soru 1 — Boşluk Doldurma: İki Saat Arası Fark]**\n`struct Time { public int hour; public int minute; }` ile verilen `t1` ve `t2` saatleri arasındaki farkı **dakika** cinsinden pozitif olarak bulan koddaki boşlukları doldurun:\n```csharp\nint total1 = ___(1)___;\nint total2 = t2.hour * 60 + t2.minute;\nint diffMinutes = ___(2)___;\nConsole.WriteLine(diffMinutes + \" minutes\");\n```",
+      "hint": "Her iki saati toplam dakikaya (`hour * 60 + minute`) çevirip `Math.Abs` ile farkını almak en temiz ve hatasız yoldur!",
+      "solution": "- **(1):** `t1.hour * 60 + t1.minute`\n- **(2):** `Math.Abs(total2 - total1)`",
+      "rubric": [
+        "(1) t1.hour * 60 + t1.minute (+5 puan)",
+        "(2) Math.Abs(total2 - total1) (+5 puan)"
+      ],
+      "trap": "`t2.hour - t1.hour` ve `t2.minute - t1.minute`'i ayrı çıkarıp `14:50` ile `15:10` arasında negatif dakika (`-40`) bulmak!"
+    },
+    {
+      "id": "p_w10_q6",
+      "type": "classic",
+      "topic": "W10: Yapılar (Structs & Nested Structs)",
+      "tags": [
+        "W10",
+        "Çıktı Tahmini",
+        "Struct Value Type"
+      ],
+      "difficulty": "zor",
+      "prompt": "**[Kod Çıktısı Tahmini — Struct Değer Tipidir!]**\nAşağıdaki C# kodunun çıktısı nedir?\n```csharp\nstruct Box { public int val; }\nstatic void Main()\n{\n    Box b1; b1.val = 10;\n    Box b2 = b1;\n    b2.val = 50;\n    Console.WriteLine(b1.val + \" \" + b2.val);\n}\n```",
+      "hint": "C#'ta `struct` bir **değer tipidir (value type)**; `b2 = b1` kopya oluşturur!",
+      "solution": "`Box b2 = b1;` ifadesi `b1`'in bağımsız bir kopyasını oluşturur. `b2.val = 50` yalnızca `b2`'yi değiştirir, `b1.val` `10` kalır.\n\n**Çıktı:** `10 50`",
+      "rubric": [
+        "Struct'ın value type olduğunu bilip 10 50 yazma (+10 puan)"
+      ],
+      "trap": "`class` veya dizi gibi referans tipi sanıp `50 50` yazmak!"
+    },
+    {
+      "id": "p_w10_q7",
+      "type": "classic",
+      "topic": "W10: Yapılar (Structs & Nested Structs)",
+      "tags": [
+        "W10",
+        "Lab 10",
+        "Boşluk Doldurma",
+        "Kinetik Enerji"
+      ],
+      "difficulty": "temel",
+      "prompt": "**[Lab 10 Soru 5 — Boşluk Doldurma: 3D Parçacık Kinetik Enerjisi]**\n`struct Particle { public double m, vx, vy, vz; }` yapısıyla kinetik enerjiyi ($KE = \\frac{1}{2}m(v_x^2 + v_y^2 + v_z^2)$) hesaplayan koddaki boşluğu doldurun:\n```csharp\ndouble ke = ___(1)___;\n```",
+      "hint": "`1/2` değil **`0.5`** (veya `1.0 / 2`) yaz!",
+      "solution": "- **(1):** `0.5 * p.m * (p.vx * p.vx + p.vy * p.vy + p.vz * p.vz)`",
+      "rubric": [
+        "0.5 (veya 1.0/2) kullanarak tam sayı bölmesinden kaçınma (+5 puan)",
+        "Doğru alan erişimi p.m, p.vx, p.vy, p.vz (+5 puan)"
+      ],
+      "trap": "`(1 / 2) * p.m * (...)` yazmak! `1 / 2 = 0` olduğu için kinetik enerji HER ZAMAN `0` çıkar!"
+    },
+    {
+      "id": "p_w10_q8",
+      "type": "mcq",
+      "topic": "W10: Yapılar (Structs & Nested Structs)",
+      "tags": [
+        "W10",
+        "Lab 10",
+        "Üçgen Eşitsizliği"
+      ],
+      "difficulty": "temel",
+      "prompt": "Lab 10 Soru 2'de `struct Triangle { public double a, b, c; }` için verilen pozitif kenarların üçgen oluşturma şartı hangisidir?",
+      "options": [
+        "`t.a + t.b > t.c || t.a + t.c > t.b || t.b + t.c > t.a`",
+        "`t.a + t.b > t.c && t.a + t.c > t.b && t.b + t.c > t.a`",
+        "`t.a + t.b >= t.c && t.a + t.c >= t.b`",
+        "`t.a * t.a + t.b * t.b == t.c * t.c`"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "`||` ile `3, 7, 32` bile doğru çıkar (`32 + 7 > 3`).",
+        "Doğru — üç eşitsizliğin **üçü birden (`&&`)** sağlanmalıdır.",
+        "Eşitlik (`=`) üçgen değil doğru parçası oluşturur ve 3. kenar eksik.",
+        "Bu yalnızca dik üçgen şartıdır."
+      ],
+      "solution": "Üçgen eşitsizliği: herhangi iki kenarın toplamı üçüncüden kesin büyük olmalıdır (`&&` ile 3 koşul).",
+      "trap": "`&&` yerine `||` kullanmak."
+    },
+    {
+      "id": "p_w11_q1",
+      "type": "mcq",
+      "topic": "W11–W12: Özyineleme (Recursion) & Dosya İşlemleri (System.IO)",
+      "tags": [
+        "W11",
+        "Recursion",
+        "Base Case",
+        "Teorik"
+      ],
+      "difficulty": "temel",
+      "prompt": "Özyinelemeli (recursive) bir fonksiyonda **durma koşulu (base case / stop criteria)** yazılmazsa veya hiç ulaşılamazsa ne olur?",
+      "options": [
+        "Derleyici otomatik bir `for` döngüsüne çevirir.",
+        "Fonksiyon `0` döndürür.",
+        "Sonsuz özyineleme oluşur ve bellek yığını dolarak **`StackOverflowException`** hatası verir.",
+        "Yalnızca 100 kez çalışıp durur."
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Derleyici otomatik düzeltmez.",
+        "0 döndürmez.",
+        "Doğru — her çağrı call stack'te yer kaplar, durma koşulu yoksa `StackOverflowException` oluşur.",
+        "Sabit 100 limiti yoktur."
+      ],
+      "solution": "Her özyinelemeli metotta (1) bir **base case** (durma şartı) ve (2) her adımda base case'e yaklaşan bir küçültme adımı bulunmalıdır.",
+      "trap": "Base case yazmayı unutmak veya `f(n)` içinde tekrar `f(n)` (küçültmeden) çağırmak."
+    },
+    {
+      "id": "p_w11_q2",
+      "type": "classic",
+      "topic": "W11–W12: Özyineleme (Recursion) & Dosya İşlemleri (System.IO)",
+      "tags": [
+        "W11",
+        "Lab 11",
+        "Boşluk Doldurma",
+        "Üs Alma",
+        "Üçgensel Sayı"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 11 Soru 2 & 3 — Boşluk Doldurma: Recursive `Triangle` ve `Power`]**\n`1+2+...+n` toplamını bulan `Triangle(n)` ve `Math.Pow` kullanmadan $x^N$ hesaplayan `Power(x, N)` özyinelemeli fonksiyonlarındaki boşlukları doldurun:\n```csharp\nstatic int Triangle(int n)\n{\n    if (n <= 1) return ___(1)___;\n    return ___(2)___;\n}\nstatic int Power(int x, int N)\n{\n    if (N == 0) return ___(3)___;\n    return ___(4)___;\n}\n```",
+      "hint": "$T(n) = n + T(n-1)$; $x^0 = 1$ ve $x^N = x \\cdot x^{N-1}$!",
+      "solution": "- **(1):** `n` (veya `1`)\n- **(2):** `n + Triangle(n - 1)`\n- **(3):** `1`\n- **(4):** `x * Power(x, N - 1)`",
+      "rubric": [
+        "Triangle base case ve n + Triangle(n-1) (+5 puan)",
+        "Power base case (1) ve x * Power(x, N-1) (+5 puan)"
+      ],
+      "trap": "`Power` base case'inde `return 0;` yazmak (tüm çarpımı `0` yapar!)."
+    },
+    {
+      "id": "p_w11_q3",
+      "type": "classic",
+      "topic": "W11–W12: Özyineleme (Recursion) & Dosya İşlemleri (System.IO)",
+      "tags": [
+        "W11",
+        "Lab 11",
+        "Kod Yazma",
+        "Recursive GCD / HCF"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 11 Soru 1 & 6 — Kod Yazma: Özyinelemeli EBOB (HCF / GCD)]**\nÖklid algoritmasını kullanarak iki pozitif tam sayının en büyük ortak bölenini (`HCF(12, 15) = 3`, `HCF(30, 24) = 6`) bulan özyinelemeli `static int GCD(int a, int b)` fonksiyonunu yazın.",
+      "hint": "Base case: `b == 0` ise cevap `a`'dır. Değilse `return GCD(b, a % b);`!",
+      "solution": "```csharp\nstatic int GCD(int a, int b)\n{\n    if (b == 0) return a;\n    return GCD(b, a % b);\n}\n```\n(İzleme: `GCD(30, 24) -> GCD(24, 6) -> GCD(6, 0) -> 6`.)",
+      "rubric": [
+        "Base case: if (b == 0) return a; (+5 puan)",
+        "Özyinelemeli çağrı: return GCD(b, a % b); (+5 puan)"
+      ],
+      "trap": "`GCD(a, b % a)` veya `b == 1` base case'i yazmak (hatalı sonuç veya sonsuz döngüye yol açar)."
+    },
+    {
+      "id": "p_w11_q4",
+      "type": "classic",
+      "topic": "W11–W12: Özyineleme (Recursion) & Dosya İşlemleri (System.IO)",
+      "tags": [
+        "W11",
+        "Çıktı Tahmini",
+        "Recursion Trace"
+      ],
+      "difficulty": "zor",
+      "prompt": "**[Kod Çıktısı Tahmini — Çağrı Öncesi vs Sonrası Yazdırma]**\nAşağıdaki özyinelemeli prosedür `Print(3)` ile çağrıldığında ekrana tam olarak ne yazar?\n```csharp\nstatic void Print(int n)\n{\n    if (n == 0) return;\n    Console.Write(n + \" \");\n    Print(n - 1);\n    Console.Write(n + \" \");\n}\n```",
+      "hint": "Çağrıdan ÖNCEKİ `Write` inerken (`3 2 1`), çağrıdan SONRAKİ `Write` yığından geri dönerken (`1 2 3`) çalışır!",
+      "solution": "- `Print(3)`: **`3 `** yazar $\\to$ `Print(2)` çağırır\n- `Print(2)`: **`2 `** yazar $\\to$ `Print(1)` çağırır\n- `Print(1)`: **`1 `** yazar $\\to$ `Print(0)` (döner) $\\to$ **`1 `** yazar\n- `Print(2)` devamı: **`2 `** yazar\n- `Print(3)` devamı: **`3 `** yazar\n\n**Çıktı:** `3 2 1 1 2 3 `",
+      "rubric": [
+        "İniş kısmı 3 2 1 (+4 puan)",
+        "Yığın dönüşü 1 2 3 -> 3 2 1 1 2 3 (+6 puan)"
+      ],
+      "trap": "Dönüş sırasını `3 2 1 3 2 1` sanmak! Call stack LIFO (son giren ilk çıkar) çalışır."
+    },
+    {
+      "id": "p_w12_q1",
+      "type": "mcq",
+      "topic": "W11–W12: Özyineleme (Recursion) & Dosya İşlemleri (System.IO)",
+      "tags": [
+        "W12",
+        "System.IO",
+        "CreateText vs AppendText",
+        "Sınav Klasiği"
+      ],
+      "difficulty": "temel",
+      "prompt": "C# `System.IO` dosya işlemlerinde `File.CreateText(\"a.txt\")` ile `File.AppendText(\"a.txt\")` arasındaki fark nedir?",
+      "options": [
+        "`CreateText` dosya okumak, `AppendText` dosya yazmak içindir.",
+        "`CreateText` dosya zaten varsa içeriğini **sıfırlar (üzerine yazar)**; `AppendText` ise mevcut içeriği koruyup **sonuna ekler**.",
+        "`AppendText` yalnızca `StreamReader` ile kullanılır.",
+        "İkisi tamamen aynı işi yapar."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Okuma için `File.OpenText` (`StreamReader`) kullanılır.",
+        "Doğru — ikisi de `StreamWriter` döndürür; `CreateText` sıfırdan açar, `AppendText` sona ekler.",
+        "`AppendText` `StreamWriter` döndürür.",
+        "Farkları mevcut dosya içeriğinin silinip silinmemesidir."
+      ],
+      "solution": "- Okuma: `StreamReader sr = File.OpenText(path);`\n- Yeni/Üzerine yazma: `StreamWriter sw = File.CreateText(path);`\n- Sona ekleme: `StreamWriter sw = File.AppendText(path);`",
+      "trap": "Dosya okurken `StreamWriter` veya yazarken `StreamReader` yazmak."
+    },
+    {
+      "id": "p_w12_q2",
+      "type": "classic",
+      "topic": "W11–W12: Özyineleme (Recursion) & Dosya İşlemleri (System.IO)",
+      "tags": [
+        "W12",
+        "Lab 12",
+        "Boşluk Doldurma",
+        "StreamReader",
+        "StreamWriter"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 12 — Boşluk Doldurma: Dosya Okuma & Yazma]**\n`using System.IO;` altında `input.txt` dosyasındaki satırları okuyup büyük harfe çevirerek `output.txt` dosyasına yazan koddaki 4 boşluğu doldurun:\n```csharp\n___(1)___ sr = File.OpenText(\"input.txt\");\n___(2)___ sw = File.CreateText(\"output.txt\");\nwhile ( !sr.___(3)___ )\n{\n    string line = sr.ReadLine();\n    sw.WriteLine(line.ToUpper());\n}\nsr.___(4)___;\nsw.Close();\n```",
+      "hint": "Okuyucu `StreamReader`, yazıcı `StreamWriter`, dosya sonu `EndOfStream`, kapatma `Close()`!",
+      "solution": "- **(1):** `StreamReader`\n- **(2):** `StreamWriter`\n- **(3):** `EndOfStream` (alternatif `while ((line = sr.ReadLine()) != null)`)\n- **(4):** `Close()`",
+      "rubric": [
+        "(1) StreamReader ve (2) StreamWriter (+4 puan)",
+        "(3) EndOfStream (+3 puan)",
+        "(4) Close() (+3 puan)"
+      ],
+      "trap": "`sw.Close()` satırını unutmak! Kapatılmazsa tamponda (buffer) kalan veriler dosyaya hiç yazılmayabilir (dosya boş çıkar!)."
+    },
+    {
+      "id": "p_w12_q3",
+      "type": "classic",
+      "topic": "W11–W12: Özyineleme (Recursion) & Dosya İşlemleri (System.IO)",
+      "tags": [
+        "W12",
+        "Lab 12",
+        "Boşluk Doldurma",
+        "Eyalet Kısaltmaları"
+      ],
+      "difficulty": "orta",
+      "prompt": "**[Lab 12 Soru 2 — Boşluk Doldurma: Dosyadan Eyalet Kısaltmalarını Çekme]**\nHer satırında `AL ALABAMA`, `AK ALASKA` gibi veriler bulunan `states.txt` dosyasından yalnızca 2 harfli kısaltmaları (`AL`, `AK`, ...) çekip `acronyms.txt` dosyasına yazan koddaki boşlukları doldurun:\n```csharp\nStreamReader sr = File.OpenText(\"states.txt\");\nStreamWriter sw = File.CreateText(\"acronyms.txt\");\nwhile (!sr.EndOfStream)\n{\n    string line = sr.ReadLine();\n    string[] parts = line.___(1)___;\n    sw.WriteLine( ___(2)___ );\n}\nsr.Close(); sw.Close();\n```",
+      "hint": "Satırı boşluktan böl (`Split(' ')`), ilk parça `parts[0]` (veya `line.Substring(0, 2)`)!",
+      "solution": "- **(1):** `Split(' ')`\n- **(2):** `parts[0]`",
+      "rubric": [
+        "(1) Split(' ') (+5 puan)",
+        "(2) parts[0] (+5 puan)"
+      ],
+      "trap": "`parts[1]` yazmak (o eyaletin tam adını yazar)."
+    },
+    {
+      "id": "p_w12_q4",
+      "type": "classic",
+      "topic": "W11–W12: Özyineleme (Recursion) & Dosya İşlemleri (System.IO)",
+      "tags": [
+        "W12",
+        "Lab 12",
+        "Kod Yazma",
+        "Satırları Ters Yazma"
+      ],
+      "difficulty": "zor",
+      "prompt": "**[Lab 12 Soru 3 — Kod Yazma: Dosya Satırlarını Ters Sırada Yeni Dosyaya Yazma]**\n`data.txt` dosyasındaki tüm satırları okuyup (en fazla 1000 satır olduğunu varsayabilirsiniz) satır sırasını ters çevirerek (son satır ilk satır olacak şekilde) `reversed.txt` dosyasına yazan C# kodunu yazın (`using System.IO;`).",
+      "hint": "Önce `string[] lines = new string[1000];` ve `int count = 0;` ile tüm satırları diziye oku, sonra `for (int i = count - 1; i >= 0; i--)` ile `StreamWriter`'a yaz!",
+      "solution": "```csharp\nStreamReader sr = File.OpenText(\"data.txt\");\nstring[] lines = new string[1000];\nint count = 0;\nwhile (!sr.EndOfStream)\n{\n    lines[count] = sr.ReadLine();\n    count++;\n}\nsr.Close();\n\nStreamWriter sw = File.CreateText(\"reversed.txt\");\nfor (int i = count - 1; i >= 0; i--)\n{\n    sw.WriteLine(lines[i]);\n}\nsw.Close();\n```",
+      "rubric": [
+        "StreamReader ile satırları diziye okuyup count tutma ve Close() (+4 puan)",
+        "count - 1'den 0'a geri döngü (+4 puan)",
+        "StreamWriter ile yazma ve Close() (+2 puan)"
+      ],
+      "trap": "`lines.Length - 1`'den (999'dan) başlamak! O zaman yüzlerce boş `null` satır yazılır — `count - 1`'den başlanmalıdır!"
+    }
+  ]
+}
