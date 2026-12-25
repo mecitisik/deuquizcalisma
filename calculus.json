@@ -1485,9 +1485,349 @@
       ],
       "solution": "$f_{\\text{avg}} = \\frac{1}{b-a}\\int_a^b f(x)\\,dx = \\frac{26}{2} = \\mathbf{13}$.",
       "trap": "$\\frac{1}{b-a}$ çarpanını unutmak."
+    },
+    {
+      "id": "calc_lim1",
+      "type": "classic",
+      "topic": "W3–W4: Limit, Süreklilik & Türev Tanımı",
+      "tags": [
+        "Limit",
+        "x → -∞",
+        "Köklü İfade"
+      ],
+      "difficulty": "zor",
+      "prompt": "Aşağıdaki limiti hesaplayınız:\n$$\\lim_{x\\to -\\infty} \\frac{\\sqrt{9x^2 + 2x + 5}}{3x - 4}$$",
+      "hint": "$x \\to -\\infty$ iken $\\sqrt{x^2} = |x| = -x$ olduğuna dikkat et!",
+      "solution": "1. Payda ve payı $|x|$'e bölelim ($x < 0$ olduğundan $x = -|x|$):\n   $\\sqrt{9x^2 + 2x + 5} = |x|\\sqrt{9 + \\frac{2}{x} + \\frac{5}{x^2}} = -x\\sqrt{9 + \\frac{2}{x} + \\frac{5}{x^2}}$.\n2. Limit:\n   $\\lim_{x\\to -\\infty} \\frac{-x\\sqrt{9 + 2/x + 5/x^2}}{x(3 - 4/x)} = \\frac{-\\sqrt{9}}{3} = \\frac{-3}{3} = -1$.",
+      "rubric": [
+        "√(x²) = |x| = -x tespiti (+4)",
+        "Pay/payda sadeleştirme (+2)",
+        "Sonuç -1 (+2)"
+      ],
+      "trap": "$x \\to -\\infty$ iken $\\sqrt{x^2} = x$ yazıp $+1$ bulmak bu sınavın en klasik tuzağıdır!"
+    },
+    {
+      "id": "calc_lim2",
+      "type": "classic",
+      "topic": "W3–W4: Limit, Süreklilik & Türev Tanımı",
+      "tags": [
+        "Limit",
+        "x → +∞",
+        "Eşlenik"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki $\\infty - \\infty$ belirsizliğini hesaplayınız:\n$$\\lim_{x\\to +\\infty} \\left(\\sqrt{4x^2 + 6x} - 2x\\right)$$",
+      "hint": "Pay ve paydayı eşlenik $\\sqrt{4x^2 + 6x} + 2x$ ile çarp.",
+      "solution": "1. Eşlenikle çarpım:\n   $\\frac{(4x^2 + 6x) - 4x^2}{\\sqrt{4x^2 + 6x} + 2x} = \\frac{6x}{\\sqrt{4x^2 + 6x} + 2x}$.\n2. $x > 0$ olduğundan pay ve paydayı $x$'e böl:\n   $\\lim_{x\\to +\\infty} \\frac{6}{\\sqrt{4 + 6/x} + 2} = \\frac{6}{2 + 2} = \\frac{3}{2}$.",
+      "rubric": [
+        "Eşlenikle çarpma (+3)",
+        "x ile sadeleştirme (+3)",
+        "Sonuç 3/2 (+2)"
+      ],
+      "trap": "Paydada $\\sqrt{4} + 2 = 4$ olduğunu unutma (2 değil!)."
+    },
+    {
+      "id": "calc_lim3",
+      "type": "mcq",
+      "topic": "W3–W4: Limit, Süreklilik & Türev Tanımı",
+      "tags": [
+        "Limit",
+        "x → 0",
+        "Trigonometrik"
+      ],
+      "difficulty": "temel",
+      "prompt": "$\\displaystyle \\lim_{x\\to 0} \\frac{\\sin(5x)}{\\tan(3x)}$ limitinin değeri kaçtır?",
+      "options": [
+        "$0$",
+        "$\\frac{3}{5}$",
+        "$\\frac{5}{3}$",
+        "$1$"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "0/0 belirsizliği giderilmeli.",
+        "Katsayılar ters alınmış.",
+        "Doğru: $\\frac{\\sin(5x)}{5x}\\cdot\\frac{3x}{\\tan(3x)}\\cdot\\frac{5}{3} \\to 1\\cdot 1\\cdot\\frac{5}{3} = \\frac{5}{3}$.",
+        "Katsayılar 5 ve 3 farklı."
+      ],
+      "solution": "$\\lim_{x\\to 0}\\frac{\\sin(5x)}{5x} = 1$ ve $\\lim_{x\\to 0}\\frac{3x}{\\tan(3x)} = 1$ olduğundan sonuç $\\frac{5}{3}$'tür.",
+      "trap": "$\\sin(ax)/(bx) \\to a/b$ kuralı yalnızca $x \\to 0$ iken geçerlidir!"
+    },
+    {
+      "id": "calc_lim4",
+      "type": "classic",
+      "topic": "W3–W4: Limit, Süreklilik & Türev Tanımı",
+      "tags": [
+        "Limit",
+        "x → 0",
+        "Trigonometrik"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki limiti L'Hospital kullanmadan (veya kullanarak doğrulayıp) hesaplayınız:\n$$\\lim_{x\\to 0} \\frac{1 - \\cos(4x)}{x^2}$$",
+      "hint": "$1 - \\cos(4x) = 2\\sin^2(2x)$ yarım açı özdeşliğini kullan!",
+      "solution": "1. Yarım açı: $1 - \\cos(4x) = 2\\sin^2(2x)$.\n2. $\\lim_{x\\to 0} \\frac{2\\sin^2(2x)}{x^2} = 2\\lim_{x\\to 0}\\left(\\frac{\\sin(2x)}{2x}\\right)^2 \\cdot 4 = 2 \\cdot 1^2 \\cdot 4 = 8$.\n   (L'Hospital kontrol: $\\frac{4\\sin(4x)}{2x} \\to \\frac{16\\cos(4x)}{2} = 8$ ✓.)",
+      "rubric": [
+        "1-cos(4x) = 2sin²(2x) (+3)",
+        "Temel trig limiti uygulaması (+3)",
+        "Sonuç 8 (+2)"
+      ],
+      "trap": "$(2x)^2 = 4x^2$ olduğu için 4 çarpanını unutma ($2\\times 2 = 4$ yazmak yaygın hatadır)."
+    },
+    {
+      "id": "calc_lim5",
+      "type": "mcq",
+      "topic": "W3–W4: Limit, Süreklilik & Türev Tanımı",
+      "tags": [
+        "Limit",
+        "Squeeze Theorem",
+        "x → 0"
+      ],
+      "difficulty": "orta",
+      "prompt": "$\\displaystyle \\lim_{x\\to 0} x^2 \\cos\\left(\\frac{1}{x^3}\\right)$ limitinin değeri nedir?",
+      "options": [
+        "Limit yoktur",
+        "$1$",
+        "$0$",
+        "$\\infty$"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "$\\cos(1/x^3)$ salınsa da sınırlıdır ($[-1,1]$) ve $x^2 \\to 0$ onu sıfıra sıkıştırır!",
+        "Yanlış.",
+        "Doğru: $-x^2 \\le x^2\\cos(1/x^3) \\le x^2$ ve her iki uç $0$'a gittiği için Sıkıştırma (Squeeze) Teoremi ile limit $0$'dır.",
+        "Yanlış."
+      ],
+      "solution": "$-1 \\le \\cos(1/x^3) \\le 1 \\implies -x^2 \\le x^2\\cos(1/x^3) \\le x^2$. $x\\to 0$ iken alt ve üst sınırlar $0$ olduğundan limit $0$'dır.",
+      "trap": "İçerideki $\\cos(1/x^3)$'ün limiti yok diye hemen 'limit yoktur' deme — Sıkıştırma Teoremini kontrol et!"
+    },
+    {
+      "id": "calc_lim6",
+      "type": "classic",
+      "topic": "W8: L'Hospital & Optimizasyon",
+      "tags": [
+        "Limit",
+        "L'Hospital",
+        "x → 0"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki limiti hesaplayınız:\n$$\\lim_{x\\to 0} \\frac{x - \\sin x}{x^3}$$",
+      "hint": "Her adımda $0/0$ belirsizliğini kontrol ederek L'Hospital uygula.",
+      "solution": "1. $0/0$ → 1. L'Hospital: $\\lim_{x\\to 0} \\frac{1 - \\cos x}{3x^2}$ (hâlâ $0/0$).\n2. 2. L'Hospital: $\\lim_{x\\to 0} \\frac{\\sin x}{6x}$ (hâlâ $0/0$).\n3. Temel limit (veya 3. L'Hospital): $\\frac{1}{6}\\lim_{x\\to 0}\\frac{\\sin x}{x} = \\frac{1}{6}$.",
+      "rubric": [
+        "1. L'Hospital (+2)",
+        "2. L'Hospital (+3)",
+        "Sonuç 1/6 (+3)"
+      ],
+      "trap": "Paydanın türevi $3x^2 \\to 6x \\to 6$; $3!$ olduğunu kontrol et."
+    },
+    {
+      "id": "calc_lim7",
+      "type": "classic",
+      "topic": "W8: L'Hospital & Optimizasyon",
+      "tags": [
+        "Limit",
+        "1^∞",
+        "x → ∞"
+      ],
+      "difficulty": "zor",
+      "prompt": "Aşağıdaki $1^\\infty$ belirsizliğini hesaplayınız:\n$$\\lim_{x\\to\\infty} \\left(1 + \\frac{3}{x}\\right)^{2x}$$",
+      "hint": "$y = (1 + 3/x)^{2x}$ yazıp $\\ln y$ al ve $L$'yi bulduktan sonra cevabın $e^L$ olduğunu unutma!",
+      "solution": "1. $\\ln y = 2x\\ln\\left(1 + \\frac{3}{x}\\right) = \\frac{2\\ln(1 + 3/x)}{1/x}$ ($0/0$).\n2. L'Hospital ($x$'e göre türev):\n   $\\lim_{x\\to\\infty} \\frac{2 \\cdot \\frac{1}{1+3/x} \\cdot (-3/x^2)}{-1/x^2} = \\lim_{x\\to\\infty} \\frac{6}{1 + 3/x} = 6$.\n3. $\\ln y \\to 6 \\implies y \\to e^6$.",
+      "rubric": [
+        "ln y dönüşümü (+3)",
+        "L'Hospital ile L = 6 (+3)",
+        "Nihai cevap e^6 (+2)"
+      ],
+      "trap": "Son adımda $6$ yazıp bırakmak en sık yapılan hatadır — cevap $e^6$'dır!"
+    },
+    {
+      "id": "calc_lim8",
+      "type": "mcq",
+      "topic": "W8: L'Hospital & Optimizasyon",
+      "tags": [
+        "Limit",
+        "0^0",
+        "x → 0+"
+      ],
+      "difficulty": "orta",
+      "prompt": "$\\displaystyle \\lim_{x\\to 0^+} x^x$ limitinin değeri nedir?",
+      "options": [
+        "$0$",
+        "$1$",
+        "$e$",
+        "$\\infty$"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Yanlış — $0^0$ belirsizdir, doğrudan $0$ olmaz.",
+        "Doğru: $\\ln y = x\\ln x = \\frac{\\ln x}{1/x} \\xrightarrow{\\text{L'H}} \\frac{1/x}{-1/x^2} = -x \\to 0 \\implies y \\to e^0 = 1$.",
+        "$e^1$ değil $e^0 = 1$.",
+        "Yanlış."
+      ],
+      "solution": "$\\lim_{x\\to 0^+} x\\ln x = 0 \\implies \\lim_{x\\to 0^+} x^x = e^0 = 1$.",
+      "trap": "$\\lim_{x\\to 0^+} x\\ln x = 0$ sonucunu aldıktan sonra $e^0 = 1$ yapmayı unutma!"
+    },
+    {
+      "id": "calc_int1",
+      "type": "classic",
+      "topic": "W10: u-Dönüşümü, Kısmi & Trig İntegraller",
+      "tags": [
+        "Belirsiz İntegral",
+        "u-Dönüşümü"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki belirsiz integrali hesaplayınız:\n$$\\int \\frac{e^x}{1 + e^{2x}}\\,dx$$",
+      "hint": "$e^{2x} = (e^x)^2$ yazıp $u = e^x$ dönüşümü yap!",
+      "solution": "1. $u = e^x \\implies du = e^x\\,dx$.\n2. $\\int \\frac{du}{1 + u^2} = \\arctan(u) + C = \\arctan(e^x) + C$.",
+      "rubric": [
+        "u = e^x, du = e^x dx (+3)",
+        "arctan(u) integrali (+3)",
+        "arctan(e^x) + C (+2)"
+      ],
+      "trap": "Paydada $1 + e^{2x}$ görünce $\\ln(1+e^{2x})$ yazma; payda $e^{2x}$'in türevi değil, $e^x$'in türevi var!"
+    },
+    {
+      "id": "calc_int2",
+      "type": "classic",
+      "topic": "W10: u-Dönüşümü, Kısmi & Trig İntegraller",
+      "tags": [
+        "Belirsiz İntegral",
+        "u-Dönüşümü"
+      ],
+      "difficulty": "orta",
+      "prompt": "Aşağıdaki belirsiz integrali hesaplayınız:\n$$\\int x\\sqrt{2x + 1}\\,dx$$",
+      "hint": "$u = 2x + 1$ al → $x = \\frac{u-1}{2}$ ve $dx = \\frac{du}{2}$.",
+      "solution": "1. $u = 2x + 1 \\implies x = \\frac{u-1}{2}, \\; dx = \\frac{du}{2}$.\n2. $\\int \\frac{u-1}{2}\\cdot u^{1/2}\\cdot\\frac{du}{2} = \\frac{1}{4}\\int (u^{3/2} - u^{1/2})\\,du = \\frac{1}{4}\\left(\\frac{2}{5}u^{5/2} - \\frac{2}{3}u^{3/2}\\right) + C$.\n3. $u = 2x+1$ geri yaz:\n   $\\frac{1}{10}(2x+1)^{5/2} - \\frac{1}{6}(2x+1)^{3/2} + C$.",
+      "rubric": [
+        "u=2x+1, x=(u-1)/2, dx=du/2 (+3)",
+        "Kuvvet integrali (+3)",
+        "x cinsinden +C ile sonuç (+2)"
+      ],
+      "trap": "Belirsiz integralde en sonda $u$'yu tekrar $x$'e çevirmeyi ve $+C$'yi unutma!"
+    },
+    {
+      "id": "calc_int3",
+      "type": "classic",
+      "topic": "W10: u-Dönüşümü, Kısmi & Trig İntegraller",
+      "tags": [
+        "Belirsiz İntegral",
+        "Kısmi İntegrasyon"
+      ],
+      "difficulty": "orta",
+      "prompt": "Kısmi integrasyon kullanarak hesaplayınız:\n$$\\int x^2 \\ln x\\,dx$$",
+      "hint": "LIATE kuralına göre $u = \\ln x$ ve $dv = x^2\\,dx$ seç!",
+      "solution": "1. $u = \\ln x \\implies du = \\frac{1}{x}\\,dx$; $\\; dv = x^2\\,dx \\implies v = \\frac{x^3}{3}$.\n2. $\\int x^2\\ln x\\,dx = \\frac{x^3}{3}\\ln x - \\int \\frac{x^3}{3}\\cdot\\frac{1}{x}\\,dx = \\frac{x^3}{3}\\ln x - \\frac{1}{3}\\int x^2\\,dx$.\n3. Sonuç: $\\frac{x^3}{3}\\ln x - \\frac{x^3}{9} + C$.",
+      "rubric": [
+        "u = ln x, dv = x² dx seçimi (+3)",
+        "uv - ∫v du uygulaması (+3)",
+        "x³/3 ln x - x³/9 + C (+2)"
+      ],
+      "trap": "$u = x^2$ seçersen $dv = \\ln x\\,dx$ çıkmazına girersin; Log daima Algebraic'ten önce gelir (LIATE)!"
+    },
+    {
+      "id": "calc_int4",
+      "type": "classic",
+      "topic": "W10: u-Dönüşümü, Kısmi & Trig İntegraller",
+      "tags": [
+        "Belirsiz İntegral",
+        "Kısmi İntegrasyon"
+      ],
+      "difficulty": "orta",
+      "prompt": "Kısmi integrasyon kullanarak hesaplayınız:\n$$\\int \\arctan x\\,dx$$",
+      "hint": "Tek fonksiyon varsa $u = \\arctan x$ ve $dv = dx$ seç!",
+      "solution": "1. $u = \\arctan x \\implies du = \\frac{dx}{1+x^2}$; $\\; dv = dx \\implies v = x$.\n2. $\\int \\arctan x\\,dx = x\\arctan x - \\int \\frac{x}{1+x^2}\\,dx$.\n3. İkinci integralde $w = 1+x^2, dw = 2x\\,dx \\implies \\frac{1}{2}\\ln(1+x^2)$.\n4. Sonuç: $x\\arctan x - \\frac{1}{2}\\ln(1+x^2) + C$.",
+      "rubric": [
+        "u = arctan x, dv = dx (+3)",
+        "w = 1+x² ile 2. integral (+3)",
+        "Nihai sonuç +C (+2)"
+      ],
+      "trap": "$\\int \\frac{x}{1+x^2}\\,dx$ içinde $\\frac{1}{2}$ katsayısını unutma!"
+    },
+    {
+      "id": "calc_int5",
+      "type": "classic",
+      "topic": "W10: u-Dönüşümü, Kısmi & Trig İntegraller",
+      "tags": [
+        "Belirsiz İntegral",
+        "Döngüsel Kısmi"
+      ],
+      "difficulty": "zor",
+      "prompt": "Aşağıdaki döngüsel belirsiz integrali hesaplayınız:\n$$I = \\int e^x \\cos x\\,dx$$",
+      "hint": "İki kez kısmi integrasyon uygula (her ikisinde de $u$ ve $dv$ tipini tutarlı seç), sağda $-I$ çıkınca sola at!",
+      "solution": "1. 1. Kısmi ($u = \\cos x, dv = e^x\\,dx$):\n   $I = e^x\\cos x + \\int e^x\\sin x\\,dx$.\n2. 2. Kısmi ($u = \\sin x, dv = e^x\\,dx$):\n   $I = e^x\\cos x + \\left(e^x\\sin x - \\int e^x\\cos x\\,dx\\right) = e^x(\\cos x + \\sin x) - I$.\n3. $2I = e^x(\\cos x + \\sin x) \\implies I = \\frac{e^x(\\cos x + \\sin x)}{2} + C$.",
+      "rubric": [
+        "1. kısmi (+3)",
+        "2. kısmi ile -I elde etme (+3)",
+        "2'ye bölüp +C ekleme (+2)"
+      ],
+      "trap": "2. adımda seçimi ters çevirirsen $I = I$ özdeşliğine düşersin — tutarlı ol!"
+    },
+    {
+      "id": "calc_int6",
+      "type": "mcq",
+      "topic": "W10: u-Dönüşümü, Kısmi & Trig İntegraller",
+      "tags": [
+        "Belirsiz İntegral",
+        "u-Dönüşümü"
+      ],
+      "difficulty": "temel",
+      "prompt": "$\\displaystyle \\int \\frac{(\\ln x)^3}{x}\\,dx$ belirsiz integralinin sonucu nedir?",
+      "options": [
+        "$\\frac{(\\ln x)^4}{4} + C$",
+        "$3(\\ln x)^2 + C$",
+        "$\\frac{(\\ln x)^4}{4x} + C$",
+        "$(\\ln x)^4 + C$"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Doğru: $u = \\ln x, du = \\frac{dx}{x} \\implies \\int u^3\\,du = \\frac{u^4}{4} + C = \\frac{(\\ln x)^4}{4} + C$.",
+        "Türev alınmış.",
+        "$1/x$ zaten $du$ içine girdi, tekrar paydada kalmaz!",
+        "4'e bölünmemiş."
+      ],
+      "solution": "$u = \\ln x \\implies du = dx/x \\implies \\int u^3\\,du = \\frac{1}{4}(\\ln x)^4 + C$.",
+      "trap": "$dx/x$ tamamen $du$'ya dönüşür!"
+    },
+    {
+      "id": "calc_int7",
+      "type": "classic",
+      "topic": "W12: Trig Dönüşüm & Basit Kesirler",
+      "tags": [
+        "Belirsiz İntegral",
+        "Tam Kare"
+      ],
+      "difficulty": "orta",
+      "prompt": "Tam kareye tamamlayarak aşağıdaki belirsiz integrali hesaplayınız:\n$$\\int \\frac{dx}{x^2 + 4x + 13}$$",
+      "hint": "$x^2 + 4x + 13 = (x+2)^2 + 3^2$ yaz ve $\\int \\frac{du}{u^2+a^2} = \\frac{1}{a}\\arctan(u/a) + C$ uygula.",
+      "solution": "1. Payda: $x^2 + 4x + 13 = (x+2)^2 + 9 = (x+2)^2 + 3^2$.\n2. $u = x+2, du = dx, a = 3$:\n   $\\int \\frac{du}{u^2 + 3^2} = \\frac{1}{3}\\arctan\\left(\\frac{x+2}{3}\\right) + C$.",
+      "rubric": [
+        "Tam kare (x+2)² + 9 (+3)",
+        "1/a arctan(u/a) kuralı (+3)",
+        "Doğru sonuç +C (+2)"
+      ],
+      "trap": "Baştaki $\\frac{1}{a} = \\frac{1}{3}$ çarpanını unutma!"
+    },
+    {
+      "id": "calc_int8",
+      "type": "classic",
+      "topic": "W12: Trig Dönüşüm & Basit Kesirler",
+      "tags": [
+        "Belirsiz İntegral",
+        "Basit Kesirler"
+      ],
+      "difficulty": "orta",
+      "prompt": "Basit kesirlere ayırarak aşağıdaki belirsiz integrali hesaplayınız:\n$$\\int \\frac{3x + 5}{x^2 - 1}\\,dx$$",
+      "hint": "$x^2 - 1 = (x-1)(x+1) \\implies \\frac{A}{x-1} + \\frac{B}{x+1}$.",
+      "solution": "1. $\\frac{3x+5}{(x-1)(x+1)} = \\frac{A}{x-1} + \\frac{B}{x+1} \\implies 3x+5 = A(x+1) + B(x-1)$.\n2. $x = 1 \\implies 8 = 2A \\implies A = 4$.\n   $x = -1 \\implies 2 = -2B \\implies B = -1$.\n3. $\\int \\left(\\frac{4}{x-1} - \\frac{1}{x+1}\\right)dx = 4\\ln|x-1| - \\ln|x+1| + C$.",
+      "rubric": [
+        "A = 4 ve B = -1 (+4)",
+        "Logaritmik integral ve mutlak değer (+3)",
+        "+C sabiti (+1)"
+      ],
+      "trap": "$B$'yi bulurken $x=-1$ koyunca $-2B = 2 \\implies B = -1$ işaretine dikkat et!"
     }
   ],
-  "contentVersion": 2,
+  "contentVersion": 3,
   "studyNotes": [
     {
       "topic": "W1–W2: Fonksiyonlar, Ters & Logaritma",

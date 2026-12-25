@@ -1,0 +1,1267 @@
+{
+  "id": "eed1009-reading-writing",
+  "contentVersion": 2,
+  "title": "EED 1009 — Development of Reading & Writing Skills (Passage + Lecture Paketi)",
+  "description": "Dr. Olcay Akay & Dr. Neslihan Avcu'nun 13 ders slaytı ve tüm doğrudan okuma parçalarından (Passages 1–2, History of EE, Circuit Elements, Power Systems, Modulation, Recording, PID, Reed Switch, Space Elevator) hazırlanmış sınav paketi + Ders Anlatım & Kalıplar.",
+  "referenceSheet": [
+    {
+      "title": "EEE Technical Vocabulary (General English → EEE Meaning)",
+      "items": [
+        "**phase** (out of phase): Same frequency, time lag / unsynchronized",
+        "**field**: Space around charged particles or magnetic force (electric/magnetic field)",
+        "**junction**: Connection between two+ conductors or dissimilar metals (thermocouple)",
+        "**current / charge / resistance / ground / load / branch / bus / gain**: Technical meanings in circuits",
+        "**offset / droop**: Steady-state error in proportional (P) control where actual value stays slightly below set point",
+        "**overshoot**: Output temporarily exceeds the desired set point"
+      ]
+    },
+    {
+      "title": "Sinusoidal Wave & Modulation Key Formula (Lecture 7)",
+      "items": [
+        "Periodic wave: $y(t) = A\\cos(2\\pi f t + \\phi) + B$",
+        "$A$ = Amplitude (centre line to peak, or peak-to-trough / 2)",
+        "$T = 1/f$ = Period ($f$ = Frequency in Hz)",
+        "$\\phi$ = Phase shift (positive shifts to the **left**), $B$ = DC offset (vertical shift)"
+      ]
+    },
+    {
+      "title": "Power Distribution Voltage Levels (Lecture 6)",
+      "items": [
+        "Power station generation: **25 kV** → stepped up for long-distance grid transmission",
+        "Main grid supply points → **33 kV** (heavy industry)",
+        "Intermediate substations → **11 kV** (light industry)",
+        "Distribution substations → **415 V (3-phase)** and **240 V (1-phase)** (domestic)"
+      ]
+    },
+    {
+      "title": "Technical Project Report Structure (Lecture 9)",
+      "items": [
+        "1. Title Page → 2. Abstract (Summary, $\\le$ half a page) → 3. Table of Contents → 4. Introduction",
+        "5. Middle Sections (numbered headings/subheadings) → 6. Conclusions → 7. References → 8. Appendices"
+      ]
+    }
+  ],
+  "studyNotes": [
+    {
+      "topic": "L1–L2: EEE Vocabulary, Word Building & Prefixes",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "3 dk",
+      "shortSummary": "• **Genel İngilizce → EEE Anlamı:** `phase` (out of phase = aynı frekans, zaman gecikmesi), `field` (elektrik/manyetik alan), `junction` (iletkenlerin veya farklı metallerin birleşim noktası), `branch` (devre kolu/alt dal).\n• **Önekler (Prefixes):** `micro-` ($10^{-6}$), `milli-` ($10^{-3}$), `kilo-` ($10^3$), `mega-` ($10^6$), `giga-` ($10^9$), `semi-` (yarı), `multi-` (çoklu), `de-` (tersine çevirme: `demodulate`, `demagnetize`), `non-`/`in-`/`un-` (olumsuz).\n• **Sonekler (Suffixes):** `-ion/-tion` (isim: `transmission`, `modulation`), `-or/-er` (cihaz/etken: `resistor`, `conductor`, `oscillator`), `-ive/-al` (sıfat: `conductive`, `electrical`).\n• **Sınav İpucu:** Bir kelimenin EEE bağlamındaki anlamını çözerken önce genel İngilizce anlamından ipucu çıkar.",
+      "detailedSummary": "**1. Genel İngilizce Kelimelerin EEE Anlamları (Lecture 2)**\nDerste özellikle vurgulanan örnek:\n- *General English:* \"My teenage son is going through a difficult **phase**\" → geçici dönem.\n- *EEE English:* \"Two oscillators are **out of phase** with each other\" → iki osilatör aynı frekansta ama aralarında zaman gecikmesi (unsynchronized) var.\n- **field:** Yüklü parçacıkları çevreleyen veya manyetik kuvvetin bulunduğu uzay (`electric field`, `magnetic field`, `gravitational field`).\n- **junction:** İki veya daha fazla iletkenin ya da termokupldaki gibi iki farklı metalin temas noktası.\n\n**2. Kelime Türetme (Word Building)**\nKök kelimeden isim, fiil, sıfat üretmek hem okuma parçalarında hem boşluk doldurmada çıkar: `conduct` (v) → `conductor` (n, cihaz/madde) → `conductivity` (n, özellik) → `conductive` (adj). `modulate` → `modulation` → `demodulate` (ters işlem).",
+      "formulas": [
+        {
+          "name": "Out of Phase (EEE Tanımı)",
+          "formula": "Same frequency + time lag (unsynchronized)"
+        },
+        {
+          "name": "Ters İşlem Öneki (de-)",
+          "formula": "`modulate → demodulate`, `magnetize → demagnetize`"
+        },
+        {
+          "name": "Cihaz / Eleman Soneki (-or / -er)",
+          "formula": "`resist → resistor`, `conduct → conductor`, `transmit → transmitter`"
+        }
+      ]
+    },
+    {
+      "topic": "L3: Branches of EE & Materials (Passages 1–2)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Passage 1 (Branches of EE):** En büyük dal **computing** (donanım + yazılım; entegre devre tasarımı = **microelectronics**). Diğer temel dallar: power, electronics, telecommunications, control, signal processing.\n• **Passage 2 (Materials):** Elektrik akımı = serbest elektronların pozitif uca hareketi. 3 sınıf: **conductors, insulators, semiconductors**.\n• **İletken İstisnaları:** Tüm metaller iletkendir ama **manganin** zayıf iletkendir; **copper** iyi iletken (kablolarda); **carbon** iyi iletken bir ametal; **salt water** sıvı iletken.\n• **Yalıtkan Gerçeği:** Rubber, nylon, porcelain, air yalıtkandır ama **mükemmel yalıtkan yoktur** (ihmal edilebilir çok küçük akım geçer).\n• **Yarı İletkenler & Termistör:** Germanium, silicon ve bazı metal oksit karışımları (**thermistors**). Termistörün direnci sıcaklık arttıkça hızla **düşer** → sıcaklık sensörlerinde kullanılır.",
+      "detailedSummary": "**1. Reading Passage 1 — What are the branches of Electrical Engineering?**\nElektrik mühendisliği dalları birbirine sıkı sıkıya bağlıdır (özellikle **electronics**). **Computing** dalı belki de en büyük daldır: endüstriyel tesis kontrolünden masaüstü bilgisayarlara, DVD oynatıcılardan oyun konsollarına kadar uzanır. Çok küçük elektronik elemanların entegre devrede (IC) tasarlanıp bağlanması **microelectronics** olarak adlandırılır.\n\n**2. Reading Passage 2 — Conductors, Insulators and Semiconductors**\nBir cisme pil bağlandığında serbest elektronlar pozitif uca doğru akar (electric current). Sınavda birebir sorulan kritik detaylar:\n- **Manganin:** Metal olmasına rağmen *poor conductor*.\n- **Carbon:** Ametal olmasına rağmen iyi iletken (*non-metal which conducts well*).\n- **Salt water:** Sıvı iletken (*liquid conductor*).\n- **No perfect insulators:** Tüm yalıtkanlar çok az elektron akışına izin verir ama ihmal edilir.\n- **Thermistors:** Metal oksit karışımlarıdır; sıcaklık arttıkça dirençleri hızla düşer (*resistance falls rapidly as temperature rises*), bu yüzden sıcaklık algılama cihazlarında kullanılır.",
+      "formulas": [
+        {
+          "name": "3 Malzeme Sınıfı (Passage 2)",
+          "formula": "`Conductors` (easy path) | `Insulators` (do not easily release $e^-$) | `Semiconductors` (midway)"
+        },
+        {
+          "name": "Termistör Davranışı",
+          "formula": "$T \\uparrow \\implies R_{\\text{thermistor}} \\downarrow$ (used in temperature-sensing devices)"
+        }
+      ]
+    },
+    {
+      "topic": "L4: History of Electrical & Electronics Engineering",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **19. Yy İlk Yarısı:** **Ohm** (akım-potansiyel ilişkisi, 1830'lar), **Faraday** (elektromanyetik indüksiyon, homopolar jeneratör), **Henry** (telgrafı icat etti) & **Morse** (1837'de ticarileştirdi).\n• **1864 Maxwell:** Elektrik yasalarını matematiksel özetledi, elektromanyetik radyasyonu (**radio waves**) öngördü.\n• **AC vs DC Savaşı:** **Bell** telefon (1876), **Edison** ampul (1878) ve ilk büyük **DC** şebekesi (General Electric); **Tesla** **AC** ve indüksiyon motoru — AC güvenlik ve verimlilikle kazandı.\n• **Radyo & Elektronik:** **Edison effect** (sıcak katottan $e^-$ yayılımı → vakum tüpleri), **1897 elektronun keşfi** (elektroniğin başlangıcı), **Hertz** (1888 radyo dalgası), **Tesla** (1895, 80+ km), **Popov** (1896, 60 m), **Marconi** (2.4 km), **Fessenden** (1906 ilk radyo yayını).\n• **1930 & II. Dünya Savaşı:** `electronics` terimi 1930'da çıktı. WWII: **radar**, **magnetron** (Randall & Boot, Birmingham 1940), **Colossus** (Flowers, Alman şifrelerini çözmek için).",
+      "detailedSummary": "**1. Elektrik Mühendisliğinin Doğuşu (1950'ye kadar)**\n17. yüzyıldan beri Avrupa'da elektrik olayları incelense de ilk önemli gelişmeler 19. yüzyılın ilk yarısında oldu. Ancak elektrik mühendisliğinin ayrı bir disiplin olarak ortaya çıkışı **19. yüzyılın ikinci yarısında** modern araştırma araçlarıyla birleşmesiyle gerçekleşti.\n\n**2. AC – DC Rekabeti ve Radyo Çağı**\nEdison DC ile ilk büyük dağıtım şebekesini kurdu; Tesla'nın AC sistemi uzun mesafe dağıtımında daha güvenli ve verimli olduğu için dünya çapında DC'nin yerini aldı. **Edison effect** (sıcak metal katodun vakumda elektron yayması) vakum tüplerinin temelidir; alternatif akımda bile vakumdaki akım daima filamentten plakaya tek yönde akar.\n\n**3. II. Dünya Savaşı Atılımları**\nSavaştan önce konu çoğunlukla *radio engineering* olarak bilinir ve üniversitelerde yalnızca fizik bölümünün parçası olarak okutulurdu. Savaşta İngiltere'de **magnetron** (Randall & Boot, 1940), radar, uçak radyo yönlendirmesi ve Flowers tarafından yapılan erken elektronik bilgisayar **Colossus** geliştirildi.",
+      "formulas": [
+        {
+          "name": "Kronoloji — 1830'lar–1864",
+          "formula": "`Ohm` (1830s) → `Faraday` (induction) → `Henry/Morse` (1837 telegraph) → `Maxwell` (1864 EM waves)"
+        },
+        {
+          "name": "Kronoloji — 1876–1906",
+          "formula": "`Bell` (1876) → `Edison` (1878 DC) vs `Tesla` (AC) → `Hertz` (1888) → `Electron` (1897) → `Fessenden` (1906)"
+        },
+        {
+          "name": "Kronoloji — 1930–1940'lar",
+          "formula": "`Electronics term` (1930) → `Magnetron` (Randall & Boot, 1940) → `Colossus` (Flowers)"
+        }
+      ]
+    },
+    {
+      "topic": "L5: Circuit Elements & Electrical Components",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "3 dk",
+      "shortSummary": "• **Devrenin 4 Temel Elemanı:** (1) **Source** (EMF/enerji sağlar: pil, jeneratör), (2) **Load** (elektriği başka enerjiye çevirir: lamba, motor), (3) **Transmission system** (akımı taşır: kablolar), (4) **Control** (akımı açar/kapar/ayarlar: anahtar, transistör).\n• **Akım Yönü:** Akım yüksek potansiyelden düşük potansiyele doğru kapalı bir yol (electric circuit) boyunca akar.\n• **Temel Pasif Elemanlar:** **Resistor** (akımı sınırlar, $V=IR$), **Capacitor** (elektrik alanında yük/enerji depolar), **Inductor** (manyetik alanda enerji depolar).\n• **Yarı İletken Elemanlar:** **Diode** (akımı tek yönde geçirir), **Transistor** (anahtarlama ve yükseltme/amplification yapar).",
+      "detailedSummary": "**1. Reading Passage — Circuit Elements (Lecture 5)**\nElektrik akımı yalnızca izleyebileceği kapalı bir yol (**electric circuit**) varsa yüksek potansiyelden düşük potansiyele akar. Her devrede mutlaka 4 bileşen bulunur:\n1. **Source:** Elektromotor kuvveti (EMF) sağlayarak potansiyel farkı oluşturur (pil, jeneratör).\n2. **Load:** Elektrik enerjisini ısı, ışık veya mekanik enerjiye dönüştürür.\n3. **Transmission system:** Akımı kaynaktan yüke iletir (teller, PCB yolları).\n4. **Control:** Devreyi açıp kapar veya akım/gerilim seviyesini düzenler (switch, dimmer, transistor).\n\n**2. Bileşen İşlevleri ve Eşleştirme**\nSınavda bileşen adı ↔ görev eşleştirmesi sık sorulur: `capacitor` (stores charge, blocks DC, passes AC), `inductor` (opposes changes in current), `fuse` (protects circuit by melting on overcurrent), `transformer` (steps AC voltage up or down).",
+      "formulas": [
+        {
+          "name": "Devrenin 4 Temel Bileşeni",
+          "formula": "`Source` + `Load` + `Transmission System` + `Control`"
+        },
+        {
+          "name": "Ohm Yasası",
+          "formula": "$V = I \\cdot R$ (Voltage = Current $\\times$ Resistance)"
+        }
+      ]
+    },
+    {
+      "topic": "L6: Power Systems & Electricity Distribution",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "3 dk",
+      "shortSummary": "• **Dağıtım Zinciri (Doğru Sıra):** (1) Power station **25 kV** üretim → (2) Transformer ile yüksek gerilime **step up** → (3) Switching compound → **Grid** → (4) Main supply points (**33 kV** ağır sanayi) → (5) Intermediate substations (**11 kV** hafif sanayi) → (6) Distribution substations (**415 V 3-faz / 240 V 1-faz**) → (7) Domestic consumer.\n• **Güç Talebi Terimleri:** `peak demand` (maksimum güç gereksinimi), `fluctuations` (genel dalgalanmalar), `peaks and troughs` (tepe ve çukurlar), `blips` (anlık yükseliş-düşüş), `continuous` (kesintisiz), `continual` (düzenli tekrarlanan), `range` (üst-alt sınır arası), `band of fluctuation` (iniş-çıkış bölgesi).\n• **Neden Step-Up?** Yüksek gerilimle iletimde akım ($I = P/V$) düşer, böylece hat kaybı ($I^2 R$) azalır.",
+      "detailedSummary": "**1. Describing a Process — Elektrik Dağıtım Süreci (Lecture 6)**\nSlayttaki cümle sıralama alıştırmasının tam ve doğru akışı:\n1. Electricity is generated at the power station at **25 kV**.\n2. It is **stepped up** by a transformer to high voltages for long-distance distribution.\n3. It passes via the **switching compound** to the **grid**.\n4. It is distributed via the grid to **supply points** (stepped down to **33 kV** for heavy industry).\n5. It is distributed via overhead or underground cables to **intermediate substations** (reduced to **11 kV** for light industry).\n6. It is fed to **distribution substations** (stepped down to **415 V, 3-phase** and **240 V, 1-phase**).\n7. It is distributed to the **domestic consumer**.\n\n**2. `Continuous` vs `Continual` Tuzağı**\n`continuous` = hiç kesilmeden (*without interruption*); `continual` = düzenli aralıklarla tekrarlanan (*regular, repetitive*).",
+      "formulas": [
+        {
+          "name": "Gerilim Kademeleri (Lecture 6)",
+          "formula": "`25 kV` (üretim) $\\uparrow$ Grid $\\downarrow$ `33 kV` (ağır sanayi) $\\downarrow$ `11 kV` (hafif sanayi) $\\downarrow$ `415 V / 240 V` (ev)"
+        },
+        {
+          "name": "Continuous vs Continual",
+          "formula": "`continuous` = without interruption | `continual` = regular, repetitive"
+        }
+      ]
+    },
+    {
+      "topic": "L7: Telecommunication & Modulation",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Periyodik Dalga Denklemi:** $y(t) = A\\cos(2\\pi f t + \\phi) + B$ → $A$ genlik, $T = 1/f$ periyot, $\\phi$ faz kayması (**pozitif sola kaydırır!**), $B$ DC offset (düşey kayma).\n• **Modülasyon Nedir?** Radyo dalgasıyla bilgi iletmek için dalganın bir özelliğini değiştirmektir. En basit hali: dalgayı açıp kapamak (**Morse code**).\n• **Carrier vs Modulating Signal:** Yüksek frekanslı radyo dalgası = **carrier wave** (taşıyıcı); ses/müzik sinyali = **modulating signal** (doğrudan iletilemez).\n• **Alıcıda İşlem:** Alınan modüleli dalga **demodulated** edilir ve orijinal ses sinyali geri kazanılır.\n• **3 Temel Modülasyon:** **AM** (Amplitude), **FM** (Frequency), **PM** (Phase) Modulation.",
+      "detailedSummary": "**1. Reading Passage — Amplitude, Period, Phase Shift & Frequency**\nSinüs ve kosinüs gibi sonsuza kadar tekrarlanan fonksiyonlara **Periodic Functions** denir. **Period ($T$)** bir tepeden sonraki tepeye (veya eşleşen iki nokta arasına) kadar olan süredir. **Amplitude ($A$)** merkez çizgisinden tepeye/çukura olan yüksekliktir (veya tepeden çukura yüksekliğin yarısıdır). **Phase shift ($\\phi$)** yatay kayma, **DC offset ($B$)** düşey kaymadır.\n\n**2. Reading Passage — Modulation (Lecture 7)**\nKonuşma ve müzik düşük frekanslı ses sinyalleri üretir ve bunlar radyo dalgası olarak doğrudan uzun mesafelere iletilemez. Bu yüzden yüksek frekanslı bir **carrier wave** üzerine bindirilir (**modulation**). Alıcıda **demodulation** yapılarak orijinal ses sinyali kurtarılır. Dalganın üç büyüklüğünden (amplitude, frequency, phase) herhangi biri modüle edilebilir; en yaygın ikisi **AM** ve **FM**'dir.",
+      "formulas": [
+        {
+          "name": "Genel Periyodik Dalga Denklemi",
+          "formula": "$y(t) = A\\cos(2\\pi f t + \\phi) + B$"
+        },
+        {
+          "name": "Periyot – Frekans İlişkisi",
+          "formula": "$T = \\frac{1}{f} \\iff f = \\frac{1}{T}$"
+        },
+        {
+          "name": "Faz Kayması Yönü",
+          "formula": "$\\phi > 0 \\implies$ sola (left) kayma | $B$ = DC offset (düşey kayma)"
+        }
+      ]
+    },
+    {
+      "topic": "L8: Signal Processing, Recording & Reverb",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "3 dk",
+      "shortSummary": "• **Kayıt Aşamaları:** (1) Müzisyenler farklı mikrofonlarla çalar → (2) Mikrofonlar 72 kanala kadar **mixer / mixing desk**'e bağlanır → (3) Seviye **VU meter / bargraph** ve **EQ** (bass/treble) ile ayarlanır → (4) **Multitrack tape recorder**'a kaydedilir → (5) **Mastered down** (tekrar miksere dönüp efekt/reverb eklenir) → (6) **Two-track mastering machine** (2 stereo kanallı master tape).\n• **Kayıt Seviyesi Tuzağı:** Çok düşük seviye → **background hiss** (dip gürültüsü); çok yüksek seviye → **distortion** (bozulma).\n• **Echo vs Reverb:** **Echo** sesin tekil, belirgin gecikmeli tekrarıdır; **Reverb (reverberation)** çok sayıda yakın yansımanın birleşip mekan hissi (büyük salon gibi) vermesidir.",
+      "detailedSummary": "**1. Reading Passage — Making a Recording (Lecture 8)**\nProfesyonel kayıtta her vokalist veya enstrüman bir mikrofona, her mikrofon da mikserdeki (up to **72 channels**) bir kanala bağlanır. Ses mühendisi **VU meter** veya ışıklı **bargraph** ile kayıt seviyesini ayarlar:\n- *Too low a level* → **background hiss**.\n- *Too high a level* → **distortion**.\nMikserde ayrıca bas ve tiz ayarlayan **EQ (equalization)** kontrolleri vardır. Çok kanallı kaydediciye (multitrack) alındıktan sonra sesler tekrar miksere beslenerek **mastered down** edilir; bu sırada **reverb** gibi efektler eklenir ve son ürün **two-track mastering machine** üzerinde iki stereo kanallı **master tape** olarak çıkar.",
+      "formulas": [
+        {
+          "name": "Kayıt Seviyesi Hatası (Lecture 8)",
+          "formula": "`Too low` → background hiss | `Too high` → distortion"
+        },
+        {
+          "name": "Kayıt Zinciri Sırası",
+          "formula": "`Mic` → `Mixer (VU + EQ)` → `Multitrack` → `Master down (+Reverb)` → `2-Track Stereo Master`"
+        }
+      ]
+    },
+    {
+      "topic": "L9: Project Report & Effective Presentation",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "3 dk",
+      "shortSummary": "• **Proje Raporunun 4 Özelliği:** Hızlı/kolay iletişim, **seçici okuma (selective reading)** için tasarım, numaralı başlık/alt başlıklar, veriyi aktarmak için şekil ve diyagramlar.\n• **8 Temel Bölüm:** Title page → Abstract (Summary, $\\le$ yarım sayfa) → Table of Contents → Introduction → Middle sections (numbered) → Conclusions → References → Appendices.\n• **Title Page İçeriği:** Başlık, yazar adları ve öğrenci numaraları, ders adı/kodu, bölüm/üniversite, teslim tarihi.\n• **Abstract Tuzağı:** Abstract bir giriş (introduction) **değildir**; tüm raporun (amaç, yöntem, temel sonuç) kısa özetidir ve en sonda yazılır.\n• **Etkili Sunum:** Slaytlara uzun paragraflar yazma (madde işaretleri kullan), dinleyiciyle göz teması kur, zamanı yönet, grafiklerle destekle.",
+      "detailedSummary": "**1. How to Write a Project Report (Lecture 9)**\nMühendislikte teknik rapor; araştırma, inceleme ve tasarım projelerinin sonuçlarını aktarmanın standart formatıdır. Üniversitede hocalar konuya hakimiyetini ölçmek için, iş hayatında ise yöneticiler, müşteriler ve sahadaki mühendisler tasarımından üretim yapmak için okur.\n- **Selective reading:** Okuyucu baştan sona okumak zorunda kalmadan başlık ve özetle aradığı bilgiye hemen ulaşabilmelidir.\n- **Abstract:** Genelde yarım sayfayı geçmez; raporun özünü özetler.\n- **Appendices:** Ana metni boğacak ham veriler, uzun kodlar veya ek tablolar buraya konur.\n\n**2. Effective Presentation Kuralları**\nİyi bir teknik sunum 3 ana parçadan oluşur: *Introduction* (konuyu tanıt, akışı ver), *Main Body* (sade, okunabilir görseller ve kısa maddeler), *Conclusion* (ana bulguları özetle ve soruları al).",
+      "formulas": [
+        {
+          "name": "Rapor Sıralaması (Lecture 9)",
+          "formula": "`Title` → `Abstract` → `TOC` → `Intro` → `Body (Numbered)` → `Conclusions` → `References` → `Appendices`"
+        },
+        {
+          "name": "Abstract Kuralı",
+          "formula": "Brief overview of whole report ($\\le$ half page) — NOT an introduction"
+        }
+      ]
+    },
+    {
+      "topic": "L10: Control Loop Feedback Mechanisms (PID)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **On-Off Kontrol:** En basit geri besleme (fırın ya tam güç açık ya kapalı) → sıcaklıkta **büyük dalgalanma (large fluctuation)** yapar.\n• **P (Proportional):** Çıktıyı **mevcut hataya (current error)** orantılı ayarlar. Dalgalanmayı azaltır ama iki sorunu vardır: **overshoot/oscillation** (hızlı tepki istenirse kararsızlaşır) ve **offset / droop** (sıcaklık hep ayar noktasının biraz altında kalır!).\n• **I (Integral):** Hatanın **toplamı ve süresine (sum of recent errors & duration)** göre tepki verir → **droop/offset'i tamamen yok eder** ve hedefe ulaşmayı hızlandırır, ama hâlâ **overshoot** eğilimi kalır.\n• **D (Derivative):** Hatanın **değişim hızına (rate of change)** göre tepki verir → **gelecekteki hataları öngörür**, sönümleme (damped response) sağlar ve **overshoot'u azaltır**.\n• **Tuning (Ayarlama):** PID tek başına kararlılığı garantilemez; P, I, D katsayıları sistemin doğasına göre sahada **tuned** edilmelidir.",
+      "detailedSummary": "**Reading Passage — Control Loop Feedback Mechanisms (Lecture 10)**\nSınavda doğrudan sorulma ihtimali en yüksek metinlerden biri! Mutfaktaki elektrikli fırın örneği üzerinden 4 aşamayı net bil:\n1. **On-Off:** Isıtıcı yalnızca maksimum güç veya kapalı durumdadır → büyük sıcaklık dalgalanması.\n2. **Proportional (P):** Mevcut hataya göre değişken güç verir. Neden **offset (droop)** oluşur? Çünkü ısıtıcı ancak fırın sıcaklığı ile hedef sıcaklık *farklıysa* ısı verir; bu yüzden son sıcaklık hep hedefin biraz altında kalır.\n3. **Proportional + Integral (PI):** Integral terimi hatanın büyüklüğü ve süresinin toplamına bakar → **droop'u giderir** ama **overshoot** devam eder.\n4. **PID (P + I + D):** Derivative terimi hatanın değişim hızına bakarak gelecek hatayı öngörür, tepkiyi sönümler ve overshoot'u azaltır. Ancak her PID sistemi mutlaka **tuning** ister; yanlış parametrelerle sistem yine dalgalanıp kararsız olabilir.",
+      "formulas": [
+        {
+          "name": "P (Proportional) Rolü",
+          "formula": "Current error → reduces fluctuation, causes **offset/droop** & overshoot"
+        },
+        {
+          "name": "I (Integral) Rolü",
+          "formula": "Sum & duration of recent errors → **eliminates droop/offset**"
+        },
+        {
+          "name": "D (Derivative) Rolü",
+          "formula": "Rate of change of error → predicts future errors, **reduces overshoot** (damped response)"
+        }
+      ]
+    },
+    {
+      "topic": "L11: Sensors (Reed Switch) & Remote Control Unit",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "3 dk",
+      "shortSummary": "• **Reed Switch Yapısı:** Kolayca mıknatıslanıp demıknatıslanan **ferromagnetic** malzemeden 2 yaprak (reed), koruma amaçlı **cam kapsül (glass envelope)** içinde mühürlüdür.\n• **Neden Azot (Nitrogen)?** Cam kapsülün içindeki **nitrogen**, kontakların **korozyonunu (corrosion)** önler.\n• **Çalışma Prensibi:** Mıknatıs yaklaştırılınca yapraklar mıknatıslanır, birbirini çeker ve **kapanır (close)**; mıknatıs uzaklaştırılınca **açılır (open)**.\n• **Remote Control Unit:** Hesap makinesi gibi tuşların altından kesişen **tel matrisi (matrix of wires)** geçer. Tuşa basılınca devre tamamlanır → sinyal **microchip**'e gider → microchip ön taraftaki **LED**'e (IR LED) aç-kapa elektrik darbeleri (**on-off electrical pulses**) gönderir.",
+      "detailedSummary": "**1. Reading Passage — Reed Switch & Door Alarm (Lecture 11)**\nSlaytta doğrudan sorulan 3 klasik soru ve kesin cevapları:\n- *Why are the reeds sealed in a glass envelope?* → To protect them.\n- *Why does the envelope contain nitrogen?* → To prevent corrosion of the contacts.\n- *How does it operate?* → Bringing a magnet close magnetizes the ferromagnetic reeds so they attract each other and close the circuit; removing the magnet opens them.\n\n**2. Reading Passage — Remote Control Unit**\nUzaktan kumandada her tuşun altında kesişen bir tel matrisi vardır. Tuşa basmak elektrik devresini tamamlar, mikroçipe sinyal gider ve mikroçip ön uçtaki LED'e (genellikle kızılötesi) bir dizi **on-off electrical pulses** göndererek televizyona/cihaza kodlu komut iletir.",
+      "formulas": [
+        {
+          "name": "Reed Switch Koruma Mantığı",
+          "formula": "`Glass envelope` = protection | `Nitrogen` = prevents corrosion of contacts"
+        },
+        {
+          "name": "Remote Control Sinyal Akışı",
+          "formula": "`Key press (wire matrix)` → `Microchip` → `On-off electrical pulses` → `LED`"
+        }
+      ]
+    },
+    {
+      "topic": "L12–L13: Numbers, Dimensions & Space Elevator",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Sayı Okuma (Lecture 12):** Ondalık noktadan sonraki her rakam **tek tek** okunur (`4.698` = *four point six nine eight*). Kesirler: `1/3` (*one third*), `3/4` (*three quarters*), `2/5` (*two fifths*), `3 1/2` (*three and a half*).\n• **5 Kesir Türü:** **Proper** ($3/4$, pay < payda), **Improper** ($9/3, 7/5$, pay $\\ge$ payda), **Mixed** ($3\\frac{3}{4}$), **Unit** ($1/4, 1/2$, pay = 1), **Like** ($8/5, 2/5$, paydalar eşit).\n• **Space Elevator (Lecture 13 Passage):** Arthur C. Clarke'ın **1979** romanı *The Foundations of Paradise* ile çıktı; **NASA Space Elevator Challenge** yarışması başlattı.\n• **Teknik Detaylar:** Amaç patlayıcı ve çevreye zararlı roketler olmadan **payload** (uydu, malzeme, astronot) taşımak. Yörünge yüksekliği **35,790 km** (ekvator üzerinde sabit **geostationary orbit**). İnanılmaz güçlü ve hafif kablo (henüz büyük ölçüde teorik) + **electromagnetic force** ile çalışan uzaktan kumandalı asansör araçları.",
+      "detailedSummary": "**1. Sayı ve Kesir Sınıflandırması (Lecture 12)**\n- **Cardinal numbers:** `1, 2, 3...` | **Ordinal numbers:** `first, second, third...`\n- **Decimals:** `2.87` → *two point eight seven* (ASLA *two point eighty-seven* deme!).\n- **Mixed fractions:** `3 5/8` → *three and five eighths* veya *three and five over eight*.\n- **Boyut Sıfat ↔ İsim:** `long / length`, `wide / width`, `high / height`, `deep / depth`, `thick / thickness`, `heavy / weight`.\n\n**2. Reading Passage — Space Elevators: Preparing for Takeoff (Lecture 13)**\n1979'da bilim kurgu olarak başlayan fikir 30 yıl sonra NASA'nın ödüllü yarışmasıyla ciddi mühendislik projesine dönüştü. Kablo bir uçtan yerdeki **base station**'a, diğer uçtan ekvator üzerinde sabit duran **geostationary orbit** uydusuna (35,790 km yükseklikte) bağlanır. Asansör araçları (*lift vehicles*) elektromanyetik kuvvetle tırmanıp iner (*ascend and descend*) ve uzaktan kontrol edilir.",
+      "formulas": [
+        {
+          "name": "5 Kesir Sınıfı (Lecture 12)",
+          "formula": "`Proper` ($3/4$) | `Improper` ($7/5$) | `Mixed` ($3\\frac{3}{4}$) | `Unit` ($1/n$) | `Like` (aynı payda)"
+        },
+        {
+          "name": "Ondalık Okuma Kuralı",
+          "formula": "Noktadan sonrası tek tek: `2.87` → *two point eight seven*"
+        },
+        {
+          "name": "Space Elevator Kritik Verileri",
+          "formula": "`1979` (Clarke) | `35,790 km` (geostationary orbit) | `Electromagnetic` lift vehicles"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "rw01",
+      "type": "mcq",
+      "topic": "L1–L2: EEE Vocabulary, Word Building & Prefixes",
+      "tags": [
+        "Vocabulary",
+        "Lecture 2"
+      ],
+      "difficulty": "temel",
+      "prompt": "In Lecture 2, the sentence 'Two oscillators are out of phase with each other' is given as an example of a general English word with a special EEE meaning. What does 'out of phase' mean in Electrical Engineering?",
+      "options": [
+        "The two oscillators are broken and produce no signal.",
+        "The two oscillators have the same frequency, but there is a time lag between them (unsynchronized).",
+        "One oscillator runs on AC while the other runs on DC.",
+        "The two oscillators are going through a temporary developmental stage."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Out of phase does not mean broken.",
+        "Verbatim from Lecture 2: same frequency with a time lag (unsynchronized).",
+        "AC vs DC is unrelated to phase difference between oscillators.",
+        "That is the general English meaning ('going through a difficult phase'), not the EEE meaning."
+      ],
+      "solution": "In EEE, 'out of phase' means two periodic signals/oscillators share the same frequency but reach corresponding points at different times (there is a time lag between them).",
+      "trap": "Do not confuse the general English meaning (a temporary stage) with the technical EEE meaning."
+    },
+    {
+      "id": "rw02",
+      "type": "mcq",
+      "topic": "L1–L2: EEE Vocabulary, Word Building & Prefixes",
+      "tags": [
+        "Vocabulary",
+        "Lecture 2"
+      ],
+      "difficulty": "temel",
+      "prompt": "According to Lecture 2, which EEE term is defined as 'the connection between two or more conductors, or the contact between two dissimilar metals or materials, as in a thermocouple'?",
+      "options": [
+        "Field",
+        "Phase",
+        "Junction",
+        "Branch"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Field is the space surrounding electrically charged particles or a magnetic force.",
+        "Phase relates to timing/synchronization of periodic waves.",
+        "Correct — exact definition of 'junction' from Lecture 2.",
+        "Branch refers to a path in a circuit or a subdivision of engineering."
+      ],
+      "solution": "'Junction' describes both the connection of conductors and the contact of two dissimilar metals (e.g., thermocouple, p-n junction).",
+      "trap": "Look for the keyword 'connection / contact between two dissimilar metals'."
+    },
+    {
+      "id": "rw03",
+      "type": "classic",
+      "topic": "L1–L2: EEE Vocabulary, Word Building & Prefixes",
+      "tags": [
+        "Word Building",
+        "Prefixes"
+      ],
+      "difficulty": "orta",
+      "prompt": "Explain the difference between the prefixes 'de-' and 'semi-' in Electrical Engineering vocabulary, and give TWO EEE examples for each prefix.",
+      "hint": "Think of reversing an action (modulation/magnetism) vs. 'half/midway' materials.",
+      "solution": "• **de-** means reversing or removing a process:\n  - `demodulate` (extracting the original signal from a modulated carrier)\n  - `demagnetize` (removing magnetization, e.g., in reed switches)\n• **semi-** means half or midway between two states:\n  - `semiconductor` (material midway between conductor and insulator)\n  - `semicircle` / `semi-automatic`",
+      "rubric": [
+        "Correct meaning of 'de-' (+2)",
+        "Two valid EEE examples for 'de-' (+2)",
+        "Correct meaning of 'semi-' (+2)",
+        "Two valid examples for 'semi-' (+2)"
+      ],
+      "trap": "Make sure examples are real technical terms used in the course."
+    },
+    {
+      "id": "rw04",
+      "type": "mcq",
+      "topic": "L1–L2: EEE Vocabulary, Word Building & Prefixes",
+      "tags": [
+        "Vocabulary",
+        "Lecture 2"
+      ],
+      "difficulty": "temel",
+      "prompt": "Which word collocates with 'magnetic', 'electric', and 'gravitational' and means 'the space surrounding electrically charged particles or in which a magnetic force is present'?",
+      "options": [
+        "Current",
+        "Field",
+        "Circuit",
+        "Load"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Current is the flow of charge.",
+        "Correct — Lecture 2 explicitly lists 'field' with magnetic, electric, gravitational.",
+        "Circuit is a closed path for current.",
+        "Load consumes electrical energy."
+      ],
+      "solution": "'Field' is the exact term defined in Lecture 2.",
+      "trap": "Check the collocation clue: magnetic/electric/gravitational ___."
+    },
+    {
+      "id": "rw05",
+      "type": "classic",
+      "topic": "L1–L2: EEE Vocabulary, Word Building & Prefixes",
+      "tags": [
+        "Word Building",
+        "Fill-in-the-blank"
+      ],
+      "difficulty": "orta",
+      "prompt": "Complete each sentence with the correct grammatical form of the word in brackets:\n1. Copper has very high electrical __________ (CONDUCT).\n2. A __________ (RESIST) is used to limit the current in a circuit.\n3. At the receiver, the radio wave is __________ (MODULATE) to recover the audio signal.",
+      "hint": "1: noun (property), 2: noun (component), 3: past participle (reverse process!).",
+      "solution": "1. **conductivity**\n2. **resistor**\n3. **demodulated** (because recovering audio at the receiver reverses modulation!)",
+      "rubric": [
+        "conductivity (+2)",
+        "resistor (+2)",
+        "demodulated (+3)"
+      ],
+      "trap": "In #3, writing 'modulated' instead of 'demodulated' misses the receiver context!"
+    },
+    {
+      "id": "rw06",
+      "type": "mcq",
+      "topic": "L3: Branches of EE & Materials (Passages 1–2)",
+      "tags": [
+        "Reading Passage 1",
+        "Lecture 3"
+      ],
+      "difficulty": "temel",
+      "prompt": "[Reading Passage 1 — Branches of EE]\nAccording to the passage, what is 'microelectronics'?",
+      "options": [
+        "Repairing microwave ovens and household appliances",
+        "The design and interconnection of very small electronic devices for use in an integrated circuit",
+        "Generating electricity at micro-hydro power plants",
+        "Transmitting radio signals over distances shorter than 60 meters"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Not mentioned in the passage.",
+        "Correct — verbatim definition from Reading Passage 1.",
+        "That relates to power generation, not microelectronics.",
+        "60 meters is Popov's wireless transmission in Lecture 4."
+      ],
+      "solution": "Passage 1 states: 'the design and interconnection of very small electronic devices for use in an integrated circuit. This is known as microelectronics.'",
+      "trap": "Do not confuse 'micro-' with microwaves."
+    },
+    {
+      "id": "rw07",
+      "type": "mcq",
+      "topic": "L3: Branches of EE & Materials (Passages 1–2)",
+      "tags": [
+        "Reading Passage 2",
+        "Materials"
+      ],
+      "difficulty": "orta",
+      "prompt": "[Reading Passage 2 — Conductors, Insulators and Semiconductors]\nWhich statement is TRUE according to the passage?",
+      "options": [
+        "All metals are good conductors without exception.",
+        "Rubber and porcelain are perfect insulators that allow zero electron flow.",
+        "Carbon is a non-metal that conducts well, and salt water is a liquid conductor.",
+        "The resistance of thermistors rises rapidly as their temperature increases."
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "False: the passage notes 'some metals do not conduct well. Manganin, for example, is a poor conductor.'",
+        "False: 'There are no perfect insulators. All insulators will allow some flow of electrons.'",
+        "Correct — both carbon and salt water are explicitly given as examples in paragraph 2.",
+        "False: thermistor resistance FALLS rapidly as temperature rises!"
+      ],
+      "solution": "Passage 2 explicitly highlights carbon (good non-metal conductor) and salt water (liquid conductor), while warning that Manganin is a poor metal conductor and no perfect insulators exist.",
+      "trap": "Watch out for extreme words like 'all without exception' or 'perfect' in reading comprehension!"
+    },
+    {
+      "id": "rw08",
+      "type": "classic",
+      "topic": "L3: Branches of EE & Materials (Passages 1–2)",
+      "tags": [
+        "Reading Passage 2",
+        "Direct Exam Question"
+      ],
+      "difficulty": "orta",
+      "prompt": "[Reading Passage 2 — Direct Passage Question]\nAnswer based strictly on the passage 'Conductors, Insulators and Semiconductors':\n(a) What is an electric current?\n(b) Why is copper widely used for cables, whereas manganin is not?\n(c) What are thermistors made of, how does their resistance change with temperature, and what are they used for?",
+      "hint": "Recall the exact details from paragraphs 1, 2, and 4.",
+      "solution": "(a) **Electric current** is the movement of free electrons towards the positive end when a battery is connected across a body.\n(b) **Copper** is a good conductor, so it is widely used for cables; **manganin** is a metal that is a poor conductor.\n(c) **Thermistors** are mixtures of certain metallic oxides (acting as semiconductors). Their resistance **falls rapidly as their temperature rises**, so they are used in **temperature-sensing devices**.",
+      "rubric": [
+        "(a) Movement of free electrons toward positive end (+3)",
+        "(b) Copper = good conductor; Manganin = poor conductor (+3)",
+        "(c) Metallic oxides + resistance falls as T rises + temperature-sensing devices (+4)"
+      ],
+      "trap": "Do not say thermistor resistance increases with temperature — the passage explicitly says it falls rapidly."
+    },
+    {
+      "id": "rw09",
+      "type": "mcq",
+      "topic": "L3: Branches of EE & Materials (Passages 1–2)",
+      "tags": [
+        "Reading Passage 1",
+        "Lecture 3"
+      ],
+      "difficulty": "temel",
+      "prompt": "[Reading Passage 1] Which branch of Electrical Engineering does the lecturer describe as 'perhaps the largest of the branches of Electrical Engineering'?",
+      "options": [
+        "Power engineering",
+        "Computing",
+        "Control engineering",
+        "Biomedical engineering"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Power is described as 'another very important branch', not the largest.",
+        "Correct — the passage states computing (ranging from industrial plants to desktops, DVD players, consoles) is 'perhaps the largest of the branches'.",
+        "Not described as the largest.",
+        "Not described as the largest."
+      ],
+      "solution": "Passage 1 explicitly identifies computing as 'perhaps the largest of the branches of Electrical Engineering'.",
+      "trap": "Read the end of paragraph 3 carefully."
+    },
+    {
+      "id": "rw10",
+      "type": "classic",
+      "topic": "L3: Branches of EE & Materials (Passages 1–2)",
+      "tags": [
+        "Reading Passage 2",
+        "True/False/Explain"
+      ],
+      "difficulty": "orta",
+      "prompt": "[Reading Passage 2] State whether each statement is TRUE or FALSE according to the text and correct any false statement:\n1. All insulators completely block every single electron from flowing.\n2. Germanium and silicon are examples of semiconductors.\n3. Under all conditions, semiconductors allow current to flow easily.",
+      "hint": "Check paragraphs 3 and 4 of Passage 2.",
+      "solution": "1. **FALSE** — There are no perfect insulators; all insulators allow a very small (usually negligible) flow of electrons.\n2. **TRUE** — Germanium and silicon are explicitly listed as semiconductors.\n3. **FALSE** — Semiconductors allow current to flow easily only *under certain conditions*; under other conditions they behave as insulators.",
+      "rubric": [
+        "1. False + correction (+3)",
+        "2. True (+2)",
+        "3. False + correction (+3)"
+      ],
+      "trap": "Extreme quantifiers ('completely', 'under all conditions') usually signal FALSE."
+    },
+    {
+      "id": "rw11",
+      "type": "mcq",
+      "topic": "L4: History of Electrical & Electronics Engineering",
+      "tags": [
+        "Reading Passage",
+        "Lecture 4"
+      ],
+      "difficulty": "temel",
+      "prompt": "[Reading Passage — History of EE up to 1950]\nWho invented the telegraph, and who exploited it commercially in 1837?",
+      "options": [
+        "Invented by Faraday; exploited by Ohm",
+        "Invented by Henry; exploited commercially by Morse",
+        "Invented by Maxwell; exploited by Hertz",
+        "Invented by Edison; exploited by Tesla"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Faraday discovered electromagnetic induction; Ohm quantified V-I relationship.",
+        "Correct — verbatim from paragraph 1: 'invented by Henry, and exploited commercially by Morse in 1837.'",
+        "Maxwell predicted EM radiation (1864); Hertz detected radio waves (1888).",
+        "Edison and Tesla were rivals in DC vs AC power."
+      ],
+      "solution": "Joseph Henry invented the telegraph, and Samuel Morse exploited it commercially in 1837.",
+      "trap": "Many students wrongly say Morse invented the telegraph — the passage explicitly credits Henry with the invention and Morse with commercial exploitation!"
+    },
+    {
+      "id": "rw12",
+      "type": "mcq",
+      "topic": "L4: History of Electrical & Electronics Engineering",
+      "tags": [
+        "Reading Passage",
+        "Lecture 4"
+      ],
+      "difficulty": "orta",
+      "prompt": "[Reading Passage — History of EE]\nWhat is the 'Edison effect' described in the passage?",
+      "options": [
+        "The rivalry between alternating current and direct current networks",
+        "The phenomenon of a hot metal cathode emitting electrons, which is the principle behind vacuum tubes",
+        "The transmission of radio waves across the Atlantic Ocean",
+        "The invention of the incandescent lamp in 1878"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "That is the AC/DC rivalry.",
+        "Correct — exact definition from the passage.",
+        "That relates to Marconi/radio transmission.",
+        "The lamp led to observing the effect, but is not the effect itself."
+      ],
+      "solution": "The Edison effect is the emission of electrons from a hot metal cathode/filament across a vacuum toward a plate, always in one direction even with AC — forming the principle of vacuum tubes.",
+      "trap": "Do not confuse the Edison effect with the light bulb itself."
+    },
+    {
+      "id": "rw13",
+      "type": "classic",
+      "topic": "L4: History of Electrical & Electronics Engineering",
+      "tags": [
+        "Reading Passage",
+        "Direct Exam Question"
+      ],
+      "difficulty": "orta",
+      "prompt": "[Reading Passage — History of EE] Answer based on the text:\n(a) Why did Tesla's AC eventually replace Edison's DC for power generation and distribution?\n(b) What happened in 1930 regarding terminology, and how was radio engineering studied at universities before World War II?\n(c) Name TWO major British WWII electronic developments mentioned in the passage and their inventors.",
+      "hint": "Check paragraphs 3, 6, and 7 of Lecture 4's passage.",
+      "solution": "(a) AC allowed the expansion of the electric power industry worldwide by **improving the safety and efficiency of power distribution**.\n(b) In **1930**, the term **'electronics'** was introduced to include radio and industrial applications of electron tubes. Before WWII, radio engineering could **only be undertaken as part of a physics degree** at universities.\n(c) **Magnetron** (developed by **Randall and Boot** in Birmingham, 1940) and **Colossus** (an early electronic computing device built by **Flowers** to decipher German coded messages); also radar/radiolocation.",
+      "rubric": [
+        "(a) Safety & efficiency of power distribution (+3)",
+        "(b) 1930 'electronics' term + only part of a physics degree (+3)",
+        "(c) Magnetron (Randall & Boot) and Colossus (Flowers) (+4)"
+      ],
+      "trap": "Don't forget 'only as part of a physics degree' — a favorite detail in passage questions!"
+    },
+    {
+      "id": "rw14",
+      "type": "mcq",
+      "topic": "L4: History of Electrical & Electronics Engineering",
+      "tags": [
+        "Reading Passage",
+        "Dates & Scientists"
+      ],
+      "difficulty": "orta",
+      "prompt": "[Reading Passage — History of EE]\nWhich matching of scientist/inventor and achievement is INCORRECT according to the passage?",
+      "options": [
+        "Maxwell (1864) — summarized basic laws of electricity mathematically and predicted radio waves",
+        "Hertz (1888) — transmitted and detected radio waves using electrical equipment",
+        "Fessenden (1906) — sent the first radio broadcast",
+        "Popov (1896) — detected signals from transmissions at a distance of over 80 km"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "Correct according to the passage.",
+        "Correct according to the passage.",
+        "Correct according to the passage.",
+        "INCORRECT! Over 80 km was TESLA (1895); Popov (1896) made wireless transmissions over 60 m, and Marconi over 2.4 km."
+      ],
+      "solution": "Tesla achieved >80 km (1895), Popov achieved 60 m (1896), and Marconi 2.4 km.",
+      "trap": "Watch the distances: Tesla = 80+ km, Popov = 60 m, Marconi = 2.4 km."
+    },
+    {
+      "id": "rw15",
+      "type": "mcq",
+      "topic": "L4: History of Electrical & Electronics Engineering",
+      "tags": [
+        "Reading Passage",
+        "Electronics"
+      ],
+      "difficulty": "temel",
+      "prompt": "According to page 2 of Lecture 4 ('The history of Electronics Engineering'), what 1897 discovery marked the beginning of electronics?",
+      "options": [
+        "The discovery of the proton",
+        "The discovery of the electron",
+        "The invention of the silicon transistor",
+        "The discovery of X-rays"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Not mentioned.",
+        "Correct — 'The discovery of electron in 1897 emerged from Edison's work on electric light bulb and marked the beginning of electronics.'",
+        "Transistor came much later (1947).",
+        "Not mentioned."
+      ],
+      "solution": "The discovery of the electron in 1897 marked the beginning of electronics.",
+      "trap": "Notice the year 1897 = electron."
+    },
+    {
+      "id": "rw16",
+      "type": "classic",
+      "topic": "L5: Circuit Elements & Electrical Components",
+      "tags": [
+        "Reading Passage",
+        "Lecture 5"
+      ],
+      "difficulty": "temel",
+      "prompt": "[Reading Passage — Circuit Elements (Lecture 5)]\nAll electric circuits contain FOUR basic elements. Name all four and briefly state the function of the first two.",
+      "hint": "Think: what supplies energy, what uses it, what carries it, and what regulates it?",
+      "solution": "The four elements of every electric circuit are:\n1. **Source** — provides the electromotive force (EMF) and establishes the potential difference that makes current flow possible (e.g., battery, generator).\n2. **Load** — converts electrical energy into another form of energy (heat, light, mechanical work; e.g., lamp, motor).\n3. **Transmission system** — conducts/carries current between source and load (wires, cables).\n4. **Control** — switches or regulates the current/power in the circuit (switch, transistor).",
+      "rubric": [
+        "All 4 names correct (+4)",
+        "Function of source (+2)",
+        "Function of load (+2)"
+      ],
+      "trap": "Don't forget 'transmission system' and 'control' — students often remember only source and load."
+    },
+    {
+      "id": "rw17",
+      "type": "mcq",
+      "topic": "L5: Circuit Elements & Electrical Components",
+      "tags": [
+        "Components",
+        "Lecture 5"
+      ],
+      "difficulty": "temel",
+      "prompt": "Which electrical component allows electric current to flow in only one direction?",
+      "options": [
+        "Resistor",
+        "Capacitor",
+        "Diode",
+        "Inductor"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "A resistor opposes/limits current in both directions.",
+        "A capacitor stores charge/energy in an electric field.",
+        "Correct — a diode conducts in one direction (rectification).",
+        "An inductor stores energy in a magnetic field and opposes changes in current."
+      ],
+      "solution": "A diode acts as a one-way valve for electric current.",
+      "trap": "Do not confuse diode (one-way) with transistor (switch/amplifier)."
+    },
+    {
+      "id": "rw18",
+      "type": "mcq",
+      "topic": "L5: Circuit Elements & Electrical Components",
+      "tags": [
+        "Reading Passage",
+        "Lecture 5"
+      ],
+      "difficulty": "temel",
+      "prompt": "According to Lecture 5, current moves from a point of ______ potential to one of ______ potential, and can only do so if there is a closed path.",
+      "options": [
+        "low / high",
+        "high / low",
+        "zero / negative",
+        "alternating / direct"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Reversed.",
+        "Correct — verbatim first sentence of Lecture 5: 'Current moves from a point of high potential to one of low potential.'",
+        "Incorrect.",
+        "Incorrect."
+      ],
+      "solution": "Conventional current flows from high potential to low potential along a closed path (circuit).",
+      "trap": "Remember: conventional current = high to low potential; free electrons = toward positive end."
+    },
+    {
+      "id": "rw19",
+      "type": "classic",
+      "topic": "L5: Circuit Elements & Electrical Components",
+      "tags": [
+        "Components",
+        "Matching"
+      ],
+      "difficulty": "orta",
+      "prompt": "Briefly state the primary function of each component in an electrical/electronic circuit:\n(a) Fuse\n(b) Capacitor\n(c) Transformer\n(d) Transistor",
+      "hint": "Protection, charge storage, AC voltage conversion, switching/amplifying.",
+      "solution": "(a) **Fuse:** Protects a circuit by melting and breaking the path if current exceeds a safe limit.\n(b) **Capacitor:** Stores electrical energy/charge in an electric field (blocks steady DC, passes AC).\n(c) **Transformer:** Steps AC voltage up or down via electromagnetic induction.\n(d) **Transistor:** Acts as an electronic switch or signal amplifier.",
+      "rubric": [
+        "Each accurate function (+2 × 4 = 8)"
+      ],
+      "trap": "Transformers work ONLY on AC (changing current), not steady DC."
+    },
+    {
+      "id": "rw20",
+      "type": "classic",
+      "topic": "L6: Power Systems & Electricity Distribution",
+      "tags": [
+        "Process Description",
+        "Lecture 6"
+      ],
+      "difficulty": "orta",
+      "prompt": "[Lecture 6 — Describing a Process]\nPut the electricity distribution stages in the exact chronological order (1 to 7) and state the voltage level at generation, heavy industry, light industry, and domestic consumers.",
+      "hint": "Start at 25 kV power station → step up → switching compound/grid → supply points (33 kV) → intermediate (11 kV) → distribution (415 V / 240 V) → home.",
+      "solution": "1. Generated at power station at **25 kV**.\n2. Stepped up by a transformer to high voltages for long-distance distribution.\n3. Passes via the switching compound to the grid.\n4. Distributed via the grid to main supply points (stepped down to **33 kV** for heavy industry).\n5. Distributed via overhead/underground cables to intermediate substations (reduced to **11 kV** for light industry).\n6. Fed to distribution substations (stepped down to **415 V 3-phase** and **240 V 1-phase**).\n7. Distributed to the domestic consumer.",
+      "rubric": [
+        "Correct 7-step sequence (+4)",
+        "Correct voltage values: 25 kV, 33 kV, 11 kV, 415 V / 240 V (+4)"
+      ],
+      "trap": "Notice: power station generates at 25 kV, NOT 240 V; it is stepped UP first, then stepped DOWN in stages!"
+    },
+    {
+      "id": "rw21",
+      "type": "mcq",
+      "topic": "L6: Power Systems & Electricity Distribution",
+      "tags": [
+        "Vocabulary",
+        "Lecture 6"
+      ],
+      "difficulty": "orta",
+      "prompt": "[Lecture 6 — Power Demand Vocabulary]\nWhat is the difference between 'continuous' and 'continual' according to the Lecture 6 matching exercise?",
+      "options": [
+        "Continuous = momentary rises; Continual = maximum demand",
+        "Continuous = without interruption; Continual = regular, repetitive",
+        "Continuous = regular, repetitive; Continual = without interruption",
+        "They are exact synonyms with no difference"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Momentary rises followed by a fall are 'blips'; maximum demand is 'peak demand'.",
+        "Correct — exact Lecture 6 definitions.",
+        "Reversed!",
+        "Lecture 6 specifically distinguishes them."
+      ],
+      "solution": "'Continuous' means uninterrupted (without stopping); 'continual' means recurring regularly/repetitively.",
+      "trap": "Very common exam vocabulary trap — do not swap continuous and continual!"
+    },
+    {
+      "id": "rw22",
+      "type": "mcq",
+      "topic": "L6: Power Systems & Electricity Distribution",
+      "tags": [
+        "Vocabulary",
+        "Lecture 6"
+      ],
+      "difficulty": "temel",
+      "prompt": "In Lecture 6, which term means 'momentary rises followed by a fall' on an electrical power demand graph?",
+      "options": [
+        "Peak demand",
+        "Band of fluctuation",
+        "Blips",
+        "Range"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Peak demand = maximum power requirement at a given time.",
+        "Band of fluctuation = zone of up-and-down movement.",
+        "Correct — 'blips' = momentary rises followed by a fall.",
+        "Range = amount between an upper and lower limit."
+      ],
+      "solution": "'Blips' describes brief, momentary spikes followed by a fall.",
+      "trap": "Distinguish 'blips' (brief spikes) from 'peaks and troughs' (high and low points)."
+    },
+    {
+      "id": "rw23",
+      "type": "mcq",
+      "topic": "L6: Power Systems & Electricity Distribution",
+      "tags": [
+        "Power Systems",
+        "Lecture 6"
+      ],
+      "difficulty": "temel",
+      "prompt": "According to Lecture 6, at distribution substations power is stepped down to which voltages for domestic/commercial use?",
+      "options": [
+        "25 kV and 33 kV",
+        "11 kV 3-phase and 33 kV 1-phase",
+        "415 V 3-phase and 240 V 1-phase",
+        "110 V DC and 220 V DC"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "25 kV is generation; 33 kV is heavy industry.",
+        "11 kV is light industry.",
+        "Correct — verbatim from Lecture 6 slide 4.",
+        "Not from Lecture 6."
+      ],
+      "solution": "Distribution substations step down power to 415 V (3-phase) and 240 V (1-phase).",
+      "trap": "Match each voltage to its exact substation level."
+    },
+    {
+      "id": "rw24",
+      "type": "mcq",
+      "topic": "L7: Telecommunication & Modulation",
+      "tags": [
+        "Reading Passage",
+        "Lecture 7"
+      ],
+      "difficulty": "orta",
+      "prompt": "[Reading Passage — Lecture 7 Modulation]\nIn the periodic wave equation $y(t) = A\\cos(2\\pi f t + \\phi) + B$, what do $\\phi$ (positive) and $B$ represent?",
+      "options": [
+        "$\\phi$ is a horizontal shift to the right; $B$ is the amplitude.",
+        "$\\phi$ is a phase shift to the left; $B$ is the DC offset (vertical shift).",
+        "$\\phi$ is the period; $B$ is the frequency.",
+        "$\\phi$ is the carrier wave; $B$ is the modulating signal."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "A positive phase shift $+\\phi$ shifts the graph to the LEFT, not right; $A$ is amplitude.",
+        "Correct — verbatim from Lecture 7: 'phase shift is $\\phi$ (positive is to the left), DC offset is $B$.'",
+        "Period is $T = 1/f$.",
+        "Not what the parameters represent."
+      ],
+      "solution": "$A$ = amplitude, $T = 1/f$ = period, $\\phi$ = phase shift (positive shifts left), $B$ = DC offset (vertical shift).",
+      "trap": "Remember: positive $+\\phi$ inside $\\cos(2\\pi f t + \\phi)$ shifts the wave to the LEFT!"
+    },
+    {
+      "id": "rw25",
+      "type": "classic",
+      "topic": "L7: Telecommunication & Modulation",
+      "tags": [
+        "Reading Passage",
+        "Direct Exam Question"
+      ],
+      "difficulty": "orta",
+      "prompt": "[Reading Passage — Modulation (Lecture 7)]\nAnswer based on the text:\n(a) Why can't speech and music be transmitted directly as radio waves?\n(b) Distinguish between the 'carrier wave' and the 'modulating signal'.\n(c) What is the simplest form of modulation mentioned in the passage, and what happens to the modulated wave when it reaches the receiver?",
+      "hint": "Recall Morse code, high-frequency carrier vs audio-frequency signal, and demodulation.",
+      "solution": "(a) Speech and music produce **audio frequencies**, which cannot be transmitted directly over radio distances.\n(b) The **carrier wave** is the high-frequency radio wave that only carries the signal; the **modulating signal** is the audio-frequency signal (speech/music) that changes the carrier.\n(c) The simplest form is **turning the wave on and off** (used in early radio for Morse code dots and dashes). At the receiver, the wave is **demodulated** to recover the original audio-frequency signal.",
+      "rubric": [
+        "(a) Audio frequencies cannot be transmitted directly (+2)",
+        "(b) Carrier wave vs modulating signal (+4)",
+        "(c) On/off (Morse code) + demodulated at receiver (+4)"
+      ],
+      "trap": "Use the exact terms 'carrier wave', 'modulating signal', and 'demodulated'."
+    },
+    {
+      "id": "rw26",
+      "type": "mcq",
+      "topic": "L7: Telecommunication & Modulation",
+      "tags": [
+        "Reading Passage",
+        "Lecture 7"
+      ],
+      "difficulty": "temel",
+      "prompt": "According to Lecture 7, which three quantities of a wave can be modulated, and which two methods are the most common?",
+      "options": [
+        "Voltage, current, resistance; most common are AC and DC.",
+        "Amplitude, frequency, and phase; most common are AM and FM.",
+        "Period, DC offset, and wavelength; most common are PM and DC.",
+        "Speed, mass, and power; most common are AM and PM."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Those are circuit quantities, not wave parameters.",
+        "Correct — verbatim from Lecture 7 page 2.",
+        "DC offset is not a standard modulation method.",
+        "Not wave parameters."
+      ],
+      "solution": "A wave has three modulatable quantities: amplitude, frequency, and phase; AM and FM are the two most common methods.",
+      "trap": "Don't confuse DC offset with the 3 wave quantities (amplitude, frequency, phase)."
+    },
+    {
+      "id": "rw27",
+      "type": "mcq",
+      "topic": "L8: Signal Processing, Recording & Reverb",
+      "tags": [
+        "Reading Passage",
+        "Lecture 8"
+      ],
+      "difficulty": "temel",
+      "prompt": "[Reading Passage — Making a Recording (Lecture 8)]\nWhat happens if the recording level on the mixing desk is set TOO LOW vs TOO HIGH?",
+      "options": [
+        "Too low → distortion; too high → background hiss",
+        "Too low → background hiss; too high → distortion",
+        "Too low → reverb; too high → echo",
+        "Too low → stereo loss; too high → mono output"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Reversed!",
+        "Correct — verbatim from Lecture 8: 'Too low a level results in background hiss; too high a level causes distortion.'",
+        "Reverb/echo are spatial effects, not level errors.",
+        "Incorrect."
+      ],
+      "solution": "Low recording level produces background hiss (poor signal-to-noise ratio); excessive level clips the signal and causes distortion.",
+      "trap": "Do not swap hiss (low) and distortion (high)."
+    },
+    {
+      "id": "rw28",
+      "type": "classic",
+      "topic": "L8: Signal Processing, Recording & Reverb",
+      "tags": [
+        "Reading Passage",
+        "Echo vs Reverb"
+      ],
+      "difficulty": "orta",
+      "prompt": "[Lecture 8 — Making a Recording & Echo vs Reverb]\n(a) What do 'VU meter / bargraph' and 'EQ' controls do on a mixing desk?\n(b) What does 'mastering down' mean?\n(c) Explain the difference between **echo** and **reverberation (reverb)**.",
+      "hint": "Levels vs bass/treble; multitrack back to mixer → 2-track stereo; distinct delayed repeat vs dense reflections.",
+      "solution": "(a) **VU meter / bargraph** displays the recording level for each channel; **EQ (equalization)** controls adjust bass and treble.\n(b) **Mastering down** means feeding the multitrack recording back through the mixer to balance vocalist/instrument levels and add effects (like reverb), then recording onto a two-track stereo master tape.\n(c) **Echo** is a distinct, separate delayed repetition of a sound; **reverb (reverberation)** is the dense blend of many rapid reflections that makes music sound as if recorded in a large building/hall.",
+      "rubric": [
+        "(a) VU meter + EQ (+3)",
+        "(b) Mastering down process (+3)",
+        "(c) Echo vs Reverb (+3)"
+      ],
+      "trap": "Reverb is NOT a single distinct repetition — that's echo!"
+    },
+    {
+      "id": "rw29",
+      "type": "mcq",
+      "topic": "L8: Signal Processing, Recording & Reverb",
+      "tags": [
+        "Reading Passage",
+        "Lecture 8"
+      ],
+      "difficulty": "temel",
+      "prompt": "In Lecture 8 ('Making a recording'), what is the final product recorded on the two-track mastering machine?",
+      "options": [
+        "A 72-channel raw microphone file",
+        "A master tape with two stereo channels",
+        "An analog VU meter chart",
+        "A single mono reverb channel"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "72 channels is the mixer capacity, not the final master.",
+        "Correct — verbatim from Lecture 8 slide 3(c).",
+        "VU meter only displays level.",
+        "Master tape has two stereo channels."
+      ],
+      "solution": "The final product is a master tape with two stereo channels.",
+      "trap": "Notice 'two-track mastering machine' → 'two stereo channels'."
+    },
+    {
+      "id": "rw30",
+      "type": "mcq",
+      "topic": "L9: Project Report & Effective Presentation",
+      "tags": [
+        "Report Writing",
+        "Lecture 9"
+      ],
+      "difficulty": "temel",
+      "prompt": "[Lecture 9 — How to Write a Project Report]\nWhich statement about an Abstract (Summary) is TRUE according to Lecture 9?",
+      "options": [
+        "It is the same as the Introduction and should be at least 3 pages long.",
+        "It provides a brief overview of the substance of the report, usually no more than half a page, and is NOT an introduction.",
+        "It lists only the references and appendices.",
+        "It should contain all raw data tables."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Lecture 9 explicitly states it is NOT an introduction and is <= half a page.",
+        "Correct — verbatim from Lecture 9 slide 7.",
+        "Those are separate sections at the end.",
+        "Raw data belongs in Appendices."
+      ],
+      "solution": "An Abstract is a concise (<= half page) summary of the whole report's substance, distinct from the Introduction.",
+      "trap": "Never equate Abstract with Introduction."
+    },
+    {
+      "id": "rw31",
+      "type": "classic",
+      "topic": "L9: Project Report & Effective Presentation",
+      "tags": [
+        "Report Writing",
+        "Lecture 9"
+      ],
+      "difficulty": "temel",
+      "prompt": "List the 5 items that must appear on the **Title Page** of an engineering project report (Lecture 9), and list the 4 **Key Features** of a project report.",
+      "hint": "Title, authors/IDs, course, dept/uni, date; quick communication, selective reading, numbered headings, figures/diagrams.",
+      "solution": "**Title Page (5 items):**\n1. Title of the report\n2. Authors' names and ID numbers\n3. Course name and course code\n4. Department and university\n5. Date of submission\n\n**Key Features (4 items):**\n1. Designed for quick and easy communication of information\n2. Designed for selective reading\n3. Uses sections with numbered headings and subheadings\n4. Uses figures and diagrams to convey data",
+      "rubric": [
+        "5 Title Page items (+5)",
+        "4 Key Features (+4)"
+      ],
+      "trap": "Don't forget 'selective reading' and 'numbered headings/subheadings'."
+    },
+    {
+      "id": "rw32",
+      "type": "mcq",
+      "topic": "L10: Control Loop Feedback Mechanisms (PID)",
+      "tags": [
+        "Reading Passage",
+        "PID",
+        "Lecture 10"
+      ],
+      "difficulty": "orta",
+      "prompt": "[Reading Passage — Control Loop Feedback Mechanisms (Lecture 10)]\nWhy does a purely Proportional (P) oven controller suffer from 'offset' or 'droop'?",
+      "options": [
+        "Because the heater can only turn fully on or fully off.",
+        "Because the heater will only supply heat if the actual oven temperature and the set temperature are different, so final temperature stays slightly below the set point.",
+        "Because the derivative term predicts errors too late.",
+        "Because PID controllers cannot be used in domestic appliances."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "That describes the on-off controller, not P control.",
+        "Correct — verbatim explanation of offset/droop from Lecture 10!",
+        "Derivative is not present in a P-only controller.",
+        "The passage explicitly says PID is used extensively in domestic thermostats."
+      ],
+      "solution": "In P-only control, heater output is proportional to the error ($T_{\\text{set}} - T_{\\text{now}}$). If error were zero, heat output would drop to zero, so the oven settles slightly below the set point (**offset / droop**).",
+      "trap": "Know both terms used in the passage: **offset** and **droop**."
+    },
+    {
+      "id": "rw33",
+      "type": "mcq",
+      "topic": "L10: Control Loop Feedback Mechanisms (PID)",
+      "tags": [
+        "Reading Passage",
+        "PID",
+        "Lecture 10"
+      ],
+      "difficulty": "orta",
+      "prompt": "[Reading Passage — PID] Which PID parameter determines the reaction based on the **rate at which the error has been changing**, predicts future errors, and reduces overshoot?",
+      "options": [
+        "On-off parameter",
+        "Proportional (P) term",
+        "Integral (I) term",
+        "Derivative (D) term"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "On-off causes large fluctuation.",
+        "P reacts to the *current* error.",
+        "I reacts to the *sum/duration* of recent errors and eliminates droop.",
+        "Correct — D reacts to the *rate of change* of error, predicts future errors, provides a damped response, and reduces overshoot."
+      ],
+      "solution": "Derivative (D) = rate of change of error → predicts future errors → damps response & reduces overshoot.",
+      "trap": "Memorize the 3-way mapping: P = current error, I = sum/duration (fixes droop), D = rate of change (fixes overshoot)."
+    },
+    {
+      "id": "rw34",
+      "type": "classic",
+      "topic": "L10: Control Loop Feedback Mechanisms (PID)",
+      "tags": [
+        "Reading Passage",
+        "Direct Exam Question"
+      ],
+      "difficulty": "zor",
+      "prompt": "[Reading Passage — Control Loop Feedback Mechanisms]\nCompare the four control stages described in the passage using the electric oven example:\n1. On-Off control (main flaw)\n2. Proportional (P) control (what it solves + two remaining flaws)\n3. Proportional + Integral (PI) control (what I adds + what flaw remains)\n4. PID control + Tuning (what D adds + why PID alone does not guarantee stability)",
+      "hint": "Fluctuation → droop & overshoot → eliminates droop but still overshoots → damps overshoot + tuning needed.",
+      "solution": "1. **On-Off:** Heater is either max power or off → causes **large temperature fluctuation**.\n2. **P control:** Reacts to current error; solves large fluctuation, but suffers from **overshoot/instability** (if fast reaction is required) and **offset/droop** (final temp stays slightly below set point).\n3. **PI control:** Integral term reacts to the sum and duration of recent errors → **eliminates droop** and speeds up progression to set point, but **overshoot still tends to occur**.\n4. **PID + Tuning:** Derivative term reacts to the rate of error change to predict future errors and **reduce overshoot (damped response)**. However, PID does **not automatically guarantee stability**; P, I, and D values must be **tuned** in practice for the specific system.",
+      "rubric": [
+        "On-off flaw (+2)",
+        "P role + offset/droop & overshoot (+3)",
+        "I role + eliminates droop + overshoot remains (+2)",
+        "D role + crucial tuning warning (+3)"
+      ],
+      "trap": "Do not claim PID guarantees ideal control — the final paragraph explicitly warns that everything depends on **tuning**!"
+    },
+    {
+      "id": "rw35",
+      "type": "mcq",
+      "topic": "L10: Control Loop Feedback Mechanisms (PID)",
+      "tags": [
+        "Reading Passage",
+        "PID"
+      ],
+      "difficulty": "temel",
+      "prompt": "According to Lecture 10, what is the main advantage of adding the Integral (I) term to a Proportional (P) controller?",
+      "options": [
+        "It turns the system back into an on-off heater.",
+        "It eliminates offset/droop and speeds up progression to the set temperature.",
+        "It removes the need for tuning the controller.",
+        "It completely eliminates all overshoot by itself."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "No, it keeps variable power.",
+        "Correct — verbatim from paragraph 5 of Lecture 10.",
+        "Tuning is still essential.",
+        "The passage explicitly says PI 'still tends to overshoot'."
+      ],
+      "solution": "The Integral (I) term eliminates droop/offset and speeds up reaching the set point.",
+      "trap": "Remember: I fixes droop; D reduces overshoot."
+    },
+    {
+      "id": "rw36",
+      "type": "classic",
+      "topic": "L11: Sensors (Reed Switch) & Remote Control Unit",
+      "tags": [
+        "Reading Passage",
+        "Direct Exam Question"
+      ],
+      "difficulty": "temel",
+      "prompt": "[Reading Passage — Reed Switch (Lecture 11)]\nAnswer the three exact questions from Lecture 11 slide 5:\n1. Why are the reeds sealed in a glass envelope?\n2. Why does the envelope contain nitrogen?\n3. How does a reed switch operate?",
+      "hint": "Protection, corrosion prevention, ferromagnetic attraction when magnet is near.",
+      "solution": "1. The reeds are sealed in a glass envelope **to protect them**.\n2. The envelope contains nitrogen **to help prevent corrosion of the contacts**.\n3. The two reeds are made of **ferromagnetic material** (easily magnetized and demagnetized). When a **magnet is brought close**, they become magnetized, **attract each other, and close**. When the magnet is **removed**, the reeds **open**.",
+      "rubric": [
+        "Glass = protection (+2)",
+        "Nitrogen = prevent corrosion (+3)",
+        "Ferromagnetic magnetization/close/open operation (+4)"
+      ],
+      "trap": "Do not confuse nitrogen (prevents corrosion) with insulation."
+    },
+    {
+      "id": "rw37",
+      "type": "mcq",
+      "topic": "L11: Sensors (Reed Switch) & Remote Control Unit",
+      "tags": [
+        "Reading Passage",
+        "Lecture 11"
+      ],
+      "difficulty": "temel",
+      "prompt": "[Reading Passage — Remote Control Unit (Lecture 11)]\nWhen a key is pressed on a remote control unit, what is the correct sequence of events?",
+      "options": [
+        "Magnet closes reed switch → nitrogen prevents corrosion → buzzer sounds",
+        "Key completes circuit on wire matrix → signal goes to microchip → microchip sends on-off electrical pulses to an LED at the front",
+        "LED sends pulses to microchip → microchip presses wire matrix",
+        "Microchip steps up voltage to 33 kV → transmits via power grid"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "That is the reed switch door alarm.",
+        "Correct — verbatim sequence from Lecture 11 slide 7.",
+        "Reversed direction.",
+        "That is power distribution (Lecture 6)."
+      ],
+      "solution": "Pressing a key bridges the crossing wire matrix → completes circuit → signals microchip → sends on-off electrical pulses to front LED.",
+      "trap": "Notice the exact phrase: 'a series of on-off electrical pulses to a light-emitting diode (LED)'."
+    },
+    {
+      "id": "rw38",
+      "type": "mcq",
+      "topic": "L11: Sensors (Reed Switch) & Remote Control Unit",
+      "tags": [
+        "Reading Passage",
+        "Lecture 11"
+      ],
+      "difficulty": "temel",
+      "prompt": "What property of the ferromagnetic material used in a reed switch makes it suitable for the device?",
+      "options": [
+        "It stays permanently magnetized forever.",
+        "It is easily magnetized and demagnetized.",
+        "Its resistance drops rapidly with temperature.",
+        "It is a liquid conductor."
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "If it stayed permanently magnetized, the switch would never reopen!",
+        "Correct — verbatim from Lecture 11 slide 4.",
+        "That is a thermistor (Lecture 3).",
+        "That is salt water (Lecture 3)."
+      ],
+      "solution": "The ferromagnetic reeds must be easily magnetized (to close) AND easily demagnetized (to reopen when the magnet leaves).",
+      "trap": "Permanent magnetism would keep the switch stuck closed."
+    },
+    {
+      "id": "rw39",
+      "type": "mcq",
+      "topic": "L12–L13: Numbers, Dimensions & Space Elevator",
+      "tags": [
+        "Numbers",
+        "Lecture 12"
+      ],
+      "difficulty": "temel",
+      "prompt": "[Lecture 12 — Numbers]\nHow is the decimal number `4.698` correctly read in English according to Lecture 12?",
+      "options": [
+        "Four point six hundred ninety-eight",
+        "Four point six nine eight",
+        "Four comma six nine eight",
+        "Four and six ninety-eight"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Wrong — digits after the decimal point are NOT read as hundreds.",
+        "Correct — Lecture 12 rule: 'Each digit after the decimal point is read separately: four point six nine eight.'",
+        "English uses 'point', not 'comma'.",
+        "Incorrect."
+      ],
+      "solution": "In English technical reading, each digit after the decimal point is read individually.",
+      "trap": "Never say 'point eighty-seven' for `2.87` — always 'two point eight seven'."
+    },
+    {
+      "id": "rw40",
+      "type": "classic",
+      "topic": "L12–L13: Numbers, Dimensions & Space Elevator",
+      "tags": [
+        "Fractions",
+        "Lecture 12"
+      ],
+      "difficulty": "orta",
+      "prompt": "[Lecture 12 — Fraction Types]\nClassify each group of fractions using the 5 Lecture 12 categories (`proper`, `improper`, `mixed`, `unit`, `like`):\n(a) $1/4,\\; 1/2,\\; 1/3$\n(b) $3/4,\\; 5/6,\\; 7/8$\n(c) $9/3,\\; 7/5,\\; 3/2$\n(d) $3\\frac{3}{4},\\; 7\\frac{8}{9},\\; 6\\frac{2}{3}$\n(e) $8/5,\\; 2/5,\\; 10/5$",
+      "hint": "Check numerator = 1, numerator < denominator, numerator >= denominator, whole + fraction, same denominator.",
+      "solution": "(a) **unit fractions** (numerator = 1)\n(b) **proper fractions** (numerator < denominator)\n(c) **improper fractions** (numerator $\\ge$ denominator)\n(d) **mixed fractions** (whole number + fraction)\n(e) **like fractions** (same denominator)",
+      "rubric": [
+        "1 point per correct classification (5 points total)"
+      ],
+      "trap": "Don't confuse 'unit fractions' (top = 1) with 'like fractions' (bottoms equal)."
+    },
+    {
+      "id": "rw41",
+      "type": "mcq",
+      "topic": "L12–L13: Numbers, Dimensions & Space Elevator",
+      "tags": [
+        "Reading Passage",
+        "Lecture 13"
+      ],
+      "difficulty": "temel",
+      "prompt": "[Reading Passage — Space Elevators (Lecture 13)]\nWho first popularized the space elevator concept in the 1979 novel *The Foundations of Paradise*, and what orbital altitude is stated in the passage?",
+      "options": [
+        "Isaac Asimov — 1,000 km",
+        "Arthur C. Clarke — 35,790 km",
+        "Nikola Tesla — 80 km",
+        "Thomas Edison — 35,790 m"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Not in the passage.",
+        "Correct — verbatim from Lecture 13 slide 3: Arthur C. Clarke (1979) and 35,790 km.",
+        "Tesla's 80 km was radio transmission in Lecture 4.",
+        "Units are km, not meters, and author is Clarke."
+      ],
+      "solution": "Arthur C. Clarke (1979) and a colossal orbital altitude of 35,790 km above Earth.",
+      "trap": "Watch units: 35,790 **km** (geostationary orbit)."
+    },
+    {
+      "id": "rw42",
+      "type": "classic",
+      "topic": "L12–L13: Numbers, Dimensions & Space Elevator",
+      "tags": [
+        "Reading Passage",
+        "Direct Exam Question"
+      ],
+      "difficulty": "orta",
+      "prompt": "[Reading Passage — Space Elevators (Lecture 13)]\nAnswer based on the text:\n(a) Give THREE examples of 'payloads' that a space elevator could transport into orbit, and state why it is preferable to rockets.\n(b) What are the two ends of the cable attached to?\n(c) How are the lift vehicles powered and controlled?",
+      "hint": "Satellites/components/supplies/astronauts; base station & geostationary satellite; electromagnetic & remotely.",
+      "solution": "(a) Examples of payloads: **satellites, components for spaceships, supplies for astronauts in space stations, and astronauts themselves**. It avoids **explosive and environmentally unfriendly rockets**.\n(b) One end is attached to a **base station on Earth**, and the other to a **satellite in geostationary orbit** (fixed above a point on the equator).\n(c) Lift vehicles ascend and descend the cable **powered by electromagnetic force** and **controlled remotely**.",
+      "rubric": [
+        "(a) 3 payload examples + avoids explosive/environmentally unfriendly rockets (+4)",
+        "(b) Earth base station + geostationary satellite above equator (+3)",
+        "(c) Electromagnetic force + remotely controlled (+3)"
+      ],
+      "trap": "Make sure to define 'geostationary orbit' as fixed above a point on the equator."
+    },
+    {
+      "id": "rw43",
+      "type": "mcq",
+      "topic": "L12–L13: Numbers, Dimensions & Space Elevator",
+      "tags": [
+        "Reading Passage",
+        "Vocabulary",
+        "Lecture 13"
+      ],
+      "difficulty": "temel",
+      "prompt": "In the Space Elevator passage (Lecture 13), what does 'ascend and descend' mean?",
+      "options": [
+        "Transmit and receive",
+        "Go up and go down",
+        "Charge and discharge",
+        "Magnetize and demagnetize"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "That is telecommunications.",
+        "Correct — ascend = climb/go up, descend = go down.",
+        "That is capacitors/batteries.",
+        "That is reed switches."
+      ],
+      "solution": "'Ascend' = go up; 'descend' = go down.",
+      "trap": "Context clue: 'lift vehicles would then ascend and descend the cable'."
+    }
+  ]
+}

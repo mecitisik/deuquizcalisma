@@ -1,0 +1,1297 @@
+{
+  "id": "phy1101-physics-1",
+  "contentVersion": 2,
+  "title": "PHY 1101 — Physics I (Serway Ch 1–12 + DEÜ Problem Seti)",
+  "description": "Serway & Jewett (9th Ed.) Mekanik (Ch 1–12) ve DEÜ EEM PHY 1101 2025–2026 Problem Seti esas alınarak 3 turlu denetimden geçirilmiş sınav soru havuzu, 3 SVG diyagram, Ders Anlatım ve konu bazlı Formüller.",
+  "referenceSheet": [
+    {
+      "title": "Kinematik & 2B Hareket (Serway Ch 2–4)",
+      "items": [
+        "Sabit ivme: $v_f = v_i + at$, $\\Delta x = v_i t + \\frac{1}{2}at^2$, $v_f^2 = v_i^2 + 2a\\Delta x$",
+        "Eğik atış: $R = \\frac{v_i^2 \\sin(2\\theta)}{g}$, $h_{\\max} = \\frac{v_i^2 \\sin^2\\theta}{2g}$, $y(x) = x\\tan\\theta - \\frac{g x^2}{2v_i^2\\cos^2\\theta}$",
+        "Dairesel ivme: $a_c = \\frac{v^2}{r} = \\omega^2 r$, $a_t = \\frac{dv}{dt}$, $a = \\sqrt{a_c^2 + a_t^2}$",
+        "Bağıl hız: $\\vec{v}_{PA} = \\vec{v}_{PB} + \\vec{v}_{BA}$"
+      ]
+    },
+    {
+      "title": "Dinamik, İş-Enerji & Momentum (Serway Ch 5–9)",
+      "items": [
+        "Newton & Sürtünme: $\\sum \\vec{F} = m\\vec{a}$, $f_s \\le \\mu_s N$, $f_k = \\mu_k N$",
+        "İş & Enerji: $W = \\int \\vec{F}\\cdot d\\vec{r}$, $W_{\\text{net}} = \\Delta K$, $W_{\\text{nc}} = \\Delta K + \\Delta U$, $U_s = \\frac{1}{2}kx^2$",
+        "Momentum & Çarpışma: $\\vec{J} = \\Delta\\vec{p} = \\int \\vec{F}\\,dt$, Esnek 1B: $v_{1i} - v_{2i} = -(v_{1f} - v_{2f})$"
+      ]
+    },
+    {
+      "title": "Dönme, Eylemsizlik Momenti & Açısal Momentum (Serway Ch 10–12)",
+      "items": [
+        "Tork & Dinamik: $\\vec{\\tau} = \\vec{r}\\times\\vec{F}$, $\\sum\\tau = I\\alpha$, $I = I_{\\text{CM}} + MD^2$ (Paralel Eksen)",
+        "Standart $I_{\\text{CM}}$: Halka $MR^2$, Disk/Silindir $\\frac{1}{2}MR^2$, Dolu Küre $\\frac{2}{5}MR^2$, İçi Boş Küre $\\frac{2}{3}MR^2$, Çubuk (orta) $\\frac{1}{12}ML^2$, Çubuk (uç) $\\frac{1}{3}ML^2$",
+        "Kaymadan Yuvarlanma: $v_{\\text{CM}} = R\\omega$, $a_{\\text{CM}} = R\\alpha$, $K_{\\text{top}} = \\frac{1}{2}Mv_{\\text{CM}}^2 + \\frac{1}{2}I_{\\text{CM}}\\omega^2$",
+        "Açısal Momentum & Statik Denge: $\\vec{L} = \\vec{r}\\times\\vec{p} = I\\vec{\\omega}$, $\\sum\\vec{\\tau}_{\\text{dış}} = \\frac{d\\vec{L}}{dt}$; Denge: $\\sum\\vec{F}=0, \\sum\\vec{\\tau}=0$"
+      ]
+    }
+  ],
+  "studyNotes": [
+    {
+      "topic": "Ch 1: Physics & Measurement (Dimensions & Sig. Figs)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "3 dk",
+      "shortSummary": "• **3 Temel Boyut:** Uzunluk $[L]$, Kütle $[M]$, Zaman $[T]$. Tüm mekanik büyüklükler bunların kuvvetleridir.\n• **Boyut Homojenliği:** Bir denklemde toplanan/eşitlenen tüm terimler aynı boyutta olmalıdır; $\\sin(\\theta), e^u, \\ln u$ argümanları **boyutsuz** olmalıdır.\n• **Kritik Boyutlar:** Hız $[LT^{-1}]$, İvme $[LT^{-2}]$, Kuvvet $[MLT^{-2}]$, Enerji/İş/Tork $[ML^2T^{-2}]$, Güç $[ML^2T^{-3}]$, Momentum $[MLT^{-1}]$.\n• **Anlamlı Rakamlar:** Çarpma/bölmede en az **anlamlı rakam**; toplama/çıkarmada en az **ondalık basamak** korunur.",
+      "detailedSummary": "**1. Boyut Analizi (Serway 1.3 & DEU Problem Set Q1)**\nBoyut analizi bir formülün doğruluğunu hızla denetler (sayısal katsayılar $1/2, \\pi$ boyutsuzdur). Örneğin $x = \\frac{1}{2}at^2 \\implies [L] = [LT^{-2}][T^2] = [L]$ doğrudur.\n- Dikkat: `mV^2/r` → $[M][LT^{-1}]^2/[L] = [MLT^{-2}]$ (Kuvvet boyutu!). `mV/r` → $[MT^{-1}]$ (kuvvet değildir!).\n\n**2. Birim Dönüşümleri ve Anlamlı Rakamlar (Serway 1.4–1.6)**\n$1\\text{ mi} = 1609\\text{ m}$, $1\\text{ km/h} = \\frac{1}{3.6}\\text{ m/s}$, $1\\text{ m/s} = 3.6\\text{ km/h}$. Bilimsel gösterimde (`3.000 × 10^3` → 4 anlamlı rakam) tüm sıfırlar anlamlıdır; baştaki sıfırlar (`0.00456` → 3) anlamlı değildir.",
+      "formulas": [
+        {
+          "name": "Kuvvet Boyutu",
+          "formula": "$[F] = [M L T^{-2}] = \\text{kg}\\cdot\\text{m/s}^2 = \\text{N}$"
+        },
+        {
+          "name": "Enerji / İş / Tork Boyutu",
+          "formula": "$[E] = [W] = [\\tau] = [M L^2 T^{-2}] = \\text{J}$"
+        },
+        {
+          "name": "Güç Boyutu",
+          "formula": "$[P] = [M L^2 T^{-3}] = \\text{W} = \\text{J/s}$"
+        },
+        {
+          "name": "Lineer Momentum Boyutu",
+          "formula": "$[p] = [M L T^{-1}] = \\text{kg}\\cdot\\text{m/s}$"
+        },
+        {
+          "name": "Hız Birimi Dönüşümü",
+          "formula": "$1\\text{ m/s} = 3.6\\text{ km/h}, \\quad 1\\text{ mi/h} = 0.4470\\text{ m/s}$"
+        }
+      ]
+    },
+    {
+      "topic": "Ch 2: Motion in One Dimension & Free Fall",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Ortalama Hız vs Ortalama Sürat:** $v_{\\text{ort}} = \\Delta x / \\Delta t$ (vektörel; gidip aynı yere dönünce **0**!), sürat = toplam yol / zaman (gidiş $v_1$, dönüş $v_2$ ise $\\frac{2v_1v_2}{v_1+v_2}$!).\n• **Kalkülüs İlişkileri:** $v = dx/dt$, $a = dv/dt = d^2x/dt^2$; $\\Delta x = \\int v\\,dt$, $\\Delta v = \\int a\\,dt$.\n• **Sabit İvme 4 Denklemi:** Yalnızca **$a = \\text{sabit}$** iken geçerlidir! $a(t)$ zamana bağlıysa mutlaka integral al!\n• **Serbest Düşme:** Yukarı pozitif seçilirse $a_y = -g = -9.80\\text{ m/s}^2$. Tepe noktasında $v_y = 0$ ama ivme hâlâ $-g$'dir (sıfır DEĞİL!).\n• **Yön Değiştirme:** Parçacık $v(t) = 0$ anında yön değiştirir.",
+      "detailedSummary": "**1. Grafik Yorumu (Serway 2.1–2.5 & Problem Set Q7, Q10, Q11)**\n- $x(t)$ grafiğinin **eğimi** → $v(t)$.\n- $v(t)$ grafiğinin **eğimi** → $a(t)$; altındaki **alan** → yer değiştirme $\\Delta x$.\n- $a(t)$ grafiğinin altındaki **alan** → hız değişimi $\\Delta v$.\n\n**2. İki Cisimli Karşılaşma & Serbest Düşme (Problem Set Q5, Q14, Q15)**\n- **Polis – Sürücü:** Aynı anda aynı konum: $x_{\\text{sürücü}}(t) = x_{\\text{polis}}(t) \\implies v_0 t = \\frac{1}{2}at^2$.\n- **Helikopterden Bırakılan Paket (Q14):** Paket bırakıldığı anda helikopterin **anlık konumuna ($h_0$)** ve **yukarı yönlü ilk hızına ($v_0 = dh/dt$)** sahiptir! $v_0 = 0$ almak en sık yapılan hatadır.",
+      "formulas": [
+        {
+          "name": "Anlık Hız & İvme",
+          "formula": "$v_x = \\frac{dx}{dt}, \\quad a_x = \\frac{dv_x}{dt} = \\frac{d^2x}{dt^2}$"
+        },
+        {
+          "name": "Sabit İvme — Hız-Zaman",
+          "formula": "$v_{xf} = v_{xi} + a_x t$"
+        },
+        {
+          "name": "Sabit İvme — Konum-Zaman",
+          "formula": "$\\Delta x = v_{xi} t + \\frac{1}{2} a_x t^2$"
+        },
+        {
+          "name": "Sabit İvme — Zamansız Denklem",
+          "formula": "$v_{xf}^2 = v_{xi}^2 + 2 a_x \\Delta x$"
+        },
+        {
+          "name": "Eşit Mesafeli Gidiş-Dönüş Ortalama Sürati",
+          "formula": "$v_{\\text{ort,sürat}} = \\frac{2 v_1 v_2}{v_1 + v_2}$"
+        }
+      ]
+    },
+    {
+      "topic": "Ch 3: Vectors (Components, Dot & Cross Product)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Bileşenler & Bölge Kontrolü:** $A_x = A\\cos\\theta$, $A_y = A\\sin\\theta$; $|\\vec{A}| = \\sqrt{A_x^2 + A_y^2}$. **DİKKAT:** $A_x < 0$ (2. veya 3. bölge) ise `atan(Ay/Ax)` sonucuna **$180^\\circ$ ekle**!\n• **Skaler (Nokta) Çarpım:** $\\vec{A}\\cdot\\vec{B} = AB\\cos\\theta = A_xB_x + A_yB_y + A_zB_z$ (sonuç **skalerdir**). İki vektör dikse $\\vec{A}\\cdot\\vec{B} = 0$.\n• **Vektörel (Çapraz) Çarpım:** $|\\vec{A}\\times\\vec{B}| = AB\\sin\\theta$ (paralelkenar alanı). Sonuç hem $\\vec{A}$'ya hem $\\vec{B}$'ye **diktir** ($\\vec{C}\\cdot\\vec{A} = 0$ ve $\\vec{C}\\cdot\\vec{B} = 0$!).\n• **Değişme Özelliği:** $\\vec{A}\\cdot\\vec{B} = \\vec{B}\\cdot\\vec{A}$ ama $\\vec{A}\\times\\vec{B} = -(\\vec{B}\\times\\vec{A})$!",
+      "detailedSummary": "**1. Eşit Büyüklüklü İki Vektör ($|\\vec{A}| = |\\vec{B}|$, Problem Set Q20–21)**\n$|\\vec{A}+\\vec{B}| = 2A\\cos(\\theta/2)$ ve $|\\vec{A}-\\vec{B}| = 2A\\sin(\\theta/2)$.\nOranları: $\\frac{|\\vec{A}+\\vec{B}|}{|\\vec{A}-\\vec{B}|} = \\cot(\\theta/2) = n \\implies \\tan(\\theta/2) = 1/n \\implies \\theta = 2\\arctan(1/n)$!\n\n**2. Çapraz Çarpım Determinantı ve Diklik Testi (Problem Set Q25–26)**\n$\\vec{A}\\times\\vec{B} = (A_yB_z - A_zB_y)\\hat{i} + (A_zB_x - A_xB_z)\\hat{j} + (A_xB_y - A_yB_x)\\hat{k}$.\nBir vektörün $\\vec{M}\\times\\vec{A} = \\vec{C}$ sağlayıp sağlayamayacağını test etmek için hemen $\\vec{M}\\cdot\\vec{C}$ hesapla; sıfır değilse **imkânsızdır**!",
+      "formulas": [
+        {
+          "name": "Vektör Büyüklüğü & Yönü",
+          "formula": "$A = \\sqrt{A_x^2 + A_y^2 + A_z^2}, \\quad \\tan\\theta = \\frac{A_y}{A_x}$"
+        },
+        {
+          "name": "Skaler (Dot) Çarpım & Açı",
+          "formula": "$\\vec{A}\\cdot\\vec{B} = AB\\cos\\theta = A_x B_x + A_y B_y + A_z B_z$"
+        },
+        {
+          "name": "Vektörel (Cross) Çarpım Büyüklüğü",
+          "formula": "$|\\vec{A}\\times\\vec{B}| = AB\\sin\\theta$"
+        },
+        {
+          "name": "3B Vektörel Çarpım Bileşenleri",
+          "formula": "$\\vec{A}\\times\\vec{B} = (A_yB_z-A_zB_y)\\hat{i} + (A_zB_x-A_xB_z)\\hat{j} + (A_xB_y-A_yB_x)\\hat{k}$"
+        },
+        {
+          "name": "Eşit Büyüklük Toplam/Fark Oranı",
+          "formula": "$\\frac{|\\vec{A}+\\vec{B}|}{|\\vec{A}-\\vec{B}|} = n \\implies \\theta = 2\\arctan\\left(\\frac{1}{n}\\right)$"
+        }
+      ]
+    },
+    {
+      "topic": "Ch 4: Motion in Two Dimensions (Projectile, Circular & Relative)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Bağımsızlık İlkesi:** 2B harekette $x$ ve $y$ bileşenleri **birbirinden bağımsız** çözülür, onları yalnızca **zaman ($t$)** bağlar.\n• **Eğik Atış (Projectile):** $a_x = 0$ ($v_x = v_i\\cos\\theta$ sabit!), $a_y = -g$. Tepe noktasında $v_y = 0$ ama hız $v = v_i\\cos\\theta \\neq 0$!\n• **Menzil ($R$) Tuzağı:** $R = v_i^2\\sin(2\\theta)/g$ formülü **YALNIZCA iniş ve çıkış aynı yükseklikteyse** geçerlidir! Farklı yükseklikte (ör. basket potası, Problem Set Q32) mutlaka **yörünge denklemini** kullan!\n• **Düzgün Olmayan Dairesel Hareket:** Merkezcil ivme $a_c = v^2/r$ (merkeze doğru, yönü değiştirir), teğetsel ivme $a_t = dv/dt$ (sürati değiştirir). Toplam ivme $a = \\sqrt{a_c^2 + a_t^2}$.",
+      "detailedSummary": "**1. Eğik Atışta Yörünge Denklemi (Serway 4.3 & Problem Set Q32)**\n$x = (v_i\\cos\\theta)t$ denkleminden $t = x/(v_i\\cos\\theta)$ çekilip $y = y_i + (v_i\\sin\\theta)t - \\frac{1}{2}gt^2$ içine yazılırsa zamandan bağımsız yörünge denklemi elde edilir:\n$\\Delta y = x\\tan\\theta - \\frac{g x^2}{2 v_i^2 \\cos^2\\theta}$.\nBasketbol topu ($\\Delta y = 3.05 - 2.00 = 1.05\\text{ m}, x = 10.0\\text{ m}, \\theta = 40^\\circ$) sorusu doğrudan bu denklemle tek adımda çözülür!\n\n**2. Teğetsel ve Merkezcil İvme (Serway 4.5 & Problem Set Q30–31)**\nVirajda yavaşlayan trende $a_t = \\Delta v / \\Delta t < 0$ (geriye doğru teğet), $a_c = v^2 / r$ (içe doğru radyal). İkisi daima diktir: $\\vec{a} = \\vec{a}_r + \\vec{a}_t$.",
+      "formulas": [
+        {
+          "name": "2B Konum & Hız (Sabit İvme)",
+          "formula": "$\\vec{r}_f = \\vec{r}_i + \\vec{v}_i t + \\frac{1}{2}\\vec{a}t^2, \\quad \\vec{v}_f = \\vec{v}_i + \\vec{a}t$"
+        },
+        {
+          "name": "Eğik Atış Yörünge Denklemi",
+          "formula": "$\\Delta y = x\\tan\\theta - \\frac{g x^2}{2 v_i^2 \\cos^2\\theta}$"
+        },
+        {
+          "name": "Yatay Menzil & Maks. Yükseklik ($\\Delta y = 0$)",
+          "formula": "$R = \\frac{v_i^2 \\sin(2\\theta)}{g}, \\quad h_{\\max} = \\frac{v_i^2 \\sin^2\\theta}{2g}$"
+        },
+        {
+          "name": "Merkezcil, Teğetsel & Toplam İvme",
+          "formula": "$a_c = \\frac{v^2}{r}, \\quad a_t = \\frac{dv}{dt}, \\quad a = \\sqrt{a_c^2 + a_t^2}$"
+        },
+        {
+          "name": "Bağıl Hız",
+          "formula": "$\\vec{v}_{PA} = \\vec{v}_{PB} + \\vec{v}_{BA}$"
+        }
+      ]
+    },
+    {
+      "topic": "Ch 5: Newton's Laws of Motion & Friction",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **3 Yasa:** (1) Eylemsizlik ($\\sum\\vec{F}=0 \\iff \\vec{v}=\\text{sabit}$), (2) $\\sum\\vec{F} = m\\vec{a}$, (3) Etki-Tepki ($\\vec{F}_{12} = -\\vec{F}_{21}$, farklı cisimlere etkir!).\n• **Normal Kuvvet ($N$) Tuzağı:** $N$ her zaman $mg$ DEĞİLDİR! Eğik düzlemde $N = mg\\cos\\theta$, açılı çekmede $N = mg - F\\sin\\theta$, asansörde $N = m(g \\pm a)$.\n• **Statik vs Kinetik Sürtünme:** $f_s \\le \\mu_s N$ (yalnızca hareket eşiğinde $f_{s,\\max} = \\mu_s N$!), kayarken $f_k = \\mu_k N$ (genelde $\\mu_k < \\mu_s$).\n• **Hareketli Makara Kısıtı (Problem Set Q36):** İp uzunluğu sabitliğinden $x_1 + 2x_2 = L \\implies a_1 = 2a_2$ ve kütlesiz makarada $T_2 = 2T_1$!",
+      "detailedSummary": "**1. Serbest Cisim Diyagramı (FBD) ve Çoklu Cisim Sistemleri**\nHer kütle için ayrı FBD çiz; kütlesiz ve sürtünmesiz makarada aynı ipteki gerilme $T$ her yerde aynıdır. İki cisim iple bağlıysa iç kuvvet ($T$) sistemin tamamı alındığında yok olur → önce sistem ivmesini $a = F_{\\text{net}}/(m_1+m_2)$ bul, sonra tek cisme geçip $T$'yi bul.\n\n**2. Hareketli Makara (Problem Set Q36)**\nKütle $m_2$'yi tutan makara $y$ kadar aşağı indiğinde iki ip kolu da $y$ uzar → yataydaki $m_1$ cismi $2y$ hareket eder! Dolayısıyla $a_1 = 2a_2$ ve hareketli makaranın dengesinden $T_2 = 2T_1$.\n\n**3. Fren Mesafesi ve Statik Sürtünme (Problem Set Q39)**\nABS'li / kaymadan duran araçta maksimum yavaşlama $a_{\\max} = -\\mu_s g$, minimum durma mesafesi $d_{\\min} = \\frac{v_i^2}{2\\mu_s g}$ (kütleden bağımsız!).",
+      "formulas": [
+        {
+          "name": "Newton'un 2. Yasası",
+          "formula": "$\\sum \\vec{F} = m\\vec{a}$"
+        },
+        {
+          "name": "Statik & Kinetik Sürtünme",
+          "formula": "$f_s \\le \\mu_s N, \\quad f_k = \\mu_k N$"
+        },
+        {
+          "name": "Eğik Düzlem Bileşenleri",
+          "formula": "$F_{\\parallel} = mg\\sin\\theta, \\quad N = mg\\cos\\theta$"
+        },
+        {
+          "name": "Yatay Yolda Minimum Durma Mesafesi",
+          "formula": "$d_{\\min} = \\frac{v_i^2}{2 \\mu_s g}$"
+        },
+        {
+          "name": "Hareketli Makara Kısıtı (Q36)",
+          "formula": "$x_1 = 2x_2 \\implies a_1 = 2a_2, \\quad T_2 = 2T_1$"
+        }
+      ]
+    },
+    {
+      "topic": "Ch 6: Circular Motion & Non-Uniform Dynamics",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Merkezcil Kuvvet Yeni Bir Kuvvet Değildir!** Merkeze yönelen **net radyal kuvvettir**: $\\sum F_r = m a_c = m\\frac{v^2}{r}$.\n• **Düz Viraj (Sürtünmeli):** Maksimum hız $v_{\\max} = \\sqrt{\\mu_s g r}$ (kütleden bağımsız!).\n• **Eğimli Viraj (Sürtünmesiz):** $\\tan\\theta = \\frac{v^2}{rg} \\implies v = \\sqrt{rg\\tan\\theta}$.\n• **Konik Sarkaç:** $T\\sin\\theta = m v^2/r$ ve $T\\cos\\theta = mg \\implies \\tan\\theta = v^2/(rg)$.\n• **Düşey Çemberde Kritik Hızlar:** Tepe noktasında ipten düşmeden dönme eşiği ($T = 0$): $v_{\\min} = \\sqrt{gR}$; en alt noktada $T_{\\text{alt}} = mg + mv^2/R$ (ip en çok altta gerilir!).",
+      "detailedSummary": "**1. Düz ve Eğimli Virajlar (Serway 6.1)**\n- Düz virajda merkeze doğru kuvveti **statik sürtünme** (tekerlek yana kaymadığı için!) sağlar: $\\mu_s mg = mv^2/r$.\n- Sürtünmesiz eğimli virajda normal kuvvetin yatay bileşeni $N\\sin\\theta$ merkezcil kuvveti, $N\\cos\\theta = mg$ ağırlığı dengeler.\n\n**2. Düşey Dairesel Hareket ve Roller Coaster**\nTepe noktasında (içten dönen ray/ip) hem ağırlık $mg$ hem $N$ (veya $T$) aşağı (merkeze) doğrudur: $N + mg = mv^2/R$. Temasın kopma sınırı $N = 0 \\implies v_{\\min} = \\sqrt{gR}$. En altta ise $N - mg = mv^2/R \\implies N = mg + mv^2/R$ (sürücü kendini en ağır burada hisseder).",
+      "formulas": [
+        {
+          "name": "Merkezcil Dinamik Denklemi",
+          "formula": "$\\sum F_r = m\\frac{v^2}{r} = m\\omega^2 r$"
+        },
+        {
+          "name": "Düz Viraj Maksimum Hız",
+          "formula": "$v_{\\max} = \\sqrt{\\mu_s g r}$"
+        },
+        {
+          "name": "Sürtünmesiz Eğimli Viraj Açısı",
+          "formula": "$\\tan\\theta = \\frac{v^2}{r g}$"
+        },
+        {
+          "name": "Düşey Çember Tepe Kritik Hızı",
+          "formula": "$v_{\\min,\\text{tepe}} = \\sqrt{g R}$"
+        },
+        {
+          "name": "Düşey Çember Alt Nokta Gerilmesi",
+          "formula": "$T_{\\text{alt}} = m\\left(g + \\frac{v^2}{R}\\right)$"
+        }
+      ]
+    },
+    {
+      "topic": "Ch 7: Energy of a System (Work, Springs & Power)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Sabit Kuvvetin İşi:** $W = \\vec{F}\\cdot\\Delta\\vec{r} = F\\Delta r\\cos\\theta$. Harekete **dik** kuvvetler (normal kuvvet $N$, merkezcil kuvvet) **sıfır iş** yapar!\n• **Değişken Kuvvetin İşi:** $W = \\int_{x_i}^{x_f} F_x(x)\\,dx$ ($F_x$-$x$ grafiği altındaki alan).\n• **Yay Kuvveti & İşi (Hooke):** $F_s = -kx$, yayın yaptığı iş $W_s = \\frac{1}{2}kx_i^2 - \\frac{1}{2}kx_f^2$, depolanan potansiyel enerji $U_s = \\frac{1}{2}kx^2$.\n• **İş–Kinetik Enerji Teoremi:** $W_{\\text{net}} = \\Delta K = \\frac{1}{2}mv_f^2 - \\frac{1}{2}mv_i^2$ (sürtünme olsa bile daima geçerlidir!).\n• **Korunumlu Kuvvet & Potansiyel:** $F_x = -\\frac{dU}{dx}$ (denge noktaları $dU/dx = 0$; kararlı denge $d^2U/dx^2 > 0$).",
+      "detailedSummary": "**1. İşin İşareti ve Yay Problemleri (Serway 7.2–7.5)**\nKuvvet yer değiştirmeyle aynı yöndeyse $W > 0$, zıt yöndeyse $W < 0$ (kinetik sürtünme $W_f = -f_k d < 0$). Dış kuvvetin yayı $0$'dan $x$'e yavaşça uzatmak için yaptığı iş $+\\frac{1}{2}kx^2$, yayın cisme yaptığı iş ise $-\\frac{1}{2}kx^2$'dir — **kimin yaptığı iş** sorulduğuna dikkat et!\n\n**2. Potansiyel Enerji Eğrileri ve Güç (Serway 7.8–7.9)**\n$U(x)$ fonksiyonu verilmişse kuvveti doğrudan $F_x = -dU/dx$ ile bul. Anlık güç $P = \\frac{dW}{dt} = \\vec{F}\\cdot\\vec{v}$.",
+      "formulas": [
+        {
+          "name": "Sabit & Değişken Kuvvetin İşi",
+          "formula": "$W = \\vec{F}\\cdot\\Delta\\vec{r} = \\int_{x_i}^{x_f} F_x\\,dx$"
+        },
+        {
+          "name": "İş – Kinetik Enerji Teoremi",
+          "formula": "$W_{\\text{net}} = \\Delta K = \\frac{1}{2}mv_f^2 - \\frac{1}{2}mv_i^2$"
+        },
+        {
+          "name": "Hooke Yasası & Yay Potansiyel Enerjisi",
+          "formula": "$F_s = -kx, \\quad U_s = \\frac{1}{2}kx^2, \\quad W_s = \\frac{1}{2}kx_i^2 - \\frac{1}{2}kx_f^2$"
+        },
+        {
+          "name": "Potansiyelden Kuvvet",
+          "formula": "$F_x = -\\frac{dU}{dx}$"
+        },
+        {
+          "name": "Ortalama & Anlık Güç",
+          "formula": "$P_{\\text{ort}} = \\frac{W}{\\Delta t}, \\quad P = \\vec{F}\\cdot\\vec{v}$"
+        }
+      ]
+    },
+    {
+      "topic": "Ch 8: Conservation of Energy (Conservative vs Friction)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **İzole & Sürtünmesiz Sistem:** $K_i + U_i = K_f + U_f$ (mekanik enerji korunur; yol şeklinden bağımsızdır!).\n• **Sürtünme / Dış Kuvvet Varsa:** $K_i + U_i + W_{\\text{dış}} - f_k d = K_f + U_f$ (yani $\\Delta E_{\\text{mek}} = -f_k d$, kaybedilen enerji ısıya $\\Delta E_{\\text{int}} = +f_k d$ dönüşür).\n• **Düşey Yay Tuzağı:** Düşey yayda hem $\\Delta U_g = mg\\Delta y$ hem $\\Delta U_s = \\frac{1}{2}ky^2$ birlikte yazılmalıdır!\n• **Sürtünmeli Eğik Düzlem:** $f_k = \\mu_k mg\\cos\\theta$, kayma mesafesi $d = h/\\sin\\theta$ → ısı kaybı $f_k d = \\mu_k mgh\\cot\\theta$.",
+      "detailedSummary": "**1. Enerji Korunumu Problem Çözme Şablonu (Serway 8.1–8.4)**\n1) Sistemi tanımla ve $y = 0$ referans çizgisini en alt noktaya koy.\n2) Başlangıç ve bitiş enerjilerini yaz: $K = \\frac{1}{2}mv^2$, $U_g = mgy$, $U_s = \\frac{1}{2}kx^2$.\n3) Sürtünme veya dış itme varsa genel denklemi kullan: $\\Delta K + \\Delta U = W_{\\text{dış}} - f_k d$.\n\n**2. Yay + Sürtünme Kombinasyonu (Final Klasiği!)**\nSıkıştırılmış bir yay bloğu yatay sürtünmeli yolda fırlattığında blok durduğu anda ($K_i = 0, K_f = 0$): $\\frac{1}{2}kx^2 = \\mu_k mg d$. Eğer blok eğik düzlemde yukarı çıkıyorsa: $\\frac{1}{2}kx^2 = mg(d\\sin\\theta) + (\\mu_k mg\\cos\\theta)d$.",
+      "formulas": [
+        {
+          "name": "Mekanik Enerji Korunumu (Sürtünmesiz)",
+          "formula": "$K_i + U_i = K_f + U_f$"
+        },
+        {
+          "name": "Genel Enerji Denklemi (Sürtünmeli)",
+          "formula": "$K_i + U_i + W_{\\text{dış}} - f_k d = K_f + U_f$"
+        },
+        {
+          "name": "Sürtünmeyle Oluşan İç Enerji (Isı)",
+          "formula": "$\\Delta E_{\\text{int}} = +f_k d$"
+        },
+        {
+          "name": "Atwood / Bağlı Blok Enerji Korunumu",
+          "formula": "$\\frac{1}{2}(m_1+m_2)v^2 = (m_2 - m_1)gh - \\mu_k m_1 g h$ (yatay-düşey uyarlanabilir)"
+        }
+      ]
+    },
+    {
+      "topic": "Ch 9: Linear Momentum, Impulse & Collisions",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **İtme – Momentum Teoremi:** $\\vec{J} = \\int \\vec{F}\\,dt = \\vec{F}_{\\text{ort}}\\Delta t = \\Delta\\vec{p} = m\\vec{v}_f - m\\vec{v}_i$ (duvardan geri sekmede işarete dikkat: $\\Delta v = v_f - (-v_i)$!).\n• **Momentum Korunumu:** $\\sum\\vec{F}_{\\text{dış}} = 0 \\implies \\sum\\vec{p}_i = \\sum\\vec{p}_f$ (**TÜM** çarpışma türlerinde korunur!).\n• **Tam Esnek Olmayan (Yapışma):** Cisimler yapışır ($v_f$ ortak), $K$ korunmaz (maksimum enerji kaybı).\n• **Esnek Çarpışma (1B):** Hem $\\vec{p}$ hem $K$ korunur → hızlı formül: **$v_{1i} - v_{2i} = -(v_{1f} - v_{2f})$**. Eşit kütlelerde hızlar takas edilir!\n• **Balistik Sarkaç (2 Aşama!):** (1) Çarpışma: **Momentum** korunur ($K$ korunmaz!). (2) Yükselme: **Mekanik enerji** korunur.\n• **Kütle Merkezi (CM):** $\\vec{r}_{\\text{CM}} = \\frac{\\sum m_i \\vec{r}_i}{\\sum m_i}$.",
+      "detailedSummary": "**1. 1B Esnek Çarpışma Kısa Yolu (Serway 9.4)**\nKinetik enerji denkleminde karelerle uğraşmak yerine mutlaka göreli hız denklemini kullan:\n$m_1v_{1i} + m_2v_{2i} = m_1v_{1f} + m_2v_{2f}$ ve $v_{1i} - v_{2i} = v_{2f} - v_{1f}$.\nİkinci cisim durgunsa ($v_{2i} = 0$): $v_{1f} = \\frac{m_1-m_2}{m_1+m_2}v_{1i}$, $v_{2f} = \\frac{2m_1}{m_1+m_2}v_{1i}$.\n\n**2. 2B Çarpışmalar ve Balistik Sarkaç**\n2B çarpışmada $x$ ve $y$ bileşenleri ayrı ayrı korunur: $\\sum p_{xi} = \\sum p_{xf}$ ve $\\sum p_{yi} = \\sum p_{yf}$. Balistik sarkaçta ilk hız $v_m = \\frac{m+M}{m}\\sqrt{2gh}$ — çarpışma anında direkt $\\frac{1}{2}mv_m^2 = (m+M)gh$ yazmak **KESİNLİKLE YANLIŞTIR**!",
+      "formulas": [
+        {
+          "name": "İtme – Momentum Teoremi",
+          "formula": "$\\vec{J} = \\int \\vec{F}\\,dt = \\vec{F}_{\\text{ort}}\\Delta t = \\Delta\\vec{p}$"
+        },
+        {
+          "name": "Momentum Korunumu",
+          "formula": "$m_1\\vec{v}_{1i} + m_2\\vec{v}_{2i} = m_1\\vec{v}_{1f} + m_2\\vec{v}_{2f}$"
+        },
+        {
+          "name": "1B Esnek Çarpışma Göreli Hız",
+          "formula": "$v_{1i} - v_{2i} = -(v_{1f} - v_{2f})$"
+        },
+        {
+          "name": "1B Esnek ($v_{2i}=0$) Son Hızlar",
+          "formula": "$v_{1f} = \\frac{m_1-m_2}{m_1+m_2}v_{1i}, \\quad v_{2f} = \\frac{2m_1}{m_1+m_2}v_{1i}$"
+        },
+        {
+          "name": "Balistik Sarkaç Mermi Hızı",
+          "formula": "$v = \\frac{m + M}{m}\\sqrt{2 g h}$"
+        },
+        {
+          "name": "Kütle Merkezi (CM)",
+          "formula": "$x_{\\text{CM}} = \\frac{\\sum m_i x_i}{\\sum m_i}, \\quad \\sum\\vec{F}_{\\text{dış}} = M\\vec{a}_{\\text{CM}}$"
+        }
+      ]
+    },
+    {
+      "topic": "Ch 10: Rotation of a Rigid Object (Torque, Inertia & Rolling)",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Dönme Kinematiği:** $s = r\\theta$, $v = r\\omega$, $a_t = r\\alpha$, $a_c = r\\omega^2$ ($\\theta$ **radyan**!).\n• **Tork & 2. Yasa:** $\\tau = r F \\sin\\phi$, $\\sum\\tau = I\\alpha$.\n• **Paralel Eksen Teoremi:** $I = I_{\\text{CM}} + M D^2$ (ör. çubuğun ucundan: $\\frac{1}{12}ML^2 + M(L/2)^2 = \\frac{1}{3}ML^2$).\n• **Kütleli Makara Tuzağı:** Makaranın kütlesi/eylemsizliği varsa iki taraftaki ip gerilmeleri **EŞİT DEĞİLDİR** ($T_2 \\neq T_1$, $(T_2 - T_1)R = I\\alpha$!).\n• **Kaymadan Yuvarlanma:** $v_{\\text{CM}} = R\\omega$, $a_{\\text{CM}} = R\\alpha$, $K = \\frac{1}{2}Mv_{\\text{CM}}^2 + \\frac{1}{2}I_{\\text{CM}}\\omega^2$. Eğik düzlemde $I_{\\text{CM}} = cMR^2$ olan cismin ivmesi $a = \\frac{g\\sin\\theta}{1+c}$ → **Dolu küre ($c=2/5$) yarışı kazanır!**",
+      "detailedSummary": "**1. Kütleli Makaralı Atwood Makinesi (Finalin #1 Klasiği!)**\n$m_2 > m_1$ ve makara diski ($I = \\frac{1}{2}MR^2$) için 3 denklem yaz:\n1) $m_2 g - T_2 = m_2 a$\n2) $T_1 - m_1 g = m_1 a$\n3) $(T_2 - T_1)R = I\\alpha = I(a/R) \\implies T_2 - T_1 = (I/R^2)a$.\nToplayınca: $a = \\frac{(m_2 - m_1)g}{m_1 + m_2 + I/R^2}$! Disk için $I/R^2 = \\frac{1}{2}M$.\n\n**2. Eğik Düzlemde Kaymadan Yuvarlanma (Serway 10.9)**\nStatik sürtünme yuvarlanma torkunu sağlar ama **iş yapmaz** (temas noktası anlık durgundur!). Bu yüzden enerji korunur:\n$Mgh = \\frac{1}{2}Mv^2 + \\frac{1}{2}(cMR^2)(v/R)^2 = \\frac{1}{2}(1+c)Mv^2 \\implies v = \\sqrt{\\frac{2gh}{1+c}}$. Küçük $c$ (küre $0.4$ < silindir $0.5$ < halka $1.0$) daha hızlı iner!",
+      "formulas": [
+        {
+          "name": "Dönme – Öteleme Bağıntıları",
+          "formula": "$s = r\\theta, \\quad v = r\\omega, \\quad a_t = r\\alpha, \\quad a_c = r\\omega^2$"
+        },
+        {
+          "name": "Tork & Dönme Dinamiği",
+          "formula": "$\\vec{\\tau} = \\vec{r}\\times\\vec{F}, \\quad \\tau = rF\\sin\\phi, \\quad \\sum\\tau = I\\alpha$"
+        },
+        {
+          "name": "Paralel Eksen Teoremi",
+          "formula": "$I = I_{\\text{CM}} + M D^2$"
+        },
+        {
+          "name": "Toplam Yuvarlanma Kinetik Enerjisi",
+          "formula": "$K = \\frac{1}{2}Mv_{\\text{CM}}^2 + \\frac{1}{2}I_{\\text{CM}}\\omega^2$"
+        },
+        {
+          "name": "Eğik Düzlemde Yuvarlanma İvmesi ($I=cMR^2$)",
+          "formula": "$a_{\\text{CM}} = \\frac{g\\sin\\theta}{1 + c}, \\quad v_{\\text{CM}} = \\sqrt{\\frac{2gh}{1+c}}$"
+        },
+        {
+          "name": "Kütleli Makara Atwood İvmesi",
+          "formula": "$a = \\frac{(m_2 - m_1)g}{m_1 + m_2 + I/R^2}$"
+        }
+      ]
+    },
+    {
+      "topic": "Ch 11–12: Angular Momentum & Static Equilibrium",
+      "readTimeShort": "1 dk",
+      "readTimeFull": "4 dk",
+      "shortSummary": "• **Parçacığın Açısal Momentumu:** $\\vec{L} = \\vec{r}\\times\\vec{p} = m(\\vec{r}\\times\\vec{v})$, büyüklük $L = mvr\\sin\\phi = mvd_\\perp$.\n• **Katı Cismin Açısal Momentumu:** $L = I\\omega$. Net dış tork sıfırsa **korunur**: $I_i\\omega_i = I_f\\omega_f$!\n• **Buz Patencisi / Döner Disk Tuzağı:** $I$ azaldığında $\\omega$ artar ($L$ sabit), ama dönme kinetik enerjisi $K = \\frac{L^2}{2I}$ **ARTAR** (iç kas işi yapılır!).\n• **Statik Denge 2 Şartı:** $\\sum\\vec{F} = 0$ ($\\sum F_x = 0, \\sum F_y = 0$) VE $\\sum\\vec{\\tau} = 0$ (tork eksenini en çok bilinmeyenin geçtiği noktaya seç!).\n• **Elastisite (Serway 12.4):** Young modülü $Y = \\frac{F/A}{\\Delta L / L_i}$.",
+      "detailedSummary": "**1. Açısal Momentum Korunumu (Serway 11.4)**\n- **Dönen diske düşen disk / atlayan çocuk:** $I_1\\omega_1 + I_2\\omega_2 = (I_1 + I_2)\\omega_f$. Yapışmada mekanik enerji korunmaz!\n- **Mermi + Sabit Menteşeli Çubuk:** Menteşe dış kuvvet uyguladığı için **lineer momentum KORUNMAZ**, ama menteşeye göre dış tork sıfır olduğundan **açısal momentum KORUNUR**: $m v L = (I_{\\text{çubuk}} + mL^2)\\omega$!\n\n**2. Statik Denge Problemleri (Merdiven & Kalas — Serway 12.3)**\nDuvara yaslı merdivende (duvar sürtünmesiz $N_w$, zemin sürtünmeli $f_s$ ve $N_g$): Tork eksenini **zemin temas noktasına** koy → $N_g$ ve $f_s$ yok olur, $N_w$ tek satırda bulunur! Sonra $\\sum F_x = 0 \\implies f_s = N_w$ ve $f_s \\le \\mu_s N_g$ ile minimum açı bulunur.",
+      "formulas": [
+        {
+          "name": "Parçacık & Katı Cisim Açısal Momentumu",
+          "formula": "$\\vec{L} = \\vec{r}\\times\\vec{p}, \\quad L = I\\omega$"
+        },
+        {
+          "name": "Açısal Momentum – Tork İlişkisi",
+          "formula": "$\\sum\\vec{\\tau}_{\\text{dış}} = \\frac{d\\vec{L}}{dt}$"
+        },
+        {
+          "name": "Açısal Momentum Korunumu",
+          "formula": "$I_i \\omega_i = I_f \\omega_f$"
+        },
+        {
+          "name": "Açısal Momentum Cinsinden Kinetik Enerji",
+          "formula": "$K_{\\text{rot}} = \\frac{L^2}{2I}$"
+        },
+        {
+          "name": "Statik Denge Koşulları",
+          "formula": "$\\sum F_x = 0, \\quad \\sum F_y = 0, \\quad \\sum \\tau_z = 0$"
+        },
+        {
+          "name": "Young Modülü (Elastisite)",
+          "formula": "$Y = \\frac{F/A}{\\Delta L / L_i}$"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "phy01",
+      "type": "mcq",
+      "topic": "Ch 1: Physics & Measurement (Dimensions & Sig. Figs)",
+      "tags": [
+        "Dimensions",
+        "Problem Set Q1"
+      ],
+      "difficulty": "temel",
+      "prompt": "[DEU Problem Set Q1] What are the dimensions of kinetic energy $\\frac{1}{2}mv^2$ and $\\frac{mv^2}{r}$, respectively?",
+      "options": [
+        "$[ML^2T^{-2}]$ and $[MLT^{-2}]$",
+        "$[MLT^{-2}]$ and $[ML^2T^{-2}]$",
+        "$[ML^2T^{-1}]$ and $[MLT^{-1}]$",
+        "$[ML^2T^{-2}]$ and $[MT^{-1}]$"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Doğru: $[mv^2] = [M][LT^{-1}]^2 = [ML^2T^{-2}]$ (enerji); $[mv^2/r] = [ML^2T^{-2}]/[L] = [MLT^{-2}]$ (merkezcil kuvvet!).",
+        "Ters çevrilmiş.",
+        "Zaman üssü yanlış ($v^2$ içinde $T^{-2}$ var).",
+        "$[MT^{-1}]$ olan $mv/r$'dir, $mv^2/r$ değil."
+      ],
+      "solution": "$\\frac{1}{2}$ boyutsuzdur. $[\\frac{1}{2}mv^2] = [M][L/T]^2 = [ML^2T^{-2}]$. Bunu $[L]$'ye bölünce $[mv^2/r] = [MLT^{-2}]$ (kuvvet boyutu) elde edilir.",
+      "trap": "Sayısal katsayı ($1/2$) boyuta katılmaz; $mv^2/r$'nin kuvvet boyutunda olduğunu unutma."
+    },
+    {
+      "id": "phy02",
+      "type": "mcq",
+      "topic": "Ch 1: Physics & Measurement (Dimensions & Sig. Figs)",
+      "tags": [
+        "Significant Figures",
+        "Problem Set Q2–Q3"
+      ],
+      "difficulty": "temel",
+      "prompt": "[DEU Problem Set Q3] Perform the operations using the exact significant-figure rules: (a) $2.1 / 0.67$ and (b) $1.587 + 3.47$.",
+      "options": [
+        "(a) $3.13$ and (b) $5.057$",
+        "(a) $3.1$ and (b) $5.06$",
+        "(a) $3.134$ and (b) $5.1$",
+        "(a) $3.1$ and (b) $5.057$"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Yanlış yuvarlama: bölmede 2 anlamlı rakam, toplamada 2 ondalık basamak olmalı.",
+        "Doğru: $2.1/0.67 = 3.1343... \\to 3.1$ (2 sig fig); $1.587 + 3.47 = 5.057 \\to 5.06$ (2 ondalık basamak).",
+        "İkisi de yanlış kural.",
+        "(b) 2 ondalık basamağa yuvarlanmalıydı."
+      ],
+      "solution": "(a) Bölmede en az anlamlı rakam: `2.1` (2) ve `0.67` (2) → $3.1343 \\to 3.1$.\n(b) Toplamada en az ondalık basamak: `3.47` (2 ondalık) → $5.057 \\to 5.06$.",
+      "trap": "Toplama/çıkarmada anlamlı rakam sayısına değil, **ondalık basamak** sayısına bakılır!"
+    },
+    {
+      "id": "phy03",
+      "type": "classic",
+      "topic": "Ch 1: Physics & Measurement (Dimensions & Sig. Figs)",
+      "tags": [
+        "Dimensional Analysis",
+        "Serway Ch 1"
+      ],
+      "difficulty": "orta",
+      "prompt": "Suppose the displacement of an object is related to time $t$ by $x = A t^3 + B \\sin(C t)$, where $x$ is in meters and $t$ is in seconds. Find the dimensions and SI units of $A$, $B$, and $C$.",
+      "hint": "Every summed term must have dimension $[L]$, and the argument of $\\sin(Ct)$ must be dimensionless!",
+      "solution": "1. $[At^3] = [L] \\implies [A] = [LT^{-3}]$ → SI birimi: $\\text{m/s}^3$.\n2. $\\sin(Ct)$ boyutsuz olduğu için $[B] = [L]$ → SI birimi: $\\text{m}$.\n3. $\\sin$ fonksiyonunun içi boyutsuz olmalıdır: $[Ct] = 1 \\implies [C] = [T^{-1}]$ → SI birimi: $\\text{s}^{-1}$ (veya $\\text{rad/s}$).",
+      "rubric": [
+        "A boyutu ve birimi (+3)",
+        "B boyutu ve birimi (+2)",
+        "Ct boyutsuz → C boyutu ve birimi (+3)"
+      ],
+      "trap": "Trigonometrik, üstel ve logaritmik fonksiyonların argümanları daima boyutsuzdur."
+    },
+    {
+      "id": "phy04",
+      "type": "mcq",
+      "topic": "Ch 1: Physics & Measurement (Dimensions & Sig. Figs)",
+      "tags": [
+        "Dimensional Analysis",
+        "Serway Ch 1"
+      ],
+      "difficulty": "orta",
+      "prompt": "Newton's law of universal gravitation is $F = G\\frac{m_1 m_2}{r^2}$. What are the dimensions of the gravitational constant $G$?",
+      "options": [
+        "$[M^{-1} L^3 T^{-2}]$",
+        "$[M L^3 T^{-2}]$",
+        "$[M^{-1} L^2 T^{-2}]$",
+        "$[M^{-2} L^3 T^{-2}]$"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Doğru: $[G] = [F][r^2]/[m^2] = [MLT^{-2}][L^2]/[M^2] = [M^{-1}L^3T^{-2}]$.",
+        "$M$ üssü $+1$ değil $-1$ olmalıdır.",
+        "$r^2$ ile çarpınca $L^1 \\cdot L^2 = L^3$ olur.",
+        "$M^1 / M^2 = M^{-1}$, $-2$ değil."
+      ],
+      "solution": "$G = \\frac{F r^2}{m_1 m_2} \\implies [G] = \\frac{[MLT^{-2}][L^2]}{[M^2]} = [M^{-1}L^3T^{-2}]$.",
+      "trap": "Birim olarak $\\text{N}\\cdot\\text{m}^2/\\text{kg}^2 = \\text{m}^3/(\\text{kg}\\cdot\\text{s}^2)$."
+    },
+    {
+      "id": "phy05",
+      "type": "mcq",
+      "topic": "Ch 2: Motion in One Dimension & Free Fall",
+      "tags": [
+        "Average Speed",
+        "Problem Set Q8"
+      ],
+      "difficulty": "temel",
+      "prompt": "[DEU Problem Set Q8] A person walks from A to B at a constant speed of $5.00\\text{ m/s}$ and returns from B to A along the same straight line at $3.00\\text{ m/s}$. What are her (a) average speed and (b) average velocity for the entire trip?",
+      "options": [
+        "(a) $4.00\\text{ m/s}$, (b) $0$",
+        "(a) $3.75\\text{ m/s}$, (b) $0$",
+        "(a) $3.75\\text{ m/s}$, (b) $1.00\\text{ m/s}$",
+        "(a) $4.00\\text{ m/s}$, (b) $2.00\\text{ m/s}$"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "TUZAK! Aritmetik ortalama $(5+3)/2 = 4.00$ yanlıştır çünkü dönüş daha uzun sürer!",
+        "Doğru: $v_{\\text{ort,sürat}} = \\frac{2(5)(3)}{5+3} = \\frac{30}{8} = 3.75\\text{ m/s}$; net yer değiştirme $\\Delta x = 0 \\implies v_{\\text{ort}} = 0$.",
+        "Aynı noktaya dönünce ortalama hız sıfırdır.",
+        "İkisi de yanlış."
+      ],
+      "solution": "Mesafe $d$ olsun: $t_1 = d/5$, $t_2 = d/3$, toplam yol $2d$.\n$v_{\\text{sürat}} = \\frac{2d}{d/5 + d/3} = \\frac{2}{8/15} = 3.75\\text{ m/s}$.\nBaşlangıç ve bitiş aynı ($\\Delta x = 0$) olduğundan ortalama hız $0$'dır.",
+      "trap": "Eşit mesafelerde ortalama sürat aritmetik değil **harmonik ortalamadır**!"
+    },
+    {
+      "id": "phy06",
+      "type": "classic",
+      "topic": "Ch 2: Motion in One Dimension & Free Fall",
+      "tags": [
+        "Calculus Kinematics",
+        "Problem Set Q12"
+      ],
+      "difficulty": "orta",
+      "prompt": "[DEU Problem Set Q12] A particle moves along the $x$-axis according to $x(t) = 2 + 3t - 4t^2$ (with $x$ in m, $t$ in s). Determine:\n(a) Its position when it changes direction.\n(b) Its velocity when it returns to its initial ($t = 0$) position.",
+      "hint": "Direction changes when $v(t) = dx/dt = 0$. Return to $x(0)=2$ when $3t - 4t^2 = 0$.",
+      "solution": "1. Hız fonksiyonu: $v(t) = \\frac{dx}{dt} = 3 - 8t$.\n2. (a) Yön değiştirme anı: $v(t) = 0 \\implies t = \\frac{3}{8} = 0.375\\text{ s}$.\n   Konum: $x(0.375) = 2 + 3(0.375) - 4(0.375)^2 = 2 + 1.125 - 0.5625 = 2.5625 \\approx 2.56\\text{ m}$.\n3. (b) $t=0$'da $x(0) = 2\\text{ m}$. Tekrar $x=2$ olması için: $2 + 3t - 4t^2 = 2 \\implies t(3 - 4t) = 0 \\implies t = 0.75\\text{ s}$.\n   Bu andaki hız: $v(0.75) = 3 - 8(0.75) = -3.0\\text{ m/s}$.",
+      "rubric": [
+        "v(t)=3-8t (+2)",
+        "(a) t=0.375 s ve x=2.56 m (+3)",
+        "(b) t=0.75 s ve v=-3.0 m/s (+3)"
+      ],
+      "trap": "Sabit ivmeli harekette başlangıç konumuna dönüldüğünde hız ilk hızın tam ters işaretlisidir ($-v_0 = -3.0\\text{ m/s}$)."
+    },
+    {
+      "id": "phy07",
+      "type": "classic",
+      "topic": "Ch 2: Motion in One Dimension & Free Fall",
+      "tags": [
+        "Constant Acceleration",
+        "Problem Set Q5"
+      ],
+      "difficulty": "orta",
+      "prompt": "[DEU Problem Set Q5] A motorist drives at a constant speed of $15.0\\text{ m/s}$. Just as she passes a parked police officer, the officer accelerates from rest at $2.00\\text{ m/s}^2$. Find (a) the time to overtake her, (b) the officer's speed at that moment, and (c) the total displacement.",
+      "hint": "Set $x_{\\text{car}}(t) = x_{\\text{officer}}(t)$.",
+      "solution": "(a) $x_{\\text{car}} = 15.0 t$, $x_{\\text{pol}} = \\frac{1}{2}(2.00)t^2 = t^2$.\n    $t^2 = 15.0 t \\implies t = 15.0\\text{ s}$ ($t=0$ başlangıç).\n(b) $v_{\\text{pol}} = a t = (2.00)(15.0) = 30.0\\text{ m/s}$.\n(c) $x = 15.0 \\times 15.0 = 225\\text{ m}$.",
+      "rubric": [
+        "(a) t = 15.0 s (+3)",
+        "(b) v = 30.0 m/s (+2)",
+        "(c) x = 225 m (+2)"
+      ],
+      "trap": "Polis yakaladığında hızı sürücünün hızına eşit değil, tam **2 katıdır** ($30.0\\text{ m/s}$)!"
+    },
+    {
+      "id": "phy08",
+      "type": "classic",
+      "topic": "Ch 2: Motion in One Dimension & Free Fall",
+      "tags": [
+        "Free Fall",
+        "Problem Set Q14"
+      ],
+      "difficulty": "zor",
+      "prompt": "[DEU Problem Set Q14] A helicopter's height is given by $h(t) = 3.00 t^3$ (in m). At $t = 2.00\\text{ s}$, it releases a small mailbag. How long after release does the mailbag reach the ground? ($g = 9.80\\text{ m/s}^2$)",
+      "hint": "At $t=2.00\\text{ s}$, find BOTH initial height $h_0$ AND initial upward velocity $v_0 = dh/dt$!",
+      "solution": "1. Bırakılma anı ($t = 2.00\\text{ s}$):\n   $h_0 = 3.00(2.00)^3 = 24.0\\text{ m}$.\n   $v_0 = \\left.\\frac{dh}{dt}\\right|_{t=2} = 9.00 t^2 = 9.00(4.00) = +36.0\\text{ m/s}$ (yukarı!).\n2. Bırakıldıktan $\\tau$ saniye sonra yere çarpma ($y = 0$):\n   $0 = 24.0 + 36.0\\tau - 4.90\\tau^2 \\implies 4.90\\tau^2 - 36.0\\tau - 24.0 = 0$.\n3. Pozitif kök:\n   $\\tau = \\frac{36.0 + \\sqrt{36.0^2 + 4(4.90)(24.0)}}{2(4.90)} = \\frac{36.0 + \\sqrt{1296 + 470.4}}{9.80} = \\frac{36.0 + 42.029}{9.80} \\approx 7.96\\text{ s}$.",
+      "rubric": [
+        "h0 = 24.0 m (+2)",
+        "v0 = +36.0 m/s (+3)",
+        "Kuadratik denklem ve pozitif kök 7.96 s (+4)"
+      ],
+      "trap": "Bırakılan paketin ilk hızını $0$ almak en büyük tuzaktır; paket helikopterin anlık hızıyla ($+36.0\\text{ m/s}$) yukarı fırlatılmış gibi başlar!"
+    },
+    {
+      "id": "phy09",
+      "type": "classic",
+      "topic": "Ch 2: Motion in One Dimension & Free Fall",
+      "tags": [
+        "Free Fall",
+        "Problem Set Q15"
+      ],
+      "difficulty": "zor",
+      "prompt": "[DEU Problem Set Q15] A freely falling object (released from rest) requires $1.50\\text{ s}$ to travel the last $30.0\\text{ m}$ before hitting the ground. From what total height $H$ above the ground did it fall? ($g = 9.80\\text{ m/s}^2$)",
+      "hint": "Find its speed $v_1$ at $30.0\\text{ m}$ above the ground using $30.0 = v_1(1.50) + \\frac{1}{2}g(1.50)^2$, then find the drop distance above that point.",
+      "solution": "1. Son $30.0\\text{ m}$ başlangıcındaki aşağı yönlü hız $v_1$ olsun:\n   $30.0 = v_1(1.50) + \\frac{1}{2}(9.80)(1.50)^2 = 1.50 v_1 + 11.025$\n   $1.50 v_1 = 18.975 \\implies v_1 = 12.65\\text{ m/s}$.\n2. $v_1$ hızına ulaşana kadar düştüğü yükseklik $h_1$:\n   $h_1 = \\frac{v_1^2}{2g} = \\frac{12.65^2}{19.6} = \\frac{160.0225}{19.6} \\approx 8.164\\text{ m}$.\n3. Toplam yükseklik: $H = h_1 + 30.0 = 38.16 \\approx 38.2\\text{ m}$.",
+      "rubric": [
+        "v1 = 12.65 m/s (+4)",
+        "h1 = 8.16 m (+3)",
+        "H = 38.2 m (+2)"
+      ],
+      "trap": "Son 30 m'yi $v_1 = 0$ ile çözmek yanlıştır; cisim o noktaya $v_1 = 12.65\\text{ m/s}$ hızla gelmiştir."
+    },
+    {
+      "id": "phy10",
+      "type": "mcq",
+      "topic": "Ch 3: Vectors (Components, Dot & Cross Product)",
+      "tags": [
+        "Vector Angle",
+        "Problem Set Q16"
+      ],
+      "difficulty": "temel",
+      "prompt": "[DEU Problem Set Q16] A vector has $A_x = -25.0$ units and $A_y = +40.0$ units. What are its magnitude and direction (counterclockwise from $+x$)?",
+      "options": [
+        "$47.2$ units at $-58.0^\\circ$",
+        "$47.2$ units at $122^\\circ$",
+        "$65.0$ units at $122^\\circ$",
+        "$47.2$ units at $58.0^\\circ$"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "TUZAK! $-58^\\circ$ 4. bölgededir, ama vektör ($x<0, y>0$) 2. bölgededir!",
+        "Doğru: $A = \\sqrt{(-25)^2+40^2} = 47.17 \\approx 47.2$; $\\theta = \\arctan(40/-25) + 180^\\circ = -58.0^\\circ + 180^\\circ = 122^\\circ$.",
+        "Bileşenler doğrudan toplanmaz.",
+        "58° 1. bölgededir."
+      ],
+      "solution": "$A = \\sqrt{625 + 1600} = \\sqrt{2225} = 47.2$. Hesap makinesi $\\arctan(-1.6) = -58.0^\\circ$ verir; $A_x < 0$ olduğundan $180^\\circ$ eklenir → $122^\\circ$.",
+      "trap": "$A_x < 0$ olduğunda hesap makinesinin verdiği $\\arctan$ açısına mutlaka $180^\\circ$ ekle!"
+    },
+    {
+      "id": "phy11",
+      "type": "classic",
+      "topic": "Ch 3: Vectors (Components, Dot & Cross Product)",
+      "tags": [
+        "Vector Algebra",
+        "Problem Set Q20–Q21"
+      ],
+      "difficulty": "zor",
+      "prompt": "[DEU Problem Set Q20–Q21] Two vectors $\\vec{A}$ and $\\vec{B}$ have equal magnitudes ($A = B$). Prove that if $|\\vec{A} + \\vec{B}| = n |\\vec{A} - \\vec{B}|$, the angle between them is $\\theta = 2\\arctan(1/n)$, and compute $\\theta$ for $n = 100$.",
+      "hint": "Square both magnitudes using $|\\vec{A}\\pm\\vec{B}|^2 = A^2 + B^2 \\pm 2AB\\cos\\theta$ and half-angle identities.",
+      "solution": "1. $A = B$ için:\n   $|\\vec{A}+\\vec{B}|^2 = 2A^2(1 + \\cos\\theta) = 4A^2\\cos^2(\\theta/2) \\implies |\\vec{A}+\\vec{B}| = 2A\\cos(\\theta/2)$.\n   $|\\vec{A}-\\vec{B}|^2 = 2A^2(1 - \\cos\\theta) = 4A^2\\sin^2(\\theta/2) \\implies |\\vec{A}-\\vec{B}| = 2A\\sin(\\theta/2)$.\n2. Oran: $\\frac{\\cos(\\theta/2)}{\\sin(\\theta/2)} = \\cot(\\theta/2) = n \\implies \\tan(\\theta/2) = \\frac{1}{n} \\implies \\theta = 2\\arctan(1/n)$.\n3. $n = 100$ için: $\\theta = 2\\arctan(0.01) = 2(0.5729^\\circ) \\approx 1.15^\\circ$.",
+      "rubric": [
+        "|+|^2 ve |-|^2 açılımı (+3)",
+        "Yarım açı ile cot(θ/2)=n (+4)",
+        "n=100 için θ=1.15° (+2)"
+      ],
+      "trap": "İki vektörün toplam/fark büyüklüğü skaler toplama değil, kosinüs teoremiyle bulunur."
+    },
+    {
+      "id": "phy12",
+      "type": "classic",
+      "topic": "Ch 3: Vectors (Components, Dot & Cross Product)",
+      "tags": [
+        "Cross Product",
+        "Problem Set Q25–Q26"
+      ],
+      "difficulty": "orta",
+      "prompt": "[DEU Problem Set Q25–Q26]\n(a) Compute $\\vec{M} \\times \\vec{N}$ for $\\vec{M} = 6\\hat{i} + 2\\hat{j} - \\hat{k}$ and $\\vec{N} = 2\\hat{i} - \\hat{j} - 3\\hat{k}$.\n(b) A student claims $(2\\hat{i} - 3\\hat{j} + 4\\hat{k}) \\times \\vec{A} = 4\\hat{i} + 3\\hat{j} - \\hat{k}$. Is this possible? Prove mathematically.",
+      "hint": "(b) A cross product must be perpendicular to BOTH input vectors, so the dot product must be zero!",
+      "solution": "(a) $\\vec{M}\\times\\vec{N} = [(2)(-3) - (-1)(-1)]\\hat{i} + [(-1)(2) - (6)(-3)]\\hat{j} + [(6)(-1) - (2)(2)]\\hat{k}$\n    $= (-6 - 1)\\hat{i} + (-2 + 18)\\hat{j} + (-6 - 4)\\hat{k} = -7\\hat{i} + 16\\hat{j} - 10\\hat{k}$.\n(b) **İmkânsızdır!** Çapraz çarpım sonucu ilk vektöre dik olmak zorundadır:\n    $(2\\hat{i} - 3\\hat{j} + 4\\hat{k}) \\cdot (4\\hat{i} + 3\\hat{j} - \\hat{k}) = 2(4) + (-3)(3) + 4(-1) = 8 - 9 - 4 = -5 \\neq 0$.",
+      "rubric": [
+        "(a) Doğru determinant sonucu -7i+16j-10k (+4)",
+        "(b) Diklik koşulu ve dot product = -5 ≠ 0 kanıtı (+4)"
+      ],
+      "trap": "$\\hat{j}$ bileşeninde önündeki eksi işaretini (veya $A_zB_x - A_xB_z$ sırasını) karıştırma!"
+    },
+    {
+      "id": "phy13",
+      "type": "mcq",
+      "topic": "Ch 3: Vectors (Components, Dot & Cross Product)",
+      "tags": [
+        "Dot vs Cross",
+        "Problem Set Q27"
+      ],
+      "difficulty": "temel",
+      "prompt": "[DEU Problem Set Q27] If $|\\vec{A} \\times \\vec{B}| = \\vec{A} \\cdot \\vec{B}$ for two nonzero vectors, what is the angle $\\theta$ between them?",
+      "options": [
+        "$30^\\circ$",
+        "$45^\\circ$",
+        "$60^\\circ$",
+        "$90^\\circ$"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "$\\tan 30^\\circ \\neq 1$.",
+        "Doğru: $AB\\sin\\theta = AB\\cos\\theta \\implies \\tan\\theta = 1 \\implies \\theta = 45^\\circ$.",
+        "$\\tan 60^\\circ = \\sqrt{3}$.",
+        "$90^\\circ$'de nokta çarpım $0$'dır."
+      ],
+      "solution": "$AB\\sin\\theta = AB\\cos\\theta \\implies \\tan\\theta = 1 \\implies \\theta = 45.0^\\circ$.",
+      "trap": "Eşitlikte $\\vec{A}\\cdot\\vec{B} > 0$ olması gerektiği için $\\theta$ dar açı ($45^\\circ$) olur."
+    },
+    {
+      "id": "phy14",
+      "type": "classic",
+      "topic": "Ch 4: Motion in Two Dimensions (Projectile, Circular & Relative)",
+      "tags": [
+        "Projectile Motion",
+        "Problem Set Q32"
+      ],
+      "difficulty": "zor",
+      "prompt": "[DEU Problem Set Q32] A $2.00\\text{ m}$ tall basketball player stands $10.0\\text{ m}$ horizontally from a hoop at height $3.05\\text{ m}$. He shoots the ball at $40.0^\\circ$ above the horizontal. What initial speed $v_i$ is needed so the ball goes straight through the hoop? ($g = 9.80\\text{ m/s}^2$)",
+      "hint": "Use $\\Delta y = x\\tan\\theta - \\frac{g x^2}{2 v_i^2 \\cos^2\\theta}$ with $\\Delta y = 3.05 - 2.00 = 1.05\\text{ m}$.",
+      "solution": "1. $\\Delta y = 3.05 - 2.00 = 1.05\\text{ m}$, $x = 10.0\\text{ m}$, $\\theta = 40.0^\\circ$.\n2. $x\\tan 40^\\circ = 10.0(0.8391) = 8.391\\text{ m}$.\n3. $\\frac{g x^2}{2 v_i^2 \\cos^2 40^\\circ} = x\\tan 40^\\circ - \\Delta y = 8.391 - 1.05 = 7.341\\text{ m}$.\n4. $v_i^2 = \\frac{9.80 \\times 100}{2 \\times 0.76604^2 \\times 7.341} = \\frac{980}{2 \\times 0.58682 \\times 7.341} = \\frac{980}{8.6157} = 113.75 \\implies v_i = 10.67 \\approx 10.7\\text{ m/s}$.",
+      "rubric": [
+        "Δy = 1.05 m (+2)",
+        "Yörünge denklemi (+3)",
+        "Doğru sayısal sonuç 10.7 m/s (+4)"
+      ],
+      "trap": "Menzil formülü $R = v_i^2\\sin(2\\theta)/g$ burada KULLANILAMAZ çünkü iniş ve çıkış aynı yükseklikte değil!"
+    },
+    {
+      "id": "phy15",
+      "type": "classic",
+      "topic": "Ch 4: Motion in Two Dimensions (Projectile, Circular & Relative)",
+      "tags": [
+        "Non-Uniform Circular Motion",
+        "Problem Set Q30"
+      ],
+      "difficulty": "zor",
+      "prompt": "[DEU Problem Set Q30] A train rounds a horizontal bend of radius $r = 150\\text{ m}$, slowing uniformly from $90.0\\text{ km/h}$ to $50.0\\text{ km/h}$ in $15.0\\text{ s}$. Find the magnitude and direction of its total acceleration at the instant its speed is $50.0\\text{ km/h}$.",
+      "hint": "Convert km/h to m/s first! Compute $a_c = v^2/r$ and $a_t = (v_f - v_i)/\\Delta t$, then $a = \\sqrt{a_c^2 + a_t^2}$.",
+      "solution": "1. Birim dönüşümü: $v_i = 90.0/3.6 = 25.0\\text{ m/s}$, $v_f = 50.0/3.6 = 13.89\\text{ m/s}$.\n2. Merkezcil ivme: $a_c = \\frac{v_f^2}{r} = \\frac{13.89^2}{150} = 1.286\\text{ m/s}^2$ (içe doğru).\n3. Teğetsel ivme: $a_t = \\frac{13.89 - 25.0}{15.0} = -0.741\\text{ m/s}^2$ (geriye doğru).\n4. Toplam ivme: $a = \\sqrt{1.286^2 + (-0.741)^2} = \\sqrt{1.654 + 0.549} = 1.484 \\approx 1.48\\text{ m/s}^2$.\n5. Açı (içe doğru radyal yönden geriye): $\\phi = \\arctan(|a_t|/a_c) = \\arctan(0.741/1.286) = 29.9^\\circ$ geriye.",
+      "rubric": [
+        "km/h → m/s dönüşümü (+2)",
+        "a_c = 1.29 m/s² (+2)",
+        "a_t = -0.741 m/s² (+2)",
+        "a = 1.48 m/s² ve 29.9° (+3)"
+      ],
+      "trap": "km/h değerini m/s'ye çevirmeden $v^2/r$ hesaplamak sonucu $3.6^2 = 12.96$ kat hatalı çıkarır!"
+    },
+    {
+      "id": "phy16",
+      "type": "mcq",
+      "topic": "Ch 4: Motion in Two Dimensions (Projectile, Circular & Relative)",
+      "tags": [
+        "Projectile Concept",
+        "Serway Ch 4"
+      ],
+      "difficulty": "temel",
+      "prompt": "At the highest point of a projectile's trajectory (launched at angle $0^\\circ < \\theta < 90^\\circ$, air resistance neglected), which statement is TRUE?",
+      "options": [
+        "Both velocity and acceleration are zero.",
+        "Velocity is zero, but acceleration is $g$ downward.",
+        "Velocity is horizontal ($v_i\\cos\\theta$) and perpendicular to acceleration ($\\vec{g}$ downward).",
+        "Velocity is parallel to acceleration."
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Yanlış — yatay hız $v_x$ ve yerçekimi ivmesi sıfır değildir.",
+        "Yanlış — yalnızca $v_y = 0$, $v_x = v_i\\cos\\theta \\neq 0$.",
+        "Doğru — tepe noktasında $\\vec{v}$ yatay, $\\vec{a} = \\vec{g}$ düşey aşağıdır, yani birbirine diktir!",
+        "Yanlış — diktir."
+      ],
+      "solution": "Tepe noktasında $v_y = 0$ ama $v_x = v_i\\cos\\theta$ devam eder; $\\vec{a} = -g\\hat{j}$ olduğu için $\\vec{v} \\perp \\vec{a}$.",
+      "trap": "Tepe noktasında hız sıfır değildir (dikey atış hariç)!"
+    },
+    {
+      "id": "phy17",
+      "type": "mcq",
+      "topic": "Ch 4: Motion in Two Dimensions (Projectile, Circular & Relative)",
+      "tags": [
+        "Relative Velocity",
+        "Serway 4.6"
+      ],
+      "difficulty": "orta",
+      "prompt": "A boat whose speed in still water is $5.0\\text{ m/s}$ crosses a $200\\text{ m}$ wide river flowing east at $3.0\\text{ m/s}$. To land directly north across the starting point, what is the boat's northward speed component relative to the ground, and how long does the crossing take?",
+      "options": [
+        "$5.0\\text{ m/s}$ and $40\\text{ s}$",
+        "$4.0\\text{ m/s}$ and $50\\text{ s}$",
+        "$3.0\\text{ m/s}$ and $66.7\\text{ s}$",
+        "$5.83\\text{ m/s}$ and $34.3\\text{ s}$"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Tekne akıntıyı iptal etmek için batıya yönelmeli, bu yüzden kuzey hızı $5.0$ olamaz.",
+        "Doğru: $v_y = \\sqrt{5.0^2 - 3.0^2} = 4.0\\text{ m/s}$ → $t = 200 / 4.0 = 50\\text{ s}$.",
+        "$3.0\\text{ m/s}$ akıntı hızıdır.",
+        "Pisagor'da $+$ değil $-$ kullanılır ($v_y^2 + 3^2 = 5^2$)."
+      ],
+      "solution": "Akıntıyı iptal etmek için $v_{bx} = -3.0\\text{ m/s}$ → $v_{by} = \\sqrt{5^2 - 3^2} = 4.0\\text{ m/s}$, $t = 200/4.0 = 50\\text{ s}$.",
+      "trap": "En kısa **süre** için burnu tam kuzeye çevir ($t=40\\text{ s}$, ama sürüklenirsin); en kısa **yol** için akıntıya karşı açı ver ($t=50\\text{ s}$)!"
+    },
+    {
+      "id": "phy18",
+      "type": "classic",
+      "topic": "Ch 5: Newton's Laws of Motion & Friction",
+      "tags": [
+        "Pulley Constraint",
+        "Problem Set Q36"
+      ],
+      "difficulty": "zor",
+      "prompt": "[DEU Problem Set Q36] Mass $m_1$ on a frictionless horizontal table is connected via a fixed pulley $P_2$ and a movable massless pulley $P_1$ to hanging mass $m_2$ (see diagram). Express:\n(a) The relation between $a_1$ and $a_2$.\n(b) The accelerations $a_1, a_2$ and tensions $T_1, T_2$ in terms of $m_1, m_2, g$.",
+      "visualSvg": "<svg viewBox=\"0 0 360 190\" width=\"360\" height=\"190\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"75\" width=\"190\" height=\"14\" fill=\"#cbd5e1\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"65\" y=\"43\" width=\"52\" height=\"32\" fill=\"#5b8cff\" stroke=\"#1e293b\" stroke-width=\"2\" rx=\"3\"/><text x=\"80\" y=\"64\" font-size=\"13\" fill=\"#fff\" font-weight=\"bold\">m₁</text><circle cx=\"215\" cy=\"67\" r=\"14\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><text x=\"208\" y=\"45\" font-size=\"11\" fill=\"#1e293b\" font-weight=\"bold\">P₂ (sabit)</text><line x1=\"117\" y1=\"56\" x2=\"215\" y2=\"53\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"229\" y1=\"67\" x2=\"229\" y2=\"122\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"243\" cy=\"122\" r=\"14\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2.5\"/><text x=\"262\" y=\"126\" font-size=\"11\" fill=\"#b45309\" font-weight=\"bold\">P₁ (hareketli)</text><line x1=\"257\" y1=\"122\" x2=\"257\" y2=\"25\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"240\" y1=\"25\" x2=\"275\" y2=\"25\" stroke=\"#1e293b\" stroke-width=\"4\"/><line x1=\"243\" y1=\"136\" x2=\"243\" y2=\"152\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"223\" y=\"152\" width=\"40\" height=\"28\" fill=\"#16a34a\" stroke=\"#1e293b\" stroke-width=\"2\" rx=\"3\"/><text x=\"234\" y=\"171\" font-size=\"13\" fill=\"#fff\" font-weight=\"bold\">m₂</text><text x=\"25\" y=\"120\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"bold\">Kısıt: a₁ = 2a₂ , T₂ = 2T₁</text></svg>",
+      "visualCaption": "Sürtünmesiz yatay düzlem + sabit (P2) ve hareketli (P1) makara sistemi (Problem Set Q36)",
+      "hint": "When $m_2$ drops by $\\Delta y$, two vertical cord segments lengthen by $\\Delta y$ each → $m_1$ moves $2\\Delta y$.",
+      "solution": "(a) İp uzunluğu sabit: $x_1 + 2y_2 = L \\implies a_1 = 2a_2$.\n(b) Hareketli kütlesiz makara $P_1$ için: $T_2 = 2T_1$.\n    • $m_1$ için: $T_1 = m_1 a_1 = 2m_1 a_2$.\n    • $m_2$ için: $m_2 g - T_2 = m_2 a_2 \\implies m_2 g - 2T_1 = m_2 a_2$.\n    $T_1 = 2m_1 a_2$ yerine konursa: $m_2 g = (4m_1 + m_2)a_2$\n    • $a_2 = \\frac{m_2 g}{4m_1 + m_2}$, $\\; a_1 = \\frac{2m_2 g}{4m_1 + m_2}$\n    • $T_1 = \\frac{2m_1 m_2 g}{4m_1 + m_2}$, $\\; T_2 = \\frac{4m_1 m_2 g}{4m_1 + m_2}$.",
+      "rubric": [
+        "a1 = 2a2 kısıtı (+3)",
+        "T2 = 2T1 (+2)",
+        "Newton denklemleri ve nihai ifadeler (+5)"
+      ],
+      "trap": "$a_1 = a_2$ varsaymak hareketli makara sorularında tüm çözümü bozar!"
+    },
+    {
+      "id": "phy19",
+      "type": "classic",
+      "topic": "Ch 5: Newton's Laws of Motion & Friction",
+      "tags": [
+        "Friction & Tension",
+        "Problem Set Q38"
+      ],
+      "difficulty": "orta",
+      "prompt": "[DEU Problem Set Q38] Two blocks $m_1 = 12.0\\text{ kg}$ and $m_2 = 18.0\\text{ kg}$ connected by a light rope are pulled horizontally by $F = 68.0\\text{ N}$ (attached to $m_2$). If $\\mu_k = 0.100$ for both blocks, find the acceleration $a$ and rope tension $T$. ($g = 9.80\\text{ m/s}^2$)",
+      "hint": "Find total friction first to get $a$, then isolate $m_1$: $T - \\mu_k m_1 g = m_1 a$.",
+      "solution": "1. Toplam kütle $M = 12.0 + 18.0 = 30.0\\text{ kg}$.\n2. Toplam sürtünme: $f_k = \\mu_k M g = 0.100(30.0)(9.80) = 29.4\\text{ N}$.\n3. İvme: $a = \\frac{68.0 - 29.4}{30.0} = \\frac{38.6}{30.0} = 1.287 \\approx 1.29\\text{ m/s}^2$.\n4. $m_1$ için FBD: $T - \\mu_k m_1 g = m_1 a \\implies T = 12.0(1.2867 + 0.980) = 27.2\\text{ N}$.\n   (Kısayol kontrol: $T = \\frac{m_1}{m_1+m_2}F = \\frac{12}{30}(68.0) = 27.2\\text{ N}$!)",
+      "rubric": [
+        "Toplam sürtünme 29.4 N (+2)",
+        "a = 1.29 m/s² (+3)",
+        "T = 27.2 N (+3)"
+      ],
+      "trap": "Aynı $\\mu_k$ değerine sahip bağlı bloklarda $T = \\frac{m_1}{m_1+m_2}F$ sürtünmeden bağımsızdır (güzel kontrol yöntemi!)."
+    },
+    {
+      "id": "phy20",
+      "type": "mcq",
+      "topic": "Ch 5: Newton's Laws of Motion & Friction",
+      "tags": [
+        "Inclined Plane",
+        "Serway Ch 5"
+      ],
+      "difficulty": "orta",
+      "prompt": "A block of mass $m$ slides down a rough inclined plane of angle $\\theta$ with kinetic friction coefficient $\\mu_k$ (see diagram). What is the magnitude of its acceleration down the incline?",
+      "visualSvg": "<svg viewBox=\"0 0 360 200\" width=\"360\" height=\"200\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"40,170 320,170 320,50\" fill=\"#e8eef8\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"92\" y=\"162\" font-size=\"13\" fill=\"#1e293b\" font-weight=\"bold\">θ</text><g transform=\"translate(190,106) rotate(-23.2)\"><rect x=\"-26\" y=\"-28\" width=\"52\" height=\"28\" fill=\"#5b8cff\" stroke=\"#1e293b\" stroke-width=\"2\" rx=\"3\"/><text x=\"-7\" y=\"-10\" font-size=\"13\" fill=\"#fff\" font-weight=\"bold\">m</text><line x1=\"0\" y1=\"-28\" x2=\"0\" y2=\"-75\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><polygon points=\"0,-82 -5,-72 5,-72\" fill=\"#16a34a\"/><text x=\"8\" y=\"-70\" font-size=\"12\" fill=\"#16a34a\" font-weight=\"bold\">N = mg cosθ</text><line x1=\"26\" y1=\"-14\" x2=\"72\" y2=\"-14\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><polygon points=\"79,-14 69,-19 69,-9\" fill=\"#dc2626\"/><text x=\"42\" y=\"-22\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"bold\">f_k</text></g><line x1=\"190\" y1=\"106\" x2=\"190\" y2=\"178\" stroke=\"#ea580c\" stroke-width=\"2.5\"/><polygon points=\"190,185 185,175 195,175\" fill=\"#ea580c\"/><text x=\"198\" y=\"176\" font-size=\"12\" fill=\"#ea580c\" font-weight=\"bold\">mg</text></svg>",
+      "visualCaption": "Sürtünmeli eğik düzlemde kayan blok için Serbest Cisim Diyagramı (FBD)",
+      "options": [
+        "$g(\\sin\\theta + \\mu_k\\cos\\theta)$",
+        "$g(\\sin\\theta - \\mu_k\\cos\\theta)$",
+        "$g(\\cos\\theta - \\mu_k\\sin\\theta)$",
+        "$g\\sin\\theta - \\mu_k g$"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Bu, blok yukarı fırlatıldığında yavaşlama ivmesidir.",
+        "Doğru: $N = mg\\cos\\theta$, $mg\\sin\\theta - \\mu_k mg\\cos\\theta = ma \\implies a = g(\\sin\\theta - \\mu_k\\cos\\theta)$.",
+        "sin ve cos yer değiştirmiş.",
+        "$N = mg$ değil $mg\\cos\\theta$'dır!"
+      ],
+      "solution": "Eğik düzlemde $N = mg\\cos\\theta$ ve $f_k = \\mu_k mg\\cos\\theta$ yukarı yönlüdür → $a = g(\\sin\\theta - \\mu_k\\cos\\theta)$.",
+      "trap": "Eğik düzlemde $f_k = \\mu_k mg$ yazmak ($\\cos\\theta$'yı unutmak) en yaygın hatadır!"
+    },
+    {
+      "id": "phy21",
+      "type": "mcq",
+      "topic": "Ch 5: Newton's Laws of Motion & Friction",
+      "tags": [
+        "Stopping Distance",
+        "Problem Set Q39"
+      ],
+      "difficulty": "orta",
+      "prompt": "[DEU Problem Set Q39] A car travels at $22.35\\text{ m/s}$ ($50.0\\text{ mi/h}$) on a horizontal road. What is its minimum stopping distance on a wet road with $\\mu_s = 0.100$? ($g = 9.80\\text{ m/s}^2$)",
+      "options": [
+        "$42.5\\text{ m}$",
+        "$128\\text{ m}$",
+        "$255\\text{ m}$",
+        "$510\\text{ m}$"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Bu kuru yol ($\\mu_s = 0.600$) mesafesidir.",
+        "2 çarpanı unutulmuş.",
+        "Doğru: $d = \\frac{v_i^2}{2\\mu_s g} = \\frac{22.35^2}{2(0.100)(9.80)} = \\frac{499.5}{1.96} \\approx 255\\text{ m}$.",
+        "Paydada 2 unutulmuş."
+      ],
+      "solution": "$a = -\\mu_s g = -0.980\\text{ m/s}^2 \\implies d = \\frac{v_i^2}{2\\mu_s g} = \\frac{22.35^2}{1.96} \\approx 255\\text{ m}$.",
+      "trap": "Durma mesafesi hızın **karesiyle** orantılı, $\\mu_s$ ile ters orantılıdır."
+    },
+    {
+      "id": "phy22",
+      "type": "mcq",
+      "topic": "Ch 6: Circular Motion & Non-Uniform Dynamics",
+      "tags": [
+        "Banked Curve",
+        "Serway 6.1"
+      ],
+      "difficulty": "orta",
+      "prompt": "A frictionless highway curve of radius $r = 100\\text{ m}$ is banked so that cars traveling at $20.0\\text{ m/s}$ need no friction to stay on the road. What is the banking angle $\\theta$? ($g = 9.80\\text{ m/s}^2$)",
+      "options": [
+        "$11.5^\\circ$",
+        "$22.2^\\circ$",
+        "$35.0^\\circ$",
+        "$45.0^\\circ$"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Yanlış oran.",
+        "Doğru: $\\tan\\theta = \\frac{v^2}{rg} = \\frac{400}{980} = 0.4082 \\implies \\theta = 22.2^\\circ$.",
+        "Yanlış.",
+        "$v^2 = rg$ olsaydı $45^\\circ$ olurdu."
+      ],
+      "solution": "$N\\sin\\theta = mv^2/r$ ve $N\\cos\\theta = mg \\implies \\tan\\theta = \\frac{v^2}{rg} = \\frac{400}{980} = 0.4082 \\implies \\theta = 22.2^\\circ$.",
+      "trap": "Eğimli virajda ivme **yatay (merkeze)** doğrudur; eksenleri eğik düzleme paralel değil **yatay-düşey** seç!"
+    },
+    {
+      "id": "phy23",
+      "type": "classic",
+      "topic": "Ch 6: Circular Motion & Non-Uniform Dynamics",
+      "tags": [
+        "Vertical Circle",
+        "Serway 6.2"
+      ],
+      "difficulty": "orta",
+      "prompt": "A $0.500\\text{ kg}$ ball attached to a $1.20\\text{ m}$ string swings in a vertical circle. ($g = 9.80\\text{ m/s}^2$)\n(a) What is the minimum speed at the top so the string stays taut?\n(b) If its speed at the bottom is $8.00\\text{ m/s}$, find the tension in the string at the bottom.",
+      "hint": "Top: $T + mg = mv^2/R$ (set $T=0$). Bottom: $T - mg = mv^2/R$.",
+      "solution": "(a) Tepe noktasında $T = 0 \\implies mg = \\frac{mv_{\\min}^2}{R} \\implies v_{\\min} = \\sqrt{gR} = \\sqrt{9.80 \\times 1.20} = \\sqrt{11.76} = 3.43\\text{ m/s}$.\n(b) En alt noktada: $T = mg + \\frac{mv^2}{R} = 0.500(9.80) + \\frac{0.500(64.0)}{1.20} = 4.90 + 26.67 = 31.6\\text{ N}$.",
+      "rubric": [
+        "(a) v_min = sqrt(gR) = 3.43 m/s (+4)",
+        "(b) T = mg + mv²/R = 31.6 N (+4)"
+      ],
+      "trap": "En alt noktada $T - mg = mv^2/R$ olduğu için $T$, $mg$'den **büyüktür** (çıkarma değil toplama!)."
+    },
+    {
+      "id": "phy24",
+      "type": "mcq",
+      "topic": "Ch 6: Circular Motion & Non-Uniform Dynamics",
+      "tags": [
+        "Flat Curve",
+        "Serway 6.1"
+      ],
+      "difficulty": "temel",
+      "prompt": "A $1500\\text{ kg}$ car rounds a flat unbanked curve of radius $50.0\\text{ m}$ where $\\mu_s = 0.500$. What is the maximum safe speed? ($g = 9.80\\text{ m/s}^2$)",
+      "options": [
+        "$11.1\\text{ m/s}$",
+        "$15.7\\text{ m/s}$",
+        "$22.1\\text{ m/s}$",
+        "$24.5\\text{ m/s}$"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Yanlış.",
+        "Doğru: $v_{\\max} = \\sqrt{\\mu_s g r} = \\sqrt{0.500 \\times 9.80 \\times 50.0} = \\sqrt{245} = 15.65 \\approx 15.7\\text{ m/s}$.",
+        "$\\mu_s$ unutulmuş ($\\sqrt{490}$).",
+        "Yanlış."
+      ],
+      "solution": "$\\mu_s mg = mv^2/r \\implies v_{\\max} = \\sqrt{\\mu_s gr} = \\sqrt{245} = 15.7\\text{ m/s}$.",
+      "trap": "Kütle ($1500\\text{ kg}$) sadeleşir — ekstra veri tuzağı!"
+    },
+    {
+      "id": "phy25",
+      "type": "classic",
+      "topic": "Ch 7: Energy of a System (Work, Springs & Power)",
+      "tags": [
+        "Variable Force",
+        "Work-Energy",
+        "Serway Ch 7"
+      ],
+      "difficulty": "orta",
+      "prompt": "A $2.00\\text{ kg}$ particle moves along the $x$-axis under a single force $F_x(x) = (6x^2 - 4x)\\text{ N}$ from $x = 0$ to $x = 3.00\\text{ m}$. If it starts from rest at $x = 0$, find (a) the work done by the force and (b) its speed at $x = 3.00\\text{ m}$.",
+      "hint": "Integrate $W = \\int_0^3 (6x^2 - 4x)\\,dx$, then use $W = \\frac{1}{2}mv_f^2$.",
+      "solution": "(a) $W = \\int_0^3 (6x^2 - 4x)\\,dx = \\left[2x^3 - 2x^2\\right]_0^3 = 2(27) - 2(9) = 54 - 18 = 36.0\\text{ J}$.\n(b) $W = \\Delta K = \\frac{1}{2}(2.00)v_f^2 \\implies v_f^2 = 36.0 \\implies v_f = 6.00\\text{ m/s}$.",
+      "rubric": [
+        "Doğru integral W = 36.0 J (+4)",
+        "İş-enerji teoremi ile v_f = 6.00 m/s (+3)"
+      ],
+      "trap": "Değişken kuvvette $W = F\\cdot\\Delta x$ KULLANILMAZ; mutlaka integral alınır!"
+    },
+    {
+      "id": "phy26",
+      "type": "mcq",
+      "topic": "Ch 7: Energy of a System (Work, Springs & Power)",
+      "tags": [
+        "Potential Energy",
+        "Equilibrium",
+        "Serway 7.8"
+      ],
+      "difficulty": "orta",
+      "prompt": "A particle's potential energy is $U(x) = 2x^2 - 8x + 5$ (in J, $x$ in m). What is the force $F_x$ at $x = 3.0\\text{ m}$, and where is its stable equilibrium position?",
+      "options": [
+        "$F_x = +4.0\\text{ N}$; equilibrium at $x = 2.0\\text{ m}$",
+        "$F_x = -4.0\\text{ N}$; equilibrium at $x = 2.0\\text{ m}$",
+        "$F_x = -4.0\\text{ N}$; equilibrium at $x = 4.0\\text{ m}$",
+        "$F_x = +12\\text{ N}$; equilibrium at $x = 0$"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Eksi işareti ($F_x = -dU/dx$) unutulmuş!",
+        "Doğru: $F_x = -\\frac{dU}{dx} = -(4x - 8) = 8 - 4x$. $x=3$'te $F_x = -4.0\\text{ N}$; denge $F_x = 0 \\implies x = 2.0\\text{ m}$ ($U'' = +4 > 0$ kararlı).",
+        "$4x - 8 = 0 \\implies x = 2$, 4 değil.",
+        "Yanlış türev."
+      ],
+      "solution": "$F_x = -dU/dx = -4x + 8$. $x=3 \\implies F_x = -4.0\\text{ N}$. Denge: $-4x+8=0 \\implies x = 2.0\\text{ m}$.",
+      "trap": "$F_x = -dU/dx$ formülündeki **eksi işaretini** unutmak en sık yapılan hatadır!"
+    },
+    {
+      "id": "phy27",
+      "type": "mcq",
+      "topic": "Ch 7: Energy of a System (Work, Springs & Power)",
+      "tags": [
+        "Power",
+        "Serway 7.9"
+      ],
+      "difficulty": "temel",
+      "prompt": "A $1000\\text{ kg}$ elevator moves upward at a constant speed of $3.00\\text{ m/s}$ against a constant friction force of $2000\\text{ N}$. What power must the motor deliver? ($g = 9.80\\text{ m/s}^2$)",
+      "options": [
+        "$29.4\\text{ kW}$",
+        "$35.4\\text{ kW}$",
+        "$23.4\\text{ kW}$",
+        "$11.8\\text{ kW}$"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Sürtünme kuvveti unutulmuş.",
+        "Doğru: $T = mg + f = 9800 + 2000 = 11800\\text{ N}$; $P = Tv = 11800 \\times 3.00 = 35400\\text{ W} = 35.4\\text{ kW}$.",
+        "Sürtünme çıkarılmış (yukarı harekette sürtünme aşağıdır, eklenir!).",
+        "Hızla çarpılmamış."
+      ],
+      "solution": "Sabit hızda $T = mg + f = 11800\\text{ N} \\implies P = Tv = 35.4\\text{ kW}$.",
+      "trap": "Sabit hızda motor yalnızca ağırlığı değil, sürtünmeyi de yenmelidir."
+    },
+    {
+      "id": "phy28",
+      "type": "classic",
+      "topic": "Ch 8: Conservation of Energy (Conservative vs Friction)",
+      "tags": [
+        "Spring + Friction",
+        "Final Classic",
+        "Serway Ch 8"
+      ],
+      "difficulty": "zor",
+      "prompt": "A $2.00\\text{ kg}$ block is pushed against a horizontal spring ($k = 400\\text{ N/m}$), compressing it by $x = 0.250\\text{ m}$. When released, the block slides across a rough horizontal floor ($\\mu_k = 0.200$) until it stops. Find the total distance $d$ the block slides from the release point. ($g = 9.80\\text{ m/s}^2$)",
+      "hint": "Initial spring energy $\\frac{1}{2}kx^2$ is completely dissipated by friction $f_k d = \\mu_k mg d$.",
+      "solution": "1. Başlangıç enerjisi: $U_s = \\frac{1}{2}kx^2 = \\frac{1}{2}(400)(0.250)^2 = 12.5\\text{ J}$.\n2. Sürtünme kuvveti: $f_k = \\mu_k mg = 0.200(2.00)(9.80) = 3.92\\text{ N}$.\n3. Enerji korunumu ($K_i = K_f = 0$): $12.5 - f_k d = 0 \\implies d = \\frac{12.5}{3.92} = 3.19\\text{ m}$.",
+      "rubric": [
+        "U_s = 12.5 J (+3)",
+        "f_k = 3.92 N (+2)",
+        "d = 3.19 m (+3)"
+      ],
+      "trap": "Sıkıştırma mesafesi $x$ cm verilirse mutlaka metreye çevir!"
+    },
+    {
+      "id": "phy29",
+      "type": "classic",
+      "topic": "Ch 8: Conservation of Energy (Conservative vs Friction)",
+      "tags": [
+        "Inclined Plane + Friction",
+        "Serway Ch 8"
+      ],
+      "difficulty": "orta",
+      "prompt": "A $5.00\\text{ kg}$ block is released from rest at height $h = 4.00\\text{ m}$ on a $30.0^\\circ$ incline with $\\mu_k = 0.250$. Use the energy method to find its speed at the bottom. ($g = 9.80\\text{ m/s}^2$)",
+      "hint": "Length of ramp $d = h/\\sin 30^\\circ = 8.00\\text{ m}$; $mgh - (\\mu_k mg\\cos 30^\\circ)d = \\frac{1}{2}mv^2$.",
+      "solution": "1. Rampa uzunluğu: $d = \\frac{h}{\\sin 30^\\circ} = \\frac{4.00}{0.500} = 8.00\\text{ m}$.\n2. Enerji denklemi ($m$ sadeleşir): $gh - \\mu_k g d \\cos 30^\\circ = \\frac{1}{2}v^2$.\n   $9.80(4.00) - 0.250(9.80)(8.00)(0.8660) = 39.20 - 16.974 = 22.226$.\n3. $v = \\sqrt{2 \\times 22.226} = \\sqrt{44.45} = 6.67\\text{ m/s}$.",
+      "rubric": [
+        "d = 8.00 m (+2)",
+        "Enerji denklemi (+3)",
+        "v = 6.67 m/s (+3)"
+      ],
+      "trap": "Sürtünme işinde mesafe $h$ değil, eğik yol uzunluğu $d = h/\\sin\\theta$'dır!"
+    },
+    {
+      "id": "phy30",
+      "type": "mcq",
+      "topic": "Ch 8: Conservation of Energy (Conservative vs Friction)",
+      "tags": [
+        "Conservation Concept",
+        "Serway Ch 8"
+      ],
+      "difficulty": "temel",
+      "prompt": "Three identical balls are thrown from the top of a cliff with the **same initial speed $v_0$**: Ball A straight up, Ball B horizontally, Ball C straight down. Neglecting air resistance, how do their speeds compare right before hitting the ground below?",
+      "options": [
+        "$v_C > v_B > v_A$",
+        "$v_A > v_B > v_C$",
+        "$v_A = v_B = v_C$",
+        "$v_B > v_A = v_C$"
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Yalnızca yere varış *süreleri* farklıdır ($t_C < t_B < t_A$), süratleri aynıdır!",
+        "Yanlış.",
+        "Doğru: Her üçü de aynı başlangıç enerjisine ($\\frac{1}{2}mv_0^2 + mgh$) sahip olduğu için yere aynı süratle $v = \\sqrt{v_0^2 + 2gh}$ çarpar!",
+        "Yanlış."
+      ],
+      "solution": "Mekanik enerji korunumu yön bağımsızdır: $v_f = \\sqrt{v_0^2 + 2gh}$ üç top için de birebir aynıdır.",
+      "trap": "Hız *vektörleri* farklı yönlerdedir ama **süratleri** eşittir!"
+    },
+    {
+      "id": "phy31",
+      "type": "classic",
+      "topic": "Ch 9: Linear Momentum, Impulse & Collisions",
+      "tags": [
+        "Ballistic Pendulum",
+        "Final Classic",
+        "Serway 9.4"
+      ],
+      "difficulty": "zor",
+      "prompt": "A $10.0\\text{ g}$ bullet is fired horizontally into a $2.00\\text{ kg}$ wooden block suspended by strings (ballistic pendulum). The bullet embeds in the block and the combination swings up to a maximum height of $h = 0.200\\text{ m}$. Find (a) the initial speed of the bullet and (b) the percentage of kinetic energy lost in the collision. ($g = 9.80\\text{ m/s}^2$)",
+      "hint": "Stage 1 (collision): momentum conserved ($mv = (m+M)V$). Stage 2 (swing): mechanical energy conserved ($\\frac{1}{2}(m+M)V^2 = (m+M)gh$).",
+      "solution": "1. Aşama 2 (yükselme — enerji korunumu):\n   $V = \\sqrt{2gh} = \\sqrt{2(9.80)(0.200)} = \\sqrt{3.92} = 1.980\\text{ m/s}$.\n2. Aşama 1 (çarpışma — momentum korunumu, $m = 0.010\\text{ kg}$):\n   $v = \\frac{m+M}{m}V = \\frac{2.010}{0.010}(1.980) = 201 \\times 1.980 = 398\\text{ m/s}$.\n3. (b) Kalan enerji oranı: $\\frac{K_f}{K_i} = \\frac{m}{m+M} = \\frac{0.010}{2.010} = 0.00498$ → Kayıp = **$99.5\\%$**!",
+      "rubric": [
+        "V = 1.98 m/s (+3)",
+        "v = 398 m/s (+3)",
+        "Enerji kaybı %99.5 (+3)"
+      ],
+      "trap": "Çarpışma anında $\\frac{1}{2}mv^2 = (m+M)gh$ yazmak SIFIR puan getirir çünkü enerjinin %99.5'i ısı/deformasyona gider!"
+    },
+    {
+      "id": "phy32",
+      "type": "classic",
+      "topic": "Ch 9: Linear Momentum, Impulse & Collisions",
+      "tags": [
+        "Elastic Collision",
+        "Serway 9.4"
+      ],
+      "difficulty": "orta",
+      "prompt": "A $2.00\\text{ kg}$ block moving right at $6.00\\text{ m/s}$ collides head-on **elastically** with a $4.00\\text{ kg}$ block initially at rest. Find the final velocities $v_{1f}$ and $v_{2f}$ of both blocks.",
+      "hint": "Use $v_{1f} = \\frac{m_1-m_2}{m_1+m_2}v_{1i}$ and $v_{2f} = \\frac{2m_1}{m_1+m_2}v_{1i}$.",
+      "solution": "• $v_{1f} = \\frac{2.00 - 4.00}{2.00 + 4.00}(6.00) = \\frac{-2}{6}(6.00) = -2.00\\text{ m/s}$ (sola geri seker).\n• $v_{2f} = \\frac{2(2.00)}{6.00}(6.00) = +4.00\\text{ m/s}$ (sağa).\n• Kontrol: $p_i = 12 = 2(-2) + 4(4) = 12$ ✓; $K_i = 36 = 4 + 32 = 36$ ✓.",
+      "rubric": [
+        "v1f = -2.00 m/s (+3)",
+        "v2f = +4.00 m/s (+3)",
+        "Momentum/enerji kontrolü (+1)"
+      ],
+      "trap": "Hafif cisim ağır durgun cisme esnek çarpınca her zaman **geri seker** ($v_{1f} < 0$)!"
+    },
+    {
+      "id": "phy33",
+      "type": "mcq",
+      "topic": "Ch 9: Linear Momentum, Impulse & Collisions",
+      "tags": [
+        "Impulse",
+        "Serway 9.2"
+      ],
+      "difficulty": "temel",
+      "prompt": "A $0.200\\text{ kg}$ ball hits a vertical wall perpendicularly at $+15.0\\text{ m/s}$ and rebounds straight back at $-10.0\\text{ m/s}$. What is the magnitude of the impulse delivered by the wall to the ball?",
+      "options": [
+        "$1.00\\text{ N}\\cdot\\text{s}$",
+        "$2.00\\text{ N}\\cdot\\text{s}$",
+        "$3.00\\text{ N}\\cdot\\text{s}$",
+        "$5.00\\text{ N}\\cdot\\text{s}$"
+      ],
+      "correctIndex": 3,
+      "optionExplanations": [
+        "TUZAK! $15 - 10 = 5$ alıp $0.2\\times 5 = 1.0$ bulmak yön değişimini göz ardı eder!",
+        "Yanlış.",
+        "Sadece ilk momentum.",
+        "Doğru: $J = m(v_f - v_i) = 0.200(-10.0 - 15.0) = -5.00\\text{ N}\\cdot\\text{s} \\implies |J| = 5.00\\text{ N}\\cdot\\text{s}$."
+      ],
+      "solution": "Momentum vektörel olduğu için $\\Delta v = -10.0 - (+15.0) = -25.0\\text{ m/s} \\implies |J| = 0.200(25.0) = 5.00\\text{ N}\\cdot\\text{s}$.",
+      "trap": "Geri sekmede hızlar çıkarılmaz, büyüklükleri **toplanır**!"
+    },
+    {
+      "id": "phy34",
+      "type": "classic",
+      "topic": "Ch 10: Rotation of a Rigid Object (Torque, Inertia & Rolling)",
+      "tags": [
+        "Massive Pulley",
+        "Atwood",
+        "Final Classic"
+      ],
+      "difficulty": "zor",
+      "prompt": "Two blocks $m_1 = 2.00\\text{ kg}$ and $m_2 = 4.00\\text{ kg}$ are connected over a solid cylindrical pulley of mass $M = 4.00\\text{ kg}$ and radius $R = 0.200\\text{ m}$ ($I = \\frac{1}{2}MR^2$; see diagram). Find (a) the linear acceleration $a$, and (b) tensions $T_1$ and $T_2$. ($g = 9.80\\text{ m/s}^2$)",
+      "visualSvg": "<svg viewBox=\"0 0 320 190\" width=\"320\" height=\"190\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"160\" y1=\"15\" x2=\"160\" y2=\"48\" stroke=\"#1e293b\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"68\" r=\"24\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2.5\"/><circle cx=\"160\" cy=\"68\" r=\"4\" fill=\"#1e293b\"/><text x=\"190\" y=\"64\" font-size=\"12\" fill=\"#b45309\" font-weight=\"bold\">Makara (M, R, I)</text><text x=\"190\" y=\"79\" font-size=\"11\" fill=\"#475569\">T₂ ≠ T₁ !</text><line x1=\"136\" y1=\"68\" x2=\"136\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"184\" y1=\"68\" x2=\"184\" y2=\"115\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"118\" y=\"135\" width=\"36\" height=\"32\" fill=\"#5b8cff\" stroke=\"#1e293b\" stroke-width=\"2\" rx=\"3\"/><text x=\"128\" y=\"156\" font-size=\"13\" fill=\"#fff\" font-weight=\"bold\">m₁</text><rect x=\"166\" y=\"115\" width=\"36\" height=\"36\" fill=\"#dc2626\" stroke=\"#1e293b\" stroke-width=\"2\" rx=\"3\"/><text x=\"176\" y=\"138\" font-size=\"13\" fill=\"#fff\" font-weight=\"bold\">m₂</text><text x=\"95\" y=\"108\" font-size=\"12\" fill=\"#2563eb\" font-weight=\"bold\">T₁</text><text x=\"192\" y=\"102\" font-size=\"12\" fill=\"#dc2626\" font-weight=\"bold\">T₂</text></svg>",
+      "visualCaption": "Kütleli makara (I = 1/2 MR²) içeren Atwood makinesi: T2 ≠ T1",
+      "hint": "Use $a = \\frac{(m_2 - m_1)g}{m_1 + m_2 + \\frac{1}{2}M}$, then find $T_1 = m_1(g+a)$ and $T_2 = m_2(g-a)$.",
+      "solution": "(a) Disk için $I/R^2 = \\frac{1}{2}M = 2.00\\text{ kg}$.\n    $a = \\frac{(4.00 - 2.00)(9.80)}{2.00 + 4.00 + 2.00} = \\frac{19.6}{8.00} = 2.45\\text{ m/s}^2$.\n(b) • $T_1 = m_1(g + a) = 2.00(9.80 + 2.45) = 24.5\\text{ N}$.\n    • $T_2 = m_2(g - a) = 4.00(9.80 - 2.45) = 29.4\\text{ N}$.\n    Kontrol: $(T_2 - T_1) = 4.90\\text{ N} = (I/R^2)a = 2.00(2.45) = 4.90\\text{ N}$ ✓.",
+      "rubric": [
+        "I/R² = M/2 = 2.00 kg (+2)",
+        "a = 2.45 m/s² (+3)",
+        "T1 = 24.5 N ve T2 = 29.4 N (+4)"
+      ],
+      "trap": "Kütleli makarada $T_1 = T_2$ almak makarayı döndüren net torku sıfırlar — tamamen yanlıştır!"
+    },
+    {
+      "id": "phy35",
+      "type": "classic",
+      "topic": "Ch 10: Rotation of a Rigid Object (Torque, Inertia & Rolling)",
+      "tags": [
+        "Rolling Motion",
+        "Final Classic",
+        "Serway 10.9"
+      ],
+      "difficulty": "orta",
+      "prompt": "A solid sphere ($I_{\\text{CM}} = \\frac{2}{5}MR^2$) rolls without slipping from rest down an incline of vertical height $h = 3.50\\text{ m}$. Find its center-of-mass speed at the bottom. ($g = 9.80\\text{ m/s}^2$)",
+      "hint": "Energy conservation: $Mgh = \\frac{1}{2}Mv^2 + \\frac{1}{2}I_{\\text{CM}}(v/R)^2$.",
+      "solution": "$Mgh = \\frac{1}{2}Mv^2 + \\frac{1}{2}\\left(\\frac{2}{5}MR^2\\right)\\frac{v^2}{R^2} = \\frac{7}{10}Mv^2$\n$v = \\sqrt{\\frac{10}{7}gh} = \\sqrt{\\frac{10}{7}(9.80)(3.50)} = \\sqrt{49.0} = 7.00\\text{ m/s}$.",
+      "rubric": [
+        "Öteleme + dönme kinetik enerjisi (+4)",
+        "7/10 katsayısı (+2)",
+        "v = 7.00 m/s (+2)"
+      ],
+      "trap": "Sadece $\\sqrt{2gh}$ yazmak dönme kinetik enerjisini unutur!"
+    },
+    {
+      "id": "phy36",
+      "type": "mcq",
+      "topic": "Ch 10: Rotation of a Rigid Object (Torque, Inertia & Rolling)",
+      "tags": [
+        "Rolling Race",
+        "Serway Ch 10"
+      ],
+      "difficulty": "temel",
+      "prompt": "A solid sphere ($c=2/5$), a solid cylinder ($c=1/2$), and a thin hoop ($c=1$) are released simultaneously from rest at the top of an incline and roll without slipping. In what order do they reach the bottom?",
+      "options": [
+        "All three arrive at the exact same time.",
+        "Hoop first, cylinder second, solid sphere last.",
+        "Solid sphere first, solid cylinder second, hoop last.",
+        "Depends on their masses and radii."
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "Hayır — dönme eylemsizlikleri ($c$) farklıdır.",
+        "Tam tersi: halka enerjisinin yarısını dönmeye harcadığı için en yavaştır.",
+        "Doğru: $a = \\frac{g\\sin\\theta}{1+c}$ olduğundan en küçük $c$ (küre: $0.4$) en büyük ivmeye sahiptir, $M$ ve $R$'den bağımsızdır!",
+        "$M$ ve $R$ tamamen sadeleşir."
+      ],
+      "solution": "$a = \\frac{g\\sin\\theta}{1+c}$: Küre ($1/1.4$) > Silindir ($1/1.5$) > Halka ($1/2.0$).",
+      "trap": "Kütle ve yarıçap sonucu DEĞİŞTİRMEZ; yalnızca şekil faktörü $c$ belirler!"
+    },
+    {
+      "id": "phy37",
+      "type": "mcq",
+      "topic": "Ch 10: Rotation of a Rigid Object (Torque, Inertia & Rolling)",
+      "tags": [
+        "Parallel-Axis Theorem",
+        "Serway 10.5"
+      ],
+      "difficulty": "orta",
+      "prompt": "A uniform thin rod of mass $M$ and length $L$ has $I_{\\text{CM}} = \\frac{1}{12}ML^2$ about its center. Using the parallel-axis theorem, what is its moment of inertia about a perpendicular axis at distance $L/4$ from the center?",
+      "options": [
+        "$\\frac{1}{3}ML^2$",
+        "$\\frac{7}{48}ML^2$",
+        "$\\frac{5}{48}ML^2$",
+        "$\\frac{1}{6}ML^2$"
+      ],
+      "correctIndex": 1,
+      "optionExplanations": [
+        "Bu uç noktadaki ($D = L/2$) değerdir.",
+        "Doğru: $I = \\frac{1}{12}ML^2 + M(L/4)^2 = (\\frac{1}{12} + \\frac{1}{16})ML^2 = \\frac{4+3}{48}ML^2 = \\frac{7}{48}ML^2$.",
+        "Toplama hatası.",
+        "Yanlış payda."
+      ],
+      "solution": "$I = I_{\\text{CM}} + MD^2 = \\left(\\frac{1}{12} + \\frac{1}{16}\\right)ML^2 = \\frac{7}{48}ML^2$.",
+      "trap": "Paralel eksen teoremi daima **$I_{\\text{CM}}$**'den başlar, herhangi başka bir eksenden değil!"
+    },
+    {
+      "id": "phy38",
+      "type": "classic",
+      "topic": "Ch 11–12: Angular Momentum & Static Equilibrium",
+      "tags": [
+        "Angular Momentum",
+        "Final Classic",
+        "Serway 11.4"
+      ],
+      "difficulty": "zor",
+      "prompt": "A horizontal turntable (solid disk, $M = 4.00\\text{ kg}, R = 0.500\\text{ m}$) rotates frictionlessly at $\\omega_i = 6.00\\text{ rad/s}$. A $1.00\\text{ kg}$ lump of clay drops vertically onto the disk at distance $r = 0.400\\text{ m}$ from the center and sticks. Find (a) the final angular speed $\\omega_f$ and (b) the ratio $K_f / K_i$.",
+      "hint": "Angular momentum is conserved: $I_{\\text{disk}}\\omega_i = (I_{\\text{disk}} + m r^2)\\omega_f$.",
+      "solution": "1. $I_{\\text{disk}} = \\frac{1}{2}MR^2 = \\frac{1}{2}(4.00)(0.500)^2 = 0.500\\text{ kg}\\cdot\\text{m}^2$.\n2. $I_{\\text{clay}} = mr^2 = (1.00)(0.400)^2 = 0.160\\text{ kg}\\cdot\\text{m}^2$.\n3. $I_f = 0.500 + 0.160 = 0.660\\text{ kg}\\cdot\\text{m}^2$.\n4. (a) $\\omega_f = \\frac{0.500}{0.660}(6.00) = 4.545 \\approx 4.55\\text{ rad/s}$.\n5. (b) $K = \\frac{L^2}{2I} \\implies \\frac{K_f}{K_i} = \\frac{I_i}{I_f} = \\frac{0.500}{0.660} = 0.758$ (enerjinin %24.2'si kayboldu!).",
+      "rubric": [
+        "I_disk = 0.500 ve I_f = 0.660 (+3)",
+        "ω_f = 4.55 rad/s (+3)",
+        "Kf/Ki = 0.758 (+2)"
+      ],
+      "trap": "Kil yapıştığında açısal momentum korunur ama dönme kinetik enerjisi KORUNMAZ!"
+    },
+    {
+      "id": "phy39",
+      "type": "classic",
+      "topic": "Ch 11–12: Angular Momentum & Static Equilibrium",
+      "tags": [
+        "Static Equilibrium",
+        "Ladder",
+        "Final Classic",
+        "Serway 12.3"
+      ],
+      "difficulty": "zor",
+      "prompt": "A uniform ladder of mass $m = 15.0\\text{ kg}$ and length $L$ leans against a **frictionless** vertical wall at angle $\\theta = 53.1^\\circ$ above the rough horizontal floor ($\\sin 53.1^\\circ = 0.800, \\cos 53.1^\\circ = 0.600$). Find the minimum coefficient of static friction $\\mu_s$ between the ladder and the floor so it does not slip.",
+      "hint": "Take torques about the bottom contact point! $N_w (L\\sin\\theta) = mg (\\frac{L}{2}\\cos\\theta)$, and $f_s = N_w \\le \\mu_s mg$.",
+      "solution": "1. Düşey denge: $N_g = mg$. Yatay denge: $f_s = N_w$.\n2. Taban noktasına göre tork ($L$ sadeleşir):\n   $N_w (L\\sin\\theta) = mg\\left(\\frac{L}{2}\\cos\\theta\\right) \\implies N_w = \\frac{mg}{2\\tan\\theta}$.\n3. Kaymama şartı: $f_s = N_w \\le \\mu_s N_g = \\mu_s mg \\implies \\mu_{s,\\min} = \\frac{1}{2\\tan\\theta} = \\frac{\\cos\\theta}{2\\sin\\theta} = \\frac{0.600}{2(0.800)} = 0.375$.",
+      "rubric": [
+        "Düşey ve yatay kuvvet dengesi (+2)",
+        "Tabana göre tork denklemi (+4)",
+        "μ_s = 0.375 (+3)"
+      ],
+      "trap": "Hem $m$ hem $L$ sadeleşir! Torku taban noktasına göre almak $N_g$ ve $f_s$'yi tek hamlede eler."
+    },
+    {
+      "id": "phy40",
+      "type": "mcq",
+      "topic": "Ch 11–12: Angular Momentum & Static Equilibrium",
+      "tags": [
+        "Angular Momentum Concept",
+        "Serway 11.4"
+      ],
+      "difficulty": "temel",
+      "prompt": "A figure skater spinning on frictionless ice pulls her arms inward, reducing her moment of inertia to half its original value ($I_f = I_i / 2$). What happens to her angular momentum $L$ and rotational kinetic energy $K$?",
+      "options": [
+        "$L$ stays constant; $K$ stays constant.",
+        "$L$ doubles; $K$ doubles.",
+        "$L$ stays constant; $K$ doubles.",
+        "$L$ halves; $K$ doubles."
+      ],
+      "correctIndex": 2,
+      "optionExplanations": [
+        "$K$ sabit kalmaz çünkü kollarını içeri çekerken iç kas işi yapar!",
+        "Dış tork olmadığı için $L$ değişmez.",
+        "Doğru: $L$ sabit, $\\omega_f = 2\\omega_i$, $K_f = \\frac{L^2}{2(I_i/2)} = 2K_i$!",
+        "$L$ korunur."
+      ],
+      "solution": "Dış tork sıfır → $L = I\\omega$ sabit. $I$ yarıya inince $\\omega$ iki katına çıkar ve $K = L^2/(2I)$ iki katına çıkar.",
+      "trap": "İç kuvvetler (kaslar) dış tork yaratmaz ama **iş yaparak** kinetik enerjiyi artırabilir!"
+    },
+    {
+      "id": "phy41",
+      "type": "mcq",
+      "topic": "Ch 11–12: Angular Momentum & Static Equilibrium",
+      "tags": [
+        "Particle Angular Momentum",
+        "Serway 11.2"
+      ],
+      "difficulty": "orta",
+      "prompt": "A $2.00\\text{ kg}$ particle is at $\\vec{r} = (3.0\\hat{i} + 2.0\\hat{j})\\text{ m}$ with velocity $\\vec{v} = (4.0\\hat{i} - 1.0\\hat{j})\\text{ m/s}$. What is its angular momentum $\\vec{L}$ about the origin?",
+      "options": [
+        "$-22\\hat{k}\\text{ kg}\\cdot\\text{m}^2/\\text{s}$",
+        "$+22\\hat{k}\\text{ kg}\\cdot\\text{m}^2/\\text{s}$",
+        "$-11\\hat{k}\\text{ kg}\\cdot\\text{m}^2/\\text{s}$",
+        "$+10\\hat{k}\\text{ kg}\\cdot\\text{m}^2/\\text{s}$"
+      ],
+      "correctIndex": 0,
+      "optionExplanations": [
+        "Doğru: $\\vec{r}\\times\\vec{v} = [3(-1) - 2(4)]\\hat{k} = -11\\hat{k}$; $m=2.0$ ile çarp → $-22\\hat{k}$.",
+        "İşaret ters.",
+        "Kütle $m = 2.0\\text{ kg}$ ile çarpmayı unutmuş!",
+        "Yanlış çarpım."
+      ],
+      "solution": "$\\vec{L} = m(\\vec{r}\\times\\vec{v}) = 2.0[(3)(-1) - (2)(4)]\\hat{k} = 2.0(-11)\\hat{k} = -22\\hat{k}\\text{ kg}\\cdot\\text{m}^2/\\text{s}$.",
+      "trap": "$\\vec{r}\\times\\vec{v}$ hesaplayıp kütleyi ($m$) çarpmayı unutma!"
+    }
+  ]
+}
